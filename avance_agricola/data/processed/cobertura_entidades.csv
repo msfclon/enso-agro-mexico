@@ -1,0 +1,405 @@
+fecha_corte,ciclo,modalidad,n_entidades_presentes,n_entidades_ausentes,entidades_ausentes
+2018-01-01,OI,Riego,32,0,
+2018-01-01,OI,Temporal,24,8,"Aguascalientes, Baja California Sur, Ciudad de México, Colima, Morelos, México, Tlaxcala, Zacatecas"
+2018-01-01,PV,Riego,32,0,
+2018-01-01,PV,Temporal,31,1,Baja California Sur
+2018-02-01,OI,Riego,32,0,
+2018-02-01,OI,Temporal,24,8,"Aguascalientes, Baja California Sur, Ciudad de México, Colima, Morelos, México, Tlaxcala, Zacatecas"
+2018-02-01,PV,Riego,32,0,
+2018-02-01,PV,Temporal,31,1,Baja California Sur
+2018-03-01,OI,Riego,32,0,
+2018-03-01,OI,Temporal,24,8,"Aguascalientes, Baja California Sur, Ciudad de México, Colima, Morelos, México, Tlaxcala, Zacatecas"
+2018-03-01,PV,Riego,8,24,"Aguascalientes, Campeche, Chiapas, Chihuahua, Colima, Guerrero, Hidalgo, Jalisco, Michoacán, Morelos, México, Nayarit, Nuevo León, Oaxaca, Puebla, Querétaro, Quintana Roo, San Luis Potosí, Sonora, Tabasco, Tamaulipas, Veracruz, Yucatán, Zacatecas"
+2018-03-01,PV,Temporal,2,30,"Aguascalientes, Baja California, Baja California Sur, Campeche, Chiapas, Chihuahua, Coahuila, Colima, Durango, Guanajuato, Guerrero, Hidalgo, Jalisco, Michoacán, Morelos, México, Nayarit, Nuevo León, Oaxaca, Puebla, Querétaro, Quintana Roo, San Luis Potosí, Sinaloa, Sonora, Tabasco, Tamaulipas, Veracruz, Yucatán, Zacatecas"
+2018-04-01,OI,Riego,32,0,
+2018-04-01,OI,Temporal,24,8,"Aguascalientes, Baja California Sur, Ciudad de México, Colima, Morelos, México, Tlaxcala, Zacatecas"
+2018-04-01,PV,Riego,29,3,"Colima, Tabasco, Tamaulipas"
+2018-04-01,PV,Temporal,18,14,"Aguascalientes, Baja California, Baja California Sur, Campeche, Colima, Guanajuato, Guerrero, Morelos, Quintana Roo, Sinaloa, Sonora, Tabasco, Yucatán, Zacatecas"
+2018-05-01,OI,Riego,32,0,
+2018-05-01,OI,Temporal,24,8,"Aguascalientes, Baja California Sur, Ciudad de México, Colima, Morelos, México, Tlaxcala, Zacatecas"
+2018-05-01,PV,Riego,30,2,"Colima, Tamaulipas"
+2018-05-01,PV,Temporal,26,6,"Aguascalientes, Baja California, Baja California Sur, Colima, Sinaloa, Sonora"
+2018-06-01,OI,Riego,32,0,
+2018-06-01,OI,Temporal,24,8,"Aguascalientes, Baja California Sur, Ciudad de México, Colima, Morelos, México, Tlaxcala, Zacatecas"
+2018-06-01,PV,Riego,32,0,
+2018-06-01,PV,Temporal,29,3,"Baja California, Baja California Sur, Sinaloa"
+2018-07-01,OI,Riego,32,0,
+2018-07-01,OI,Temporal,24,8,"Aguascalientes, Baja California Sur, Ciudad de México, Colima, Morelos, México, Tlaxcala, Zacatecas"
+2018-07-01,PV,Riego,32,0,
+2018-07-01,PV,Temporal,29,3,"Baja California, Baja California Sur, Sinaloa"
+2018-08-01,OI,Riego,32,0,
+2018-08-01,OI,Temporal,24,8,"Aguascalientes, Baja California Sur, Ciudad de México, Colima, Morelos, México, Tlaxcala, Zacatecas"
+2018-08-01,PV,Riego,32,0,
+2018-08-01,PV,Temporal,31,1,Baja California Sur
+2018-09-01,OI,Riego,32,0,
+2018-09-01,OI,Temporal,24,8,"Aguascalientes, Baja California Sur, Ciudad de México, Colima, Morelos, México, Tlaxcala, Zacatecas"
+2018-09-01,PV,Riego,32,0,
+2018-09-01,PV,Temporal,31,1,Baja California Sur
+2018-10-01,OI,Riego,28,4,"Colima, México, Tabasco, Veracruz"
+2018-10-01,OI,Temporal,16,16,"Aguascalientes, Baja California, Baja California Sur, Chihuahua, Ciudad de México, Colima, Guanajuato, Jalisco, Morelos, México, Nuevo León, Querétaro, Sinaloa, Tabasco, Tlaxcala, Zacatecas"
+2018-10-01,PV,Riego,32,0,
+2018-10-01,PV,Temporal,31,1,Baja California Sur
+2018-11-01,OI,Riego,31,1,Colima
+2018-11-01,OI,Temporal,22,10,"Aguascalientes, Baja California, Baja California Sur, Ciudad de México, Colima, Morelos, México, Querétaro, Tlaxcala, Zacatecas"
+2018-11-01,PV,Riego,32,0,
+2018-11-01,PV,Temporal,31,1,Baja California Sur
+2018-12-01,OI,Riego,32,0,
+2018-12-01,OI,Temporal,22,10,"Aguascalientes, Baja California, Baja California Sur, Ciudad de México, Colima, Morelos, México, Querétaro, Tlaxcala, Zacatecas"
+2018-12-01,PV,Riego,32,0,
+2018-12-01,PV,Temporal,31,1,Baja California Sur
+2019-01-01,OI,Riego,32,0,
+2019-01-01,OI,Temporal,24,8,"Aguascalientes, Baja California Sur, Ciudad de México, Colima, Morelos, México, Tlaxcala, Zacatecas"
+2019-01-01,PV,Riego,32,0,
+2019-01-01,PV,Temporal,31,1,Baja California Sur
+2019-02-01,OI,Riego,32,0,
+2019-02-01,OI,Temporal,24,8,"Aguascalientes, Baja California Sur, Ciudad de México, Colima, Morelos, México, Tlaxcala, Zacatecas"
+2019-02-01,PV,Riego,32,0,
+2019-02-01,PV,Temporal,31,1,Baja California Sur
+2019-03-01,OI,Riego,32,0,
+2019-03-01,OI,Temporal,24,8,"Aguascalientes, Baja California Sur, Ciudad de México, Colima, Morelos, México, Tlaxcala, Zacatecas"
+2019-03-01,PV,Riego,5,27,"Aguascalientes, Baja California, Campeche, Chiapas, Chihuahua, Colima, Durango, Guerrero, Hidalgo, Jalisco, Michoacán, Morelos, México, Nayarit, Nuevo León, Oaxaca, Puebla, Querétaro, Quintana Roo, San Luis Potosí, Sinaloa, Tabasco, Tamaulipas, Tlaxcala, Veracruz, Yucatán, Zacatecas"
+2019-03-01,PV,Temporal,2,30,"Aguascalientes, Baja California, Baja California Sur, Campeche, Chiapas, Chihuahua, Coahuila, Colima, Durango, Guanajuato, Guerrero, Hidalgo, Jalisco, Michoacán, Morelos, México, Nayarit, Nuevo León, Oaxaca, Puebla, Querétaro, Quintana Roo, San Luis Potosí, Sinaloa, Sonora, Tabasco, Tamaulipas, Veracruz, Yucatán, Zacatecas"
+2019-04-01,OI,Riego,32,0,
+2019-04-01,OI,Temporal,25,7,"Aguascalientes, Baja California Sur, Ciudad de México, Colima, Morelos, Tlaxcala, Zacatecas"
+2019-04-01,PV,Riego,29,3,"Colima, Tabasco, Tamaulipas"
+2019-04-01,PV,Temporal,17,15,"Aguascalientes, Baja California, Baja California Sur, Campeche, Colima, Durango, Guanajuato, Guerrero, Jalisco, Morelos, San Luis Potosí, Sonora, Tabasco, Yucatán, Zacatecas"
+2019-05-01,OI,Riego,32,0,
+2019-05-01,OI,Temporal,25,7,"Aguascalientes, Baja California Sur, Ciudad de México, Colima, Morelos, Tlaxcala, Zacatecas"
+2019-05-01,PV,Riego,31,1,Colima
+2019-05-01,PV,Temporal,24,8,"Aguascalientes, Baja California, Baja California Sur, Colima, Durango, Sonora, Yucatán, Zacatecas"
+2019-06-01,OI,Riego,32,0,
+2019-06-01,OI,Temporal,25,7,"Aguascalientes, Baja California Sur, Ciudad de México, Colima, Morelos, Tlaxcala, Zacatecas"
+2019-06-01,PV,Riego,31,1,Colima
+2019-06-01,PV,Temporal,29,3,"Baja California, Baja California Sur, Colima"
+2019-07-01,OI,Riego,32,0,
+2019-07-01,OI,Temporal,25,7,"Aguascalientes, Baja California Sur, Ciudad de México, Colima, Morelos, Tlaxcala, Zacatecas"
+2019-07-01,PV,Riego,32,0,
+2019-07-01,PV,Temporal,30,2,"Baja California, Baja California Sur"
+2019-08-01,OI,Riego,32,0,
+2019-08-01,OI,Temporal,25,7,"Aguascalientes, Baja California Sur, Ciudad de México, Colima, Morelos, Tlaxcala, Zacatecas"
+2019-08-01,PV,Riego,32,0,
+2019-08-01,PV,Temporal,30,2,"Baja California, Baja California Sur"
+2019-09-01,OI,Riego,32,0,
+2019-09-01,OI,Temporal,25,7,"Aguascalientes, Baja California Sur, Ciudad de México, Colima, Morelos, Tlaxcala, Zacatecas"
+2019-09-01,PV,Riego,32,0,
+2019-09-01,PV,Temporal,30,2,"Baja California, Baja California Sur"
+2019-10-01,OI,Riego,27,5,"Colima, Quintana Roo, Tabasco, Veracruz, Yucatán"
+2019-10-01,OI,Temporal,19,13,"Aguascalientes, Baja California, Baja California Sur, Chihuahua, Ciudad de México, Colima, Morelos, Nuevo León, Querétaro, Quintana Roo, Tlaxcala, Yucatán, Zacatecas"
+2019-10-01,PV,Riego,32,0,
+2019-10-01,PV,Temporal,30,2,"Baja California, Baja California Sur"
+2019-11-01,OI,Riego,31,1,Colima
+2019-11-01,OI,Temporal,24,8,"Aguascalientes, Baja California, Baja California Sur, Ciudad de México, Colima, Morelos, Tlaxcala, Zacatecas"
+2019-11-01,PV,Riego,32,0,
+2019-11-01,PV,Temporal,30,2,"Baja California, Baja California Sur"
+2019-12-01,OI,Riego,32,0,
+2019-12-01,OI,Temporal,25,7,"Aguascalientes, Baja California Sur, Ciudad de México, Colima, Morelos, Tlaxcala, Zacatecas"
+2019-12-01,PV,Riego,32,0,
+2019-12-01,PV,Temporal,30,2,"Baja California, Baja California Sur"
+2020-01-01,OI,Riego,32,0,
+2020-01-01,OI,Temporal,25,7,"Aguascalientes, Baja California Sur, Ciudad de México, Colima, Morelos, Tlaxcala, Zacatecas"
+2020-01-01,PV,Riego,32,0,
+2020-01-01,PV,Temporal,30,2,"Baja California, Baja California Sur"
+2020-02-01,OI,Riego,32,0,
+2020-02-01,OI,Temporal,25,7,"Aguascalientes, Baja California Sur, Ciudad de México, Colima, Morelos, Tlaxcala, Zacatecas"
+2020-02-01,PV,Riego,32,0,
+2020-02-01,PV,Temporal,30,2,"Baja California, Baja California Sur"
+2020-03-01,OI,Riego,32,0,
+2020-03-01,OI,Temporal,25,7,"Aguascalientes, Baja California Sur, Ciudad de México, Colima, Morelos, Tlaxcala, Zacatecas"
+2020-03-01,PV,Riego,4,28,"Aguascalientes, Campeche, Chiapas, Chihuahua, Coahuila, Colima, Durango, Guanajuato, Guerrero, Hidalgo, Jalisco, Michoacán, Morelos, México, Nayarit, Nuevo León, Oaxaca, Puebla, Querétaro, Quintana Roo, San Luis Potosí, Sinaloa, Tabasco, Tamaulipas, Tlaxcala, Veracruz, Yucatán, Zacatecas"
+2020-03-01,PV,Temporal,1,31,"Aguascalientes, Baja California, Baja California Sur, Campeche, Chiapas, Chihuahua, Coahuila, Colima, Durango, Guanajuato, Guerrero, Hidalgo, Jalisco, Michoacán, Morelos, México, Nayarit, Nuevo León, Oaxaca, Puebla, Querétaro, Quintana Roo, San Luis Potosí, Sinaloa, Sonora, Tabasco, Tamaulipas, Tlaxcala, Veracruz, Yucatán, Zacatecas"
+2020-04-01,OI,Riego,32,0,
+2020-04-01,OI,Temporal,25,7,"Aguascalientes, Baja California Sur, Ciudad de México, Colima, Morelos, Tlaxcala, Zacatecas"
+2020-04-01,PV,Riego,26,6,"Campeche, Colima, Hidalgo, Morelos, Nayarit, Tabasco"
+2020-04-01,PV,Temporal,15,17,"Aguascalientes, Baja California, Baja California Sur, Campeche, Colima, Durango, Guanajuato, Hidalgo, Jalisco, Morelos, Nayarit, Quintana Roo, Sonora, Tabasco, Tamaulipas, Yucatán, Zacatecas"
+2020-05-01,OI,Riego,32,0,
+2020-05-01,OI,Temporal,25,7,"Aguascalientes, Baja California Sur, Ciudad de México, Colima, Morelos, Tlaxcala, Zacatecas"
+2020-05-01,PV,Riego,31,1,Colima
+2020-05-01,PV,Temporal,24,8,"Aguascalientes, Baja California, Baja California Sur, Colima, Durango, Quintana Roo, Sonora, Zacatecas"
+2020-06-01,OI,Riego,32,0,
+2020-06-01,OI,Temporal,25,7,"Aguascalientes, Baja California Sur, Ciudad de México, Colima, Morelos, Tlaxcala, Zacatecas"
+2020-06-01,PV,Riego,31,1,Colima
+2020-06-01,PV,Temporal,28,4,"Aguascalientes, Baja California, Baja California Sur, Colima"
+2020-07-01,OI,Riego,32,0,
+2020-07-01,OI,Temporal,25,7,"Aguascalientes, Baja California Sur, Ciudad de México, Colima, Morelos, Tlaxcala, Zacatecas"
+2020-07-01,PV,Riego,32,0,
+2020-07-01,PV,Temporal,30,2,"Baja California, Baja California Sur"
+2020-08-01,OI,Riego,32,0,
+2020-08-01,OI,Temporal,25,7,"Aguascalientes, Baja California Sur, Ciudad de México, Colima, Morelos, Tlaxcala, Zacatecas"
+2020-08-01,PV,Riego,32,0,
+2020-08-01,PV,Temporal,30,2,"Baja California, Baja California Sur"
+2020-09-01,OI,Riego,32,0,
+2020-09-01,OI,Temporal,25,7,"Aguascalientes, Baja California Sur, Ciudad de México, Colima, Morelos, Tlaxcala, Zacatecas"
+2020-09-01,PV,Riego,32,0,
+2020-09-01,PV,Temporal,30,2,"Baja California, Baja California Sur"
+2020-10-01,OI,Riego,24,8,"Baja California, Colima, Guerrero, México, Quintana Roo, Tabasco, Veracruz, Yucatán"
+2020-10-01,OI,Temporal,14,18,"Aguascalientes, Baja California, Baja California Sur, Chihuahua, Ciudad de México, Colima, Guanajuato, Guerrero, Michoacán, Morelos, México, Querétaro, Quintana Roo, Sonora, Tabasco, Tlaxcala, Yucatán, Zacatecas"
+2020-10-01,PV,Riego,32,0,
+2020-10-01,PV,Temporal,30,2,"Baja California, Baja California Sur"
+2020-11-01,OI,Riego,28,4,"Colima, Tabasco, Veracruz, Yucatán"
+2020-11-01,OI,Temporal,20,12,"Aguascalientes, Baja California, Baja California Sur, Chihuahua, Ciudad de México, Colima, Morelos, Querétaro, Sonora, Tlaxcala, Yucatán, Zacatecas"
+2020-11-01,PV,Riego,32,0,
+2020-11-01,PV,Temporal,30,2,"Baja California, Baja California Sur"
+2020-12-01,OI,Riego,32,0,
+2020-12-01,OI,Temporal,22,10,"Aguascalientes, Baja California, Baja California Sur, Ciudad de México, Colima, Morelos, Querétaro, Sonora, Tlaxcala, Zacatecas"
+2020-12-01,PV,Riego,32,0,
+2020-12-01,PV,Temporal,30,2,"Baja California, Baja California Sur"
+2021-01-01,OI,Riego,32,0,
+2021-01-01,OI,Temporal,24,8,"Aguascalientes, Baja California Sur, Ciudad de México, Colima, Morelos, Sonora, Tlaxcala, Zacatecas"
+2021-01-01,PV,Riego,32,0,
+2021-01-01,PV,Temporal,30,2,"Baja California, Baja California Sur"
+2021-02-01,OI,Riego,32,0,
+2021-02-01,OI,Temporal,25,7,"Aguascalientes, Baja California Sur, Ciudad de México, Colima, Morelos, Tlaxcala, Zacatecas"
+2021-02-01,PV,Riego,32,0,
+2021-02-01,PV,Temporal,30,2,"Baja California, Baja California Sur"
+2021-03-01,OI,Riego,32,0,
+2021-03-01,OI,Temporal,25,7,"Aguascalientes, Baja California Sur, Ciudad de México, Colima, Morelos, Tlaxcala, Zacatecas"
+2021-03-01,PV,Riego,32,0,
+2021-03-01,PV,Temporal,30,2,"Baja California, Baja California Sur"
+2021-04-01,OI,Riego,32,0,
+2021-04-01,OI,Temporal,25,7,"Aguascalientes, Baja California Sur, Ciudad de México, Colima, Morelos, Tlaxcala, Zacatecas"
+2021-04-01,PV,Riego,26,6,"Campeche, Colima, Morelos, Nayarit, Tabasco, Veracruz"
+2021-04-01,PV,Temporal,11,21,"Aguascalientes, Baja California, Baja California Sur, Campeche, Colima, Durango, Guanajuato, Guerrero, Jalisco, Morelos, Nayarit, Querétaro, Quintana Roo, San Luis Potosí, Sinaloa, Sonora, Tabasco, Tamaulipas, Veracruz, Yucatán, Zacatecas"
+2021-05-01,OI,Riego,32,0,
+2021-05-01,OI,Temporal,25,7,"Aguascalientes, Baja California Sur, Ciudad de México, Colima, Morelos, Tlaxcala, Zacatecas"
+2021-05-01,PV,Riego,31,1,Colima
+2021-05-01,PV,Temporal,23,9,"Aguascalientes, Baja California, Baja California Sur, Colima, Guanajuato, Nayarit, Sinaloa, Sonora, Zacatecas"
+2021-06-01,OI,Riego,32,0,
+2021-06-01,OI,Temporal,25,7,"Aguascalientes, Baja California Sur, Ciudad de México, Colima, Morelos, Tlaxcala, Zacatecas"
+2021-06-01,PV,Riego,32,0,
+2021-06-01,PV,Temporal,29,3,"Baja California, Baja California Sur, Sinaloa"
+2021-07-01,OI,Riego,32,0,
+2021-07-01,OI,Temporal,25,7,"Aguascalientes, Baja California Sur, Ciudad de México, Colima, Morelos, Tlaxcala, Zacatecas"
+2021-07-01,PV,Riego,32,0,
+2021-07-01,PV,Temporal,30,2,"Baja California, Baja California Sur"
+2021-08-01,OI,Riego,32,0,
+2021-08-01,OI,Temporal,25,7,"Aguascalientes, Baja California Sur, Ciudad de México, Colima, Morelos, Tlaxcala, Zacatecas"
+2021-08-01,PV,Riego,32,0,
+2021-08-01,PV,Temporal,30,2,"Baja California, Baja California Sur"
+2021-09-01,OI,Riego,32,0,
+2021-09-01,OI,Temporal,25,7,"Aguascalientes, Baja California Sur, Ciudad de México, Colima, Morelos, Tlaxcala, Zacatecas"
+2021-09-01,PV,Riego,32,0,
+2021-09-01,PV,Temporal,30,2,"Baja California, Baja California Sur"
+2021-10-01,OI,Riego,25,7,"Baja California, Colima, Guerrero, México, Tabasco, Veracruz, Yucatán"
+2021-10-01,OI,Temporal,14,18,"Aguascalientes, Baja California, Baja California Sur, Chihuahua, Ciudad de México, Colima, Durango, Guanajuato, Michoacán, Morelos, México, Nuevo León, Querétaro, Sonora, Tabasco, Tlaxcala, Yucatán, Zacatecas"
+2021-10-01,PV,Riego,32,0,
+2021-10-01,PV,Temporal,30,2,"Baja California, Baja California Sur"
+2021-11-01,OI,Riego,30,2,"Colima, Tabasco"
+2021-11-01,OI,Temporal,22,10,"Aguascalientes, Baja California, Baja California Sur, Ciudad de México, Colima, Morelos, Querétaro, Sonora, Tlaxcala, Zacatecas"
+2021-11-01,PV,Riego,32,0,
+2021-11-01,PV,Temporal,30,2,"Baja California, Baja California Sur"
+2021-12-01,OI,Riego,32,0,
+2021-12-01,OI,Temporal,23,9,"Aguascalientes, Baja California, Baja California Sur, Ciudad de México, Colima, Morelos, Sonora, Tlaxcala, Zacatecas"
+2021-12-01,PV,Riego,32,0,
+2021-12-01,PV,Temporal,30,2,"Baja California, Baja California Sur"
+2022-01-01,OI,Riego,32,0,
+2022-01-01,OI,Temporal,25,7,"Aguascalientes, Baja California Sur, Ciudad de México, Colima, Morelos, Tlaxcala, Zacatecas"
+2022-01-01,PV,Riego,32,0,
+2022-01-01,PV,Temporal,30,2,"Baja California, Baja California Sur"
+2022-02-01,OI,Riego,32,0,
+2022-02-01,OI,Temporal,25,7,"Aguascalientes, Baja California Sur, Ciudad de México, Colima, Morelos, Tlaxcala, Zacatecas"
+2022-02-01,PV,Riego,32,0,
+2022-02-01,PV,Temporal,30,2,"Baja California, Baja California Sur"
+2022-03-01,OI,Riego,32,0,
+2022-03-01,OI,Temporal,25,7,"Aguascalientes, Baja California Sur, Ciudad de México, Colima, Morelos, Tlaxcala, Zacatecas"
+2022-03-01,PV,Riego,32,0,
+2022-03-01,PV,Temporal,30,2,"Baja California, Baja California Sur"
+2022-04-01,OI,Riego,32,0,
+2022-04-01,OI,Temporal,25,7,"Aguascalientes, Baja California Sur, Ciudad de México, Colima, Morelos, Tlaxcala, Zacatecas"
+2022-04-01,PV,Riego,27,5,"Campeche, Colima, Quintana Roo, Tabasco, Veracruz"
+2022-04-01,PV,Temporal,10,22,"Aguascalientes, Baja California, Baja California Sur, Campeche, Chihuahua, Colima, Durango, Guanajuato, Guerrero, Jalisco, Morelos, Nayarit, Nuevo León, Querétaro, Quintana Roo, San Luis Potosí, Sinaloa, Sonora, Tabasco, Veracruz, Yucatán, Zacatecas"
+2022-05-01,OI,Riego,32,0,
+2022-05-01,OI,Temporal,25,7,"Aguascalientes, Baja California Sur, Ciudad de México, Colima, Morelos, Tlaxcala, Zacatecas"
+2022-05-01,PV,Riego,29,3,"Campeche, Colima, Tabasco"
+2022-05-01,PV,Temporal,20,12,"Aguascalientes, Baja California, Baja California Sur, Campeche, Colima, Durango, Guanajuato, Guerrero, Querétaro, Sinaloa, Sonora, Zacatecas"
+2022-06-01,OI,Riego,32,0,
+2022-06-01,OI,Temporal,25,7,"Aguascalientes, Baja California Sur, Ciudad de México, Colima, Morelos, Tlaxcala, Zacatecas"
+2022-06-01,PV,Riego,32,0,
+2022-06-01,PV,Temporal,28,4,"Aguascalientes, Baja California, Baja California Sur, Sinaloa"
+2022-07-01,OI,Riego,32,0,
+2022-07-01,OI,Temporal,25,7,"Aguascalientes, Baja California Sur, Ciudad de México, Colima, Morelos, Tlaxcala, Zacatecas"
+2022-07-01,PV,Riego,32,0,
+2022-07-01,PV,Temporal,30,2,"Baja California, Baja California Sur"
+2022-08-01,OI,Riego,32,0,
+2022-08-01,OI,Temporal,25,7,"Aguascalientes, Baja California Sur, Ciudad de México, Colima, Morelos, Tlaxcala, Zacatecas"
+2022-08-01,PV,Riego,32,0,
+2022-08-01,PV,Temporal,30,2,"Baja California, Baja California Sur"
+2022-09-01,OI,Riego,32,0,
+2022-09-01,OI,Temporal,25,7,"Aguascalientes, Baja California Sur, Ciudad de México, Colima, Morelos, Tlaxcala, Zacatecas"
+2022-09-01,PV,Riego,32,0,
+2022-09-01,PV,Temporal,30,2,"Baja California, Baja California Sur"
+2022-10-01,OI,Riego,23,9,"Campeche, Colima, Guerrero, Morelos, México, San Luis Potosí, Tabasco, Veracruz, Yucatán"
+2022-10-01,OI,Temporal,15,17,"Aguascalientes, Baja California, Baja California Sur, Chihuahua, Ciudad de México, Colima, Guanajuato, Hidalgo, Michoacán, Morelos, México, Querétaro, Sonora, Tabasco, Tlaxcala, Yucatán, Zacatecas"
+2022-10-01,PV,Riego,32,0,
+2022-10-01,PV,Temporal,30,2,"Baja California, Baja California Sur"
+2022-11-01,OI,Riego,30,2,"Colima, Tabasco"
+2022-11-01,OI,Temporal,21,11,"Aguascalientes, Baja California, Baja California Sur, Ciudad de México, Colima, Michoacán, Morelos, Querétaro, Sonora, Tlaxcala, Zacatecas"
+2022-11-01,PV,Riego,32,0,
+2022-11-01,PV,Temporal,30,2,"Baja California, Baja California Sur"
+2022-12-01,OI,Riego,32,0,
+2022-12-01,OI,Temporal,24,8,"Aguascalientes, Baja California, Baja California Sur, Ciudad de México, Morelos, Sonora, Tlaxcala, Zacatecas"
+2022-12-01,PV,Riego,32,0,
+2022-12-01,PV,Temporal,30,2,"Baja California, Baja California Sur"
+2023-01-01,OI,Riego,32,0,
+2023-01-01,OI,Temporal,25,7,"Aguascalientes, Baja California Sur, Ciudad de México, Morelos, Sonora, Tlaxcala, Zacatecas"
+2023-01-01,PV,Riego,32,0,
+2023-01-01,PV,Temporal,30,2,"Baja California, Baja California Sur"
+2023-02-01,OI,Riego,32,0,
+2023-02-01,OI,Temporal,26,6,"Aguascalientes, Baja California Sur, Ciudad de México, Morelos, Tlaxcala, Zacatecas"
+2023-02-01,PV,Riego,32,0,
+2023-02-01,PV,Temporal,30,2,"Baja California, Baja California Sur"
+2023-03-01,OI,Riego,32,0,
+2023-03-01,OI,Temporal,26,6,"Aguascalientes, Baja California Sur, Ciudad de México, Morelos, Tlaxcala, Zacatecas"
+2023-03-01,PV,Riego,32,0,
+2023-03-01,PV,Temporal,30,2,"Baja California, Baja California Sur"
+2023-04-01,OI,Riego,32,0,
+2023-04-01,OI,Temporal,26,6,"Aguascalientes, Baja California Sur, Ciudad de México, Morelos, Tlaxcala, Zacatecas"
+2023-04-01,PV,Riego,27,5,"Campeche, Colima, Quintana Roo, Tabasco, Veracruz"
+2023-04-01,PV,Temporal,13,19,"Aguascalientes, Baja California, Baja California Sur, Campeche, Colima, Durango, Guanajuato, Guerrero, Hidalgo, Morelos, Nayarit, Querétaro, Quintana Roo, San Luis Potosí, Sonora, Tabasco, Veracruz, Yucatán, Zacatecas"
+2023-05-01,OI,Riego,32,0,
+2023-05-01,OI,Temporal,26,6,"Aguascalientes, Baja California Sur, Ciudad de México, Morelos, Tlaxcala, Zacatecas"
+2023-05-01,PV,Riego,30,2,"Campeche, Colima"
+2023-05-01,PV,Temporal,21,11,"Aguascalientes, Baja California, Baja California Sur, Campeche, Colima, Durango, Guanajuato, Nayarit, Querétaro, Sonora, Zacatecas"
+2023-06-01,OI,Riego,32,0,
+2023-06-01,OI,Temporal,26,6,"Aguascalientes, Baja California Sur, Ciudad de México, Morelos, Tlaxcala, Zacatecas"
+2023-06-01,PV,Riego,32,0,
+2023-06-01,PV,Temporal,27,5,"Aguascalientes, Baja California, Baja California Sur, Querétaro, Zacatecas"
+2023-07-01,OI,Riego,32,0,
+2023-07-01,OI,Temporal,26,6,"Aguascalientes, Baja California Sur, Ciudad de México, Morelos, Tlaxcala, Zacatecas"
+2023-07-01,PV,Riego,32,0,
+2023-07-01,PV,Temporal,30,2,"Baja California, Baja California Sur"
+2023-08-01,OI,Riego,32,0,
+2023-08-01,OI,Temporal,26,6,"Aguascalientes, Baja California Sur, Ciudad de México, Morelos, Tlaxcala, Zacatecas"
+2023-08-01,PV,Riego,32,0,
+2023-08-01,PV,Temporal,30,2,"Baja California, Baja California Sur"
+2023-09-01,OI,Riego,32,0,
+2023-09-01,OI,Temporal,26,6,"Aguascalientes, Baja California Sur, Ciudad de México, Morelos, Tlaxcala, Zacatecas"
+2023-09-01,PV,Riego,32,0,
+2023-09-01,PV,Temporal,30,2,"Baja California, Baja California Sur"
+2023-10-01,OI,Riego,25,7,"Colima, Guerrero, Morelos, México, Tabasco, Veracruz, Yucatán"
+2023-10-01,OI,Temporal,14,18,"Aguascalientes, Baja California, Baja California Sur, Chihuahua, Ciudad de México, Colima, Durango, Hidalgo, Michoacán, Morelos, México, Nuevo León, Querétaro, Sonora, Tabasco, Tlaxcala, Yucatán, Zacatecas"
+2023-10-01,PV,Riego,32,0,
+2023-10-01,PV,Temporal,30,2,"Baja California, Baja California Sur"
+2023-11-01,OI,Riego,30,2,"Colima, Tabasco"
+2023-11-01,OI,Temporal,21,11,"Aguascalientes, Baja California, Baja California Sur, Chihuahua, Ciudad de México, Colima, Morelos, Querétaro, Sonora, Tlaxcala, Zacatecas"
+2023-11-01,PV,Riego,32,0,
+2023-11-01,PV,Temporal,30,2,"Baja California, Baja California Sur"
+2023-12-01,OI,Riego,32,0,
+2023-12-01,OI,Temporal,22,10,"Aguascalientes, Baja California, Baja California Sur, Chihuahua, Ciudad de México, Colima, Morelos, Sonora, Tlaxcala, Zacatecas"
+2023-12-01,PV,Riego,32,0,
+2023-12-01,PV,Temporal,30,2,"Baja California, Baja California Sur"
+2024-01-01,OI,Riego,32,0,
+2024-01-01,OI,Temporal,24,8,"Aguascalientes, Baja California Sur, Ciudad de México, Colima, Morelos, Sonora, Tlaxcala, Zacatecas"
+2024-01-01,PV,Riego,32,0,
+2024-01-01,PV,Temporal,30,2,"Baja California, Baja California Sur"
+2024-02-01,OI,Riego,32,0,
+2024-02-01,OI,Temporal,25,7,"Aguascalientes, Baja California Sur, Ciudad de México, Colima, Morelos, Tlaxcala, Zacatecas"
+2024-02-01,PV,Riego,32,0,
+2024-02-01,PV,Temporal,30,2,"Baja California, Baja California Sur"
+2024-03-01,OI,Riego,32,0,
+2024-03-01,OI,Temporal,25,7,"Aguascalientes, Baja California Sur, Ciudad de México, Colima, Morelos, Tlaxcala, Zacatecas"
+2024-03-01,PV,Riego,32,0,
+2024-03-01,PV,Temporal,30,2,"Baja California, Baja California Sur"
+2024-04-01,OI,Riego,32,0,
+2024-04-01,OI,Temporal,25,7,"Aguascalientes, Baja California Sur, Ciudad de México, Colima, Morelos, Tlaxcala, Zacatecas"
+2024-04-01,PV,Riego,24,8,"Campeche, Colima, Oaxaca, Quintana Roo, Sinaloa, Tabasco, Tamaulipas, Veracruz"
+2024-04-01,PV,Temporal,11,21,"Aguascalientes, Baja California, Baja California Sur, Campeche, Colima, Guanajuato, Guerrero, Jalisco, Morelos, Nayarit, Oaxaca, Querétaro, Quintana Roo, San Luis Potosí, Sinaloa, Sonora, Tabasco, Tamaulipas, Veracruz, Yucatán, Zacatecas"
+2024-05-01,OI,Riego,32,0,
+2024-05-01,OI,Temporal,25,7,"Aguascalientes, Baja California Sur, Ciudad de México, Colima, Morelos, Tlaxcala, Zacatecas"
+2024-05-01,PV,Riego,30,2,"Colima, Sinaloa"
+2024-05-01,PV,Temporal,16,16,"Aguascalientes, Baja California, Baja California Sur, Campeche, Colima, Guanajuato, Guerrero, Nayarit, Querétaro, Quintana Roo, San Luis Potosí, Sinaloa, Sonora, Tamaulipas, Yucatán, Zacatecas"
+2024-06-01,OI,Riego,32,0,
+2024-06-01,OI,Temporal,25,7,"Aguascalientes, Baja California Sur, Ciudad de México, Colima, Morelos, Tlaxcala, Zacatecas"
+2024-06-01,PV,Riego,31,1,Sinaloa
+2024-06-01,PV,Temporal,25,7,"Aguascalientes, Baja California, Baja California Sur, Colima, Guerrero, Querétaro, Sonora"
+2024-07-01,OI,Riego,32,0,
+2024-07-01,OI,Temporal,25,7,"Aguascalientes, Baja California Sur, Ciudad de México, Colima, Morelos, Tlaxcala, Zacatecas"
+2024-07-01,PV,Riego,31,1,Sinaloa
+2024-07-01,PV,Temporal,29,3,"Baja California, Baja California Sur, Sonora"
+2024-08-01,OI,Riego,32,0,
+2024-08-01,OI,Temporal,25,7,"Aguascalientes, Baja California Sur, Ciudad de México, Colima, Morelos, Tlaxcala, Zacatecas"
+2024-08-01,PV,Riego,31,1,Sinaloa
+2024-08-01,PV,Temporal,30,2,"Baja California, Baja California Sur"
+2024-09-01,OI,Riego,32,0,
+2024-09-01,OI,Temporal,25,7,"Aguascalientes, Baja California Sur, Ciudad de México, Colima, Morelos, Tlaxcala, Zacatecas"
+2024-09-01,PV,Riego,31,1,Sinaloa
+2024-09-01,PV,Temporal,30,2,"Baja California, Baja California Sur"
+2024-10-01,OI,Riego,23,9,"Campeche, Colima, Guerrero, Morelos, México, Oaxaca, Tabasco, Veracruz, Yucatán"
+2024-10-01,OI,Temporal,11,21,"Aguascalientes, Baja California, Baja California Sur, Campeche, Chihuahua, Ciudad de México, Colima, Durango, Guanajuato, Guerrero, Michoacán, Morelos, México, Oaxaca, Querétaro, Sinaloa, Sonora, Tabasco, Tlaxcala, Yucatán, Zacatecas"
+2024-10-01,PV,Riego,31,1,Sinaloa
+2024-10-01,PV,Temporal,30,2,"Baja California, Baja California Sur"
+2024-11-01,OI,Riego,30,2,"Colima, Tabasco"
+2024-11-01,OI,Temporal,19,13,"Aguascalientes, Baja California, Baja California Sur, Chihuahua, Ciudad de México, Colima, Guerrero, Morelos, Querétaro, Sinaloa, Sonora, Tlaxcala, Zacatecas"
+2024-11-01,PV,Riego,31,1,Sinaloa
+2024-11-01,PV,Temporal,30,2,"Baja California, Baja California Sur"
+2024-12-01,OI,Riego,31,1,Colima
+2024-12-01,OI,Temporal,20,12,"Aguascalientes, Baja California, Baja California Sur, Chihuahua, Ciudad de México, Colima, Guerrero, Morelos, Querétaro, Sonora, Tlaxcala, Zacatecas"
+2024-12-01,PV,Riego,31,1,Sinaloa
+2024-12-01,PV,Temporal,30,2,"Baja California, Baja California Sur"
+2025-01-01,OI,Riego,32,0,
+2025-01-01,OI,Temporal,22,10,"Aguascalientes, Baja California, Baja California Sur, Ciudad de México, Colima, Morelos, Querétaro, Sonora, Tlaxcala, Zacatecas"
+2025-01-01,PV,Riego,31,1,Sinaloa
+2025-01-01,PV,Temporal,30,2,"Baja California, Baja California Sur"
+2025-02-01,OI,Riego,32,0,
+2025-02-01,OI,Temporal,23,9,"Aguascalientes, Baja California Sur, Ciudad de México, Colima, Morelos, Querétaro, Sonora, Tlaxcala, Zacatecas"
+2025-02-01,PV,Riego,31,1,Sinaloa
+2025-02-01,PV,Temporal,30,2,"Baja California, Baja California Sur"
+2025-03-01,OI,Riego,32,0,
+2025-03-01,OI,Temporal,24,8,"Aguascalientes, Baja California Sur, Ciudad de México, Colima, Morelos, Sonora, Tlaxcala, Zacatecas"
+2025-03-01,PV,Riego,31,1,Sinaloa
+2025-03-01,PV,Temporal,30,2,"Baja California, Baja California Sur"
+2025-04-01,OI,Riego,32,0,
+2025-04-01,OI,Temporal,24,8,"Aguascalientes, Baja California Sur, Ciudad de México, Colima, Morelos, Sonora, Tlaxcala, Zacatecas"
+2025-04-01,PV,Riego,24,8,"Campeche, Colima, Durango, Guerrero, Morelos, Sinaloa, Tabasco, Yucatán"
+2025-04-01,PV,Temporal,20,12,"Baja California, Baja California Sur, Campeche, Colima, Durango, Guerrero, Jalisco, Quintana Roo, Sinaloa, Tabasco, Tamaulipas, Yucatán"
+2025-05-01,OI,Riego,32,0,
+2025-05-01,OI,Temporal,24,8,"Aguascalientes, Baja California Sur, Ciudad de México, Colima, Morelos, Sonora, Tlaxcala, Zacatecas"
+2025-05-01,PV,Riego,30,2,"Colima, Yucatán"
+2025-05-01,PV,Temporal,26,6,"Baja California, Baja California Sur, Campeche, Colima, Sinaloa, Yucatán"
+2025-06-01,OI,Riego,32,0,
+2025-06-01,OI,Temporal,24,8,"Aguascalientes, Baja California Sur, Ciudad de México, Colima, Morelos, Sonora, Tlaxcala, Zacatecas"
+2025-06-01,PV,Riego,32,0,
+2025-06-01,PV,Temporal,29,3,"Baja California, Baja California Sur, Colima"
+2025-07-01,OI,Riego,32,0,
+2025-07-01,OI,Temporal,24,8,"Aguascalientes, Baja California Sur, Ciudad de México, Colima, Morelos, Sonora, Tlaxcala, Zacatecas"
+2025-07-01,PV,Riego,32,0,
+2025-07-01,PV,Temporal,30,2,"Baja California, Baja California Sur"
+2025-08-01,OI,Riego,32,0,
+2025-08-01,OI,Temporal,24,8,"Aguascalientes, Baja California Sur, Ciudad de México, Colima, Morelos, Sonora, Tlaxcala, Zacatecas"
+2025-08-01,PV,Riego,32,0,
+2025-08-01,PV,Temporal,30,2,"Baja California, Baja California Sur"
+2025-09-01,OI,Riego,32,0,
+2025-09-01,OI,Temporal,24,8,"Aguascalientes, Baja California Sur, Ciudad de México, Colima, Morelos, Sonora, Tlaxcala, Zacatecas"
+2025-09-01,PV,Riego,32,0,
+2025-09-01,PV,Temporal,30,2,"Baja California, Baja California Sur"
+2025-10-01,OI,Riego,28,4,"Aguascalientes, Colima, Durango, Tabasco"
+2025-10-01,OI,Temporal,16,16,"Aguascalientes, Baja California, Baja California Sur, Chihuahua, Ciudad de México, Colima, Durango, Guanajuato, Jalisco, Morelos, México, Querétaro, Sonora, Tabasco, Tlaxcala, Zacatecas"
+2025-10-01,PV,Riego,32,0,
+2025-10-01,PV,Temporal,30,2,"Baja California, Baja California Sur"
+2025-11-01,OI,Riego,29,3,"Colima, Durango, Tabasco"
+2025-11-01,OI,Temporal,18,14,"Aguascalientes, Baja California, Baja California Sur, Chihuahua, Ciudad de México, Colima, Durango, Guanajuato, Morelos, México, Querétaro, Sonora, Tlaxcala, Zacatecas"
+2025-11-01,PV,Riego,32,0,
+2025-11-01,PV,Temporal,30,2,"Baja California, Baja California Sur"
+2025-12-01,OI,Riego,32,0,
+2025-12-01,OI,Temporal,24,8,"Aguascalientes, Baja California Sur, Ciudad de México, Colima, Morelos, Sonora, Tlaxcala, Zacatecas"
+2025-12-01,PV,Riego,32,0,
+2025-12-01,PV,Temporal,30,2,"Baja California, Baja California Sur"
+2026-01-01,OI,Riego,32,0,
+2026-01-01,OI,Temporal,25,7,"Aguascalientes, Baja California Sur, Ciudad de México, Colima, Morelos, Tlaxcala, Zacatecas"
+2026-01-01,PV,Riego,32,0,
+2026-01-01,PV,Temporal,30,2,"Baja California, Baja California Sur"
+2026-02-01,OI,Riego,32,0,
+2026-02-01,OI,Temporal,25,7,"Aguascalientes, Baja California Sur, Ciudad de México, Colima, Morelos, Tlaxcala, Zacatecas"
+2026-02-01,PV,Riego,32,0,
+2026-02-01,PV,Temporal,30,2,"Baja California, Baja California Sur"
+2026-03-01,OI,Riego,32,0,
+2026-03-01,OI,Temporal,25,7,"Aguascalientes, Baja California Sur, Ciudad de México, Colima, Morelos, Tlaxcala, Zacatecas"
+2026-03-01,PV,Riego,32,0,
+2026-03-01,PV,Temporal,30,2,"Baja California, Baja California Sur"
+2026-04-01,OI,Riego,32,0,
+2026-04-01,OI,Temporal,25,7,"Aguascalientes, Baja California Sur, Ciudad de México, Colima, Morelos, Tlaxcala, Zacatecas"
+2026-04-01,PV,Riego,25,7,"Aguascalientes, Campeche, Colima, Nayarit, Sinaloa, Tabasco, Tamaulipas"
+2026-04-01,PV,Temporal,22,10,"Aguascalientes, Baja California, Baja California Sur, Campeche, Colima, Guerrero, Morelos, Nayarit, Tabasco, Tamaulipas"
+2026-05-01,OI,Riego,32,0,
+2026-05-01,OI,Temporal,25,7,"Aguascalientes, Baja California Sur, Ciudad de México, Colima, Morelos, Tlaxcala, Zacatecas"
+2026-05-01,PV,Riego,28,4,"Campeche, Colima, Nayarit, Sinaloa"
+2026-05-01,PV,Temporal,25,7,"Aguascalientes, Baja California, Baja California Sur, Campeche, Colima, Guerrero, Nayarit"

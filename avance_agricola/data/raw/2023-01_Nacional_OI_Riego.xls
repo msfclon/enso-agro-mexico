@@ -1,0 +1,598 @@
+<HTML LANG="es">
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+<META http-equiv=Content-Type content="text/html; charset=ISO-8859-1">
+
+<style>
+th{
+	vertical-align:middle !important; 
+	text-align:center !important;
+}
+.estiloResult{
+	background-color:#B38E5D !important; 
+	color:#FFF !important;
+}
+</style>
+
+<TITLE></TITLE>
+</head>
+<body>
+
+			<div class="titulosTabla">
+				<p>
+					<strong>A&ntilde;o agr&iacute;cola:</strong> 2023<br />
+					<strong>Producci&oacute;n Agr&iacute;cola</strong><br />
+					<strong>Ciclo:</strong> Oto&ntilde;o - Invierno<br />
+					<strong>Modalidad:</strong> Riego<br />
+					
+					Situaci&oacute;n al 31 de enero de 2023<br />
+				</p>
+			</div>
+			<div class="table-responsive">
+			<table id="Resultados-reporte" class="table table-striped table-bordered" border="1">
+				<tr class="estiloResult">
+					<th rowspan="2">&nbsp;</th>
+					<th rowspan="2">Entidad</th>
+					
+					<th colspan="3">Superficie<br />(ha)</th>
+					
+					<!--th rowspan="2">Valor Producci&oacute;n<br />(miles de Pesos)</th-->
+				</tr>
+				<tr class="estiloResult">
+					<th>Sembrada</th>
+					<th>Cosechada</th>
+					<th>Siniestrada</th>
+				</tr>
+				<tr>
+					<td>1</td>
+					<td>Aguascalientes</td>
+					<td class="tdNum">8,634.00</td>
+					<td class="tdNum">5,333.00</td><td class="tdNum">0.00</td>
+					<!--td class="tdNum">337,258.91</td-->
+				</tr>
+				
+				<tr>
+					<td>2</td>
+					<td>Baja California</td>
+					<td class="tdNum">51,693.58</td>
+					<td class="tdNum">766.00</td><td class="tdNum">0.00</td>
+					<!--td class="tdNum">178,838.19</td-->
+				</tr>
+				
+				<tr>
+					<td>3</td>
+					<td>Baja California Sur</td>
+					<td class="tdNum">10,832.10</td>
+					<td class="tdNum">462.50</td><td class="tdNum">0.00</td>
+					<!--td class="tdNum">95,401.40</td-->
+				</tr>
+				
+				<tr>
+					<td>4</td>
+					<td>Campeche</td>
+					<td class="tdNum">3,876.00</td>
+					<td class="tdNum">9.00</td><td class="tdNum">0.00</td>
+					<!--td class="tdNum">6,186.05</td-->
+				</tr>
+				
+				<tr>
+					<td>5</td>
+					<td>Coahuila</td>
+					<td class="tdNum">15,554.00</td>
+					<td class="tdNum">860.00</td><td class="tdNum">0.00</td>
+					<!--td class="tdNum">8,835.68</td-->
+				</tr>
+				
+				<tr>
+					<td>6</td>
+					<td>Colima</td>
+					<td class="tdNum">6,801.12</td>
+					<td class="tdNum">731.00</td><td class="tdNum">0.00</td>
+					<!--td class="tdNum">26,098.36</td-->
+				</tr>
+				
+				<tr>
+					<td>7</td>
+					<td>Chiapas</td>
+					<td class="tdNum">13,937.26</td>
+					<td class="tdNum">332.20</td><td class="tdNum">0.00</td>
+					<!--td class="tdNum">16,047.91</td-->
+				</tr>
+				
+				<tr>
+					<td>8</td>
+					<td>Chihuahua</td>
+					<td class="tdNum">6,293.10</td>
+					<td class="tdNum">0.00</td><td class="tdNum">0.00</td>
+					<!--td class="tdNum">0.00</td-->
+				</tr>
+				
+				<tr>
+					<td>9</td>
+					<td>Ciudad de México</td>
+					<td class="tdNum">155.00</td>
+					<td class="tdNum">34.50</td><td class="tdNum">0.00</td>
+					<!--td class="tdNum">2,944.44</td-->
+				</tr>
+				
+				<tr>
+					<td>10</td>
+					<td>Durango</td>
+					<td class="tdNum">14,307.50</td>
+					<td class="tdNum">1,518.00</td><td class="tdNum">0.00</td>
+					<!--td class="tdNum">29,724.35</td-->
+				</tr>
+				
+				<tr>
+					<td>11</td>
+					<td>Guanajuato</td>
+					<td class="tdNum">88,593.13</td>
+					<td class="tdNum">312.00</td><td class="tdNum">0.00</td>
+					<!--td class="tdNum">32,275.42</td-->
+				</tr>
+				
+				<tr>
+					<td>12</td>
+					<td>Guerrero</td>
+					<td class="tdNum">35,395.87</td>
+					<td class="tdNum">101.00</td><td class="tdNum">0.00</td>
+					<!--td class="tdNum">5,482.43</td-->
+				</tr>
+				
+				<tr>
+					<td>13</td>
+					<td>Hidalgo</td>
+					<td class="tdNum">4,227.80</td>
+					<td class="tdNum">0.00</td><td class="tdNum">0.00</td>
+					<!--td class="tdNum">0.00</td-->
+				</tr>
+				
+				<tr>
+					<td>14</td>
+					<td>Jalisco</td>
+					<td class="tdNum">45,854.51</td>
+					<td class="tdNum">61.00</td><td class="tdNum">0.00</td>
+					<!--td class="tdNum">3,440.30</td-->
+				</tr>
+				
+				<tr>
+					<td>15</td>
+					<td>México</td>
+					<td class="tdNum">5,815.77</td>
+					<td class="tdNum">0.00</td><td class="tdNum">0.00</td>
+					<!--td class="tdNum">0.00</td-->
+				</tr>
+				
+				<tr>
+					<td>16</td>
+					<td>Michoacán</td>
+					<td class="tdNum">52,902.73</td>
+					<td class="tdNum">5,130.26</td><td class="tdNum">0.00</td>
+					<!--td class="tdNum">2,110,259.78</td-->
+				</tr>
+				
+				<tr>
+					<td>17</td>
+					<td>Morelos</td>
+					<td class="tdNum">7,127.00</td>
+					<td class="tdNum">366.00</td><td class="tdNum">0.00</td>
+					<!--td class="tdNum">15,439.64</td-->
+				</tr>
+				
+				<tr>
+					<td>18</td>
+					<td>Nayarit</td>
+					<td class="tdNum">39,858.29</td>
+					<td class="tdNum">1,146.35</td><td class="tdNum">98.30</td>
+					<!--td class="tdNum">102,482.83</td-->
+				</tr>
+				
+				<tr>
+					<td>19</td>
+					<td>Nuevo León</td>
+					<td class="tdNum">5,983.00</td>
+					<td class="tdNum">0.00</td><td class="tdNum">0.00</td>
+					<!--td class="tdNum">0.00</td-->
+				</tr>
+				
+				<tr>
+					<td>20</td>
+					<td>Oaxaca</td>
+					<td class="tdNum">32,100.13</td>
+					<td class="tdNum">0.00</td><td class="tdNum">0.00</td>
+					<!--td class="tdNum">0.00</td-->
+				</tr>
+				
+				<tr>
+					<td>21</td>
+					<td>Puebla</td>
+					<td class="tdNum">14,335.05</td>
+					<td class="tdNum">469.00</td><td class="tdNum">0.00</td>
+					<!--td class="tdNum">20,898.36</td-->
+				</tr>
+				
+				<tr>
+					<td>22</td>
+					<td>Querétaro</td>
+					<td class="tdNum">8,809.60</td>
+					<td class="tdNum">297.00</td><td class="tdNum">0.00</td>
+					<!--td class="tdNum">247,653.94</td-->
+				</tr>
+				
+				<tr>
+					<td>23</td>
+					<td>Quintana Roo</td>
+					<td class="tdNum">1,682.10</td>
+					<td class="tdNum">318.90</td><td class="tdNum">0.00</td>
+					<!--td class="tdNum">26,522.49</td-->
+				</tr>
+				
+				<tr>
+					<td>24</td>
+					<td>San Luis Potosí</td>
+					<td class="tdNum">11,251.00</td>
+					<td class="tdNum">593.00</td><td class="tdNum">15.00</td>
+					<!--td class="tdNum">40,284.44</td-->
+				</tr>
+				
+				<tr>
+					<td>25</td>
+					<td>Sinaloa</td>
+					<td class="tdNum">675,942.85</td>
+					<td class="tdNum">24,990.50</td><td class="tdNum">170.00</td>
+					<!--td class="tdNum">6,306,521.66</td-->
+				</tr>
+				
+				<tr>
+					<td>26</td>
+					<td>Sonora</td>
+					<td class="tdNum">346,196.60</td>
+					<td class="tdNum">967.00</td><td class="tdNum">0.00</td>
+					<!--td class="tdNum">137,260.40</td-->
+				</tr>
+				
+				<tr>
+					<td>27</td>
+					<td>Tabasco</td>
+					<td class="tdNum">13.00</td>
+					<td class="tdNum">0.00</td><td class="tdNum">0.00</td>
+					<!--td class="tdNum">0.00</td-->
+				</tr>
+				
+				<tr>
+					<td>28</td>
+					<td>Tamaulipas</td>
+					<td class="tdNum">42,788.70</td>
+					<td class="tdNum">78.00</td><td class="tdNum">0.00</td>
+					<!--td class="tdNum">22,395.00</td-->
+				</tr>
+				
+				<tr>
+					<td>29</td>
+					<td>Tlaxcala</td>
+					<td class="tdNum">1,299.50</td>
+					<td class="tdNum">0.00</td><td class="tdNum">0.00</td>
+					<!--td class="tdNum">0.00</td-->
+				</tr>
+				
+				<tr>
+					<td>30</td>
+					<td>Veracruz</td>
+					<td class="tdNum">7,777.46</td>
+					<td class="tdNum">0.00</td><td class="tdNum">0.00</td>
+					<!--td class="tdNum">0.00</td-->
+				</tr>
+				
+				<tr>
+					<td>31</td>
+					<td>Yucatán</td>
+					<td class="tdNum">4,804.10</td>
+					<td class="tdNum">192.30</td><td class="tdNum">0.00</td>
+					<!--td class="tdNum">17,771.81</td-->
+				</tr>
+				
+				<tr>
+					<td>32</td>
+					<td>Zacatecas</td>
+					<td class="tdNum">8,135.50</td>
+					<td class="tdNum">0.00</td><td class="tdNum">0.00</td>
+					<!--td class="tdNum">0.00</td-->
+				</tr>
+				
+				<tr><th colspan="2">Total</th>
+				<th class="tdNum">1,572,977.35</th>
+				<th class="tdNum">45,068.51</th><th class="tdNum">283.30</th>
+				<!--th class="tdNum">9,790,023.77</th-->
+			</tr>
+			
+			</table></div>
+			<div class="titulosTabla">
+				<p>
+					<strong>A&ntilde;o agr&iacute;cola:</strong> 2022<br />
+					<strong>Producci&oacute;n Agr&iacute;cola</strong><br />
+					<strong>Ciclo:</strong> Oto&ntilde;o - Invierno<br />
+					<strong>Modalidad:</strong> Riego<br />
+					
+					Situaci&oacute;n al 31 de enero de 2023<br />
+				</p>
+			</div>
+			<div class="table-responsive">
+			<table id="Resultados-reporte" class="table table-striped table-bordered" border="1">
+				<tr class="estiloResult">
+					<th rowspan="2">&nbsp;</th>
+					<th rowspan="2">Entidad</th>
+					
+					<th colspan="3">Superficie<br />(ha)</th>
+					
+					<!--th rowspan="2">Valor Producci&oacute;n<br />(miles de Pesos)</th-->
+				</tr>
+				<tr class="estiloResult">
+					<th>Sembrada</th>
+					<th>Cosechada</th>
+					<th>Siniestrada</th>
+				</tr>
+				<tr>
+					<td>1</td>
+					<td>Aguascalientes</td>
+					<td class="tdNum">7,213.00</td>
+					<td class="tdNum">7,213.00</td><td class="tdNum">0.00</td>
+					<!--td class="tdNum">515,413.43</td-->
+				</tr>
+				
+				<tr>
+					<td>2</td>
+					<td>Baja California</td>
+					<td class="tdNum">60,631.75</td>
+					<td class="tdNum">58,536.25</td><td class="tdNum">2,095.50</td>
+					<!--td class="tdNum">7,509,912.10</td-->
+				</tr>
+				
+				<tr>
+					<td>3</td>
+					<td>Baja California Sur</td>
+					<td class="tdNum">14,740.80</td>
+					<td class="tdNum">14,740.80</td><td class="tdNum">0.00</td>
+					<!--td class="tdNum">2,439,089.65</td-->
+				</tr>
+				
+				<tr>
+					<td>4</td>
+					<td>Campeche</td>
+					<td class="tdNum">13,566.00</td>
+					<td class="tdNum">13,466.00</td><td class="tdNum">100.00</td>
+					<!--td class="tdNum">577,588.53</td-->
+				</tr>
+				
+				<tr>
+					<td>5</td>
+					<td>Coahuila</td>
+					<td class="tdNum">18,109.62</td>
+					<td class="tdNum">18,109.62</td><td class="tdNum">0.00</td>
+					<!--td class="tdNum">637,887.80</td-->
+				</tr>
+				
+				<tr>
+					<td>6</td>
+					<td>Colima</td>
+					<td class="tdNum">7,814.80</td>
+					<td class="tdNum">7,814.80</td><td class="tdNum">0.00</td>
+					<!--td class="tdNum">894,027.44</td-->
+				</tr>
+				
+				<tr>
+					<td>7</td>
+					<td>Chiapas</td>
+					<td class="tdNum">17,786.28</td>
+					<td class="tdNum">16,378.28</td><td class="tdNum">1,408.00</td>
+					<!--td class="tdNum">805,177.87</td-->
+				</tr>
+				
+				<tr>
+					<td>8</td>
+					<td>Chihuahua</td>
+					<td class="tdNum">36,360.00</td>
+					<td class="tdNum">36,360.00</td><td class="tdNum">0.00</td>
+					<!--td class="tdNum">1,662,257.64</td-->
+				</tr>
+				
+				<tr>
+					<td>9</td>
+					<td>Ciudad de México</td>
+					<td class="tdNum">182.00</td>
+					<td class="tdNum">182.00</td><td class="tdNum">0.00</td>
+					<!--td class="tdNum">16,200.10</td-->
+				</tr>
+				
+				<tr>
+					<td>10</td>
+					<td>Durango</td>
+					<td class="tdNum">28,108.60</td>
+					<td class="tdNum">28,108.60</td><td class="tdNum">0.00</td>
+					<!--td class="tdNum">632,496.93</td-->
+				</tr>
+				
+				<tr>
+					<td>11</td>
+					<td>Guanajuato</td>
+					<td class="tdNum">147,135.89</td>
+					<td class="tdNum">147,135.89</td><td class="tdNum">0.00</td>
+					<!--td class="tdNum">10,697,817.67</td-->
+				</tr>
+				
+				<tr>
+					<td>12</td>
+					<td>Guerrero</td>
+					<td class="tdNum">42,944.86</td>
+					<td class="tdNum">42,944.86</td><td class="tdNum">0.00</td>
+					<!--td class="tdNum">1,895,253.08</td-->
+				</tr>
+				
+				<tr>
+					<td>13</td>
+					<td>Hidalgo</td>
+					<td class="tdNum">7,440.76</td>
+					<td class="tdNum">7,440.76</td><td class="tdNum">0.00</td>
+					<!--td class="tdNum">234,498.54</td-->
+				</tr>
+				
+				<tr>
+					<td>14</td>
+					<td>Jalisco</td>
+					<td class="tdNum">59,131.56</td>
+					<td class="tdNum">59,131.56</td><td class="tdNum">0.00</td>
+					<!--td class="tdNum">4,061,605.19</td-->
+				</tr>
+				
+				<tr>
+					<td>15</td>
+					<td>México</td>
+					<td class="tdNum">10,357.31</td>
+					<td class="tdNum">10,351.31</td><td class="tdNum">6.00</td>
+					<!--td class="tdNum">1,283,082.26</td-->
+				</tr>
+				
+				<tr>
+					<td>16</td>
+					<td>Michoacán</td>
+					<td class="tdNum">87,189.24</td>
+					<td class="tdNum">87,189.24</td><td class="tdNum">0.00</td>
+					<!--td class="tdNum">12,286,460.23</td-->
+				</tr>
+				
+				<tr>
+					<td>17</td>
+					<td>Morelos</td>
+					<td class="tdNum">9,134.50</td>
+					<td class="tdNum">9,134.50</td><td class="tdNum">0.00</td>
+					<!--td class="tdNum">1,117,660.31</td-->
+				</tr>
+				
+				<tr>
+					<td>18</td>
+					<td>Nayarit</td>
+					<td class="tdNum">52,299.85</td>
+					<td class="tdNum">52,231.35</td><td class="tdNum">68.50</td>
+					<!--td class="tdNum">2,373,436.08</td-->
+				</tr>
+				
+				<tr>
+					<td>19</td>
+					<td>Nuevo León</td>
+					<td class="tdNum">9,581.00</td>
+					<td class="tdNum">9,240.00</td><td class="tdNum">341.00</td>
+					<!--td class="tdNum">399,450.25</td-->
+				</tr>
+				
+				<tr>
+					<td>20</td>
+					<td>Oaxaca</td>
+					<td class="tdNum">33,069.10</td>
+					<td class="tdNum">33,069.10</td><td class="tdNum">0.00</td>
+					<!--td class="tdNum">1,074,018.63</td-->
+				</tr>
+				
+				<tr>
+					<td>21</td>
+					<td>Puebla</td>
+					<td class="tdNum">21,673.66</td>
+					<td class="tdNum">21,541.86</td><td class="tdNum">131.80</td>
+					<!--td class="tdNum">1,850,084.53</td-->
+				</tr>
+				
+				<tr>
+					<td>22</td>
+					<td>Querétaro</td>
+					<td class="tdNum">10,594.48</td>
+					<td class="tdNum">10,594.48</td><td class="tdNum">0.00</td>
+					<!--td class="tdNum">1,174,423.42</td-->
+				</tr>
+				
+				<tr>
+					<td>23</td>
+					<td>Quintana Roo</td>
+					<td class="tdNum">3,269.61</td>
+					<td class="tdNum">3,269.61</td><td class="tdNum">0.00</td>
+					<!--td class="tdNum">414,453.62</td-->
+				</tr>
+				
+				<tr>
+					<td>24</td>
+					<td>San Luis Potosí</td>
+					<td class="tdNum">24,893.00</td>
+					<td class="tdNum">24,893.00</td><td class="tdNum">0.00</td>
+					<!--td class="tdNum">1,622,745.03</td-->
+				</tr>
+				
+				<tr>
+					<td>25</td>
+					<td>Sinaloa</td>
+					<td class="tdNum">676,059.26</td>
+					<td class="tdNum">674,885.26</td><td class="tdNum">1,174.00</td>
+					<!--td class="tdNum">61,412,641.58</td-->
+				</tr>
+				
+				<tr>
+					<td>26</td>
+					<td>Sonora</td>
+					<td class="tdNum">368,240.00</td>
+					<td class="tdNum">368,240.00</td><td class="tdNum">0.00</td>
+					<!--td class="tdNum">26,753,277.41</td-->
+				</tr>
+				
+				<tr>
+					<td>27</td>
+					<td>Tabasco</td>
+					<td class="tdNum">14.00</td>
+					<td class="tdNum">14.00</td><td class="tdNum">0.00</td>
+					<!--td class="tdNum">5,698.21</td-->
+				</tr>
+				
+				<tr>
+					<td>28</td>
+					<td>Tamaulipas</td>
+					<td class="tdNum">291,384.93</td>
+					<td class="tdNum">291,341.93</td><td class="tdNum">43.00</td>
+					<!--td class="tdNum">9,299,627.48</td-->
+				</tr>
+				
+				<tr>
+					<td>29</td>
+					<td>Tlaxcala</td>
+					<td class="tdNum">1,292.00</td>
+					<td class="tdNum">1,292.00</td><td class="tdNum">0.00</td>
+					<!--td class="tdNum">49,826.48</td-->
+				</tr>
+				
+				<tr>
+					<td>30</td>
+					<td>Veracruz</td>
+					<td class="tdNum">7,875.60</td>
+					<td class="tdNum">7,875.60</td><td class="tdNum">0.00</td>
+					<!--td class="tdNum">374,242.91</td-->
+				</tr>
+				
+				<tr>
+					<td>31</td>
+					<td>Yucatán</td>
+					<td class="tdNum">9,197.10</td>
+					<td class="tdNum">9,197.10</td><td class="tdNum">0.00</td>
+					<!--td class="tdNum">683,431.43</td-->
+				</tr>
+				
+				<tr>
+					<td>32</td>
+					<td>Zacatecas</td>
+					<td class="tdNum">17,165.41</td>
+					<td class="tdNum">17,165.41</td><td class="tdNum">0.00</td>
+					<!--td class="tdNum">1,697,608.11</td-->
+				</tr>
+				
+				<tr><th colspan="2">Total</th>
+				<th class="tdNum">2,094,455.97</th>
+				<th class="tdNum">2,089,088.17</th><th class="tdNum">5,367.80</th>
+				<!--th class="tdNum">156,451,393.94</th-->
+			</tr>
+			
+			</table></div>
+</body>
+</html>

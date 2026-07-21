@@ -1,0 +1,7 @@
+variable,ciclo,ventana_inicio,ventana_fin,n_obs_serie
+sup_sembrada_ha,OI,2018-02-01,2026-04-01,99
+sup_cosechada_ha,OI,2018-02-01,2026-04-01,99
+sup_siniestrada_ha,OI,2018-01-01,2026-04-01,100
+sup_sembrada_ha,PV,2018-01-01,2026-04-01,100
+sup_cosechada_ha,PV,2018-01-01,2026-04-01,100
+sup_siniestrada_ha,PV,2018-01-01,2026-04-01,100

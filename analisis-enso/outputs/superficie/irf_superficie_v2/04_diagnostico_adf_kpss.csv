@@ -1,0 +1,7 @@
+variable,ciclo,n,ADF_stat,ADF_p,KPSS_stat,KPSS_p,veredicto,clasificacion_para_voto
+sup_sembrada_ha,OI,97,-7.2166,0.0,0.2911,0.1,COINCIDEN: estacionaria,estacionaria
+sup_sembrada_ha,PV,98,-13.7185,0.0,0.9552,0.01,CONFLICTO,no_estacionaria
+sup_cosechada_ha,OI,100,-9.1991,0.0,0.2641,0.1,COINCIDEN: estacionaria,estacionaria
+sup_cosechada_ha,PV,100,-1.5108,0.5282,0.1713,0.1,CONFLICTO,no_estacionaria
+sup_siniestrada_ha,OI,100,-5.7014,0.0,0.3933,0.08,COINCIDEN: estacionaria,estacionaria
+sup_siniestrada_ha,PV,100,-9.2797,0.0,0.0882,0.1,COINCIDEN: estacionaria,estacionaria

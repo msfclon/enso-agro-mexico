@@ -1,0 +1,82 @@
+2026-07-01 11:41:54 [INFO] Serie mensual construida: 1985-01-01 a 2026-05-01 (497 meses).
+2026-07-01 11:41:55 [INFO] Gráfica guardada en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\output\temperatura_nacional_stl.png
+2026-07-01 11:41:55 [INFO] CSV desestacionalizado guardado en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\output\tmed_promedio_desestacionalizado.csv
+2026-07-01 14:16:06 [INFO] [tmed] Serie mensual construida: 1985-01-01 a 2026-05-01 (497 meses).
+2026-07-01 14:16:07 [INFO] [tmed] Gráfica guardada en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\output\temperatura_nacional_stl.png
+2026-07-01 14:16:07 [INFO] [tmed] CSV desestacionalizado guardado en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\output\tmed_promedio_desestacionalizado.csv
+2026-07-01 14:16:07 [ERROR] [prec] No existe C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\output\prec_tidy.csv. Ejecuta primero process.py.
+2026-07-01 14:20:26 [INFO] [tmed] Serie mensual construida: 1985-01-01 a 2026-05-01 (497 meses).
+2026-07-01 14:20:27 [INFO] [tmed] Gráfica guardada en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\output\temperatura_nacional_stl.png
+2026-07-01 14:20:27 [INFO] [tmed] CSV desestacionalizado guardado en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\output\tmed_promedio_desestacionalizado.csv
+2026-07-01 14:20:27 [INFO] [prec] Serie mensual construida: 1985-01-01 a 2026-05-01 (497 meses).
+2026-07-01 14:20:28 [INFO] [prec] Gráfica guardada en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\output\precipitacion_nacional_stl.png
+2026-07-01 14:20:28 [INFO] [prec] CSV desestacionalizado guardado en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\output\prec_promedio_desestacionalizado.csv
+2026-07-03 12:40:50 [INFO] [tmed] Serie mensual construida: 1985-01-01 a 2026-05-01 (497 meses).
+2026-07-03 12:40:51 [INFO] [tmed] Gráfica guardada en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\output\temperatura_nacional_stl.png
+2026-07-03 12:40:51 [INFO] [tmed] CSV desestacionalizado guardado en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\output\tmed_promedio_desestacionalizado.csv
+2026-07-03 12:40:51 [INFO] [prec] Serie mensual construida: 1985-01-01 a 2026-05-01 (497 meses).
+2026-07-03 12:40:51 [INFO] [prec] Gráfica guardada en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\output\precipitacion_nacional_stl.png
+2026-07-03 12:40:51 [INFO] [prec] CSV desestacionalizado guardado en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\output\prec_promedio_desestacionalizado.csv
+2026-07-03 12:42:38 [INFO] [tmed] Serie mensual construida: 1985-01-01 a 2026-05-01 (497 meses).
+2026-07-03 12:42:38 [INFO] [tmed] Gráfica guardada en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\output\temperatura_nacional_stl.png
+2026-07-03 12:42:38 [INFO] [tmed] CSV desestacionalizado guardado en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\output\tmed_promedio_desestacionalizado.csv
+2026-07-03 12:42:38 [INFO] [prec] Serie mensual construida: 1985-01-01 a 2026-05-01 (497 meses).
+2026-07-03 12:42:39 [INFO] [prec] Gráfica guardada en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\output\precipitacion_nacional_stl.png
+2026-07-03 12:42:39 [INFO] [prec] CSV desestacionalizado guardado en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\output\prec_promedio_desestacionalizado.csv
+2026-07-03 12:44:56 [INFO] [tmed] Serie mensual construida: 1985-01-01 a 2026-05-01 (497 meses).
+2026-07-03 12:44:56 [INFO] [tmed] Gráfica guardada en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\output\temperatura_nacional_stl.png
+2026-07-03 12:44:56 [INFO] [tmed] CSV desestacionalizado guardado en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\output\tmed_promedio_desestacionalizado.csv
+2026-07-03 12:44:56 [INFO] [prec] Serie mensual construida: 1985-01-01 a 2026-05-01 (497 meses).
+2026-07-03 12:44:57 [INFO] [prec] Gráfica guardada en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\output\precipitacion_nacional_stl.png
+2026-07-03 12:44:57 [INFO] [prec] CSV desestacionalizado guardado en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\output\prec_promedio_desestacionalizado.csv
+2026-07-03 12:46:03 [INFO] [tmed] Serie mensual construida: 1985-01-01 a 2026-05-01 (497 meses).
+2026-07-03 12:46:03 [INFO] [tmed] Gráfica guardada en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\output\temperatura_nacional_stl.png
+2026-07-03 12:46:03 [INFO] [tmed] CSV desestacionalizado guardado en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\output\tmed_promedio_desestacionalizado.csv
+2026-07-03 12:46:03 [INFO] [prec] Serie mensual construida: 1985-01-01 a 2026-05-01 (497 meses).
+2026-07-03 12:46:04 [INFO] [prec] Gráfica guardada en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\output\precipitacion_nacional_stl.png
+2026-07-03 12:46:04 [INFO] [prec] CSV desestacionalizado guardado en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\output\prec_promedio_desestacionalizado.csv
+2026-07-03 12:52:17 [INFO] [tmed] Serie mensual construida: 1985-01-01 a 2026-05-01 (497 meses).
+2026-07-03 12:52:17 [INFO] [tmed] Gráfica guardada en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\output\temperatura_nacional_stl.png
+2026-07-03 12:52:17 [INFO] [tmed] CSV desestacionalizado guardado en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\output\tmed_promedio_desestacionalizado.csv
+2026-07-03 13:01:03 [INFO] [tmed] Serie mensual construida: 1985-01-01 a 2026-05-01 (497 meses).
+2026-07-03 13:01:03 [INFO] [tmed] Gráfica guardada en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\output\temperatura_nacional_stl.png
+2026-07-03 13:01:03 [INFO] [tmed] CSV desestacionalizado guardado en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\output\tmed_promedio_desestacionalizado.csv
+2026-07-03 13:01:03 [INFO] [prec] Serie mensual construida: 1985-01-01 a 2026-05-01 (497 meses).
+2026-07-03 13:01:04 [INFO] [prec] Gráfica guardada en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\output\precipitacion_nacional_stl.png
+2026-07-03 13:01:04 [INFO] [prec] CSV desestacionalizado guardado en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\output\prec_promedio_desestacionalizado.csv
+2026-07-03 13:03:12 [INFO] [tmed] Serie mensual construida: 1985-01-01 a 2026-05-01 (497 meses).
+2026-07-03 13:03:13 [INFO] [tmed] Gráfica guardada en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\output\temperatura_nacional_stl.png
+2026-07-03 13:03:13 [INFO] [tmed] CSV desestacionalizado guardado en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\output\tmed_promedio_desestacionalizado.csv
+2026-07-03 13:03:13 [INFO] [prec] Serie mensual construida: 1985-01-01 a 2026-05-01 (497 meses).
+2026-07-03 13:03:13 [INFO] [prec] Gráfica guardada en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\output\precipitacion_nacional_stl.png
+2026-07-03 13:03:13 [INFO] [prec] CSV desestacionalizado guardado en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\output\prec_promedio_desestacionalizado.csv
+2026-07-03 13:03:46 [INFO] [tmed] Serie mensual construida: 1985-01-01 a 2026-05-01 (497 meses).
+2026-07-03 13:03:47 [INFO] [tmed] Gráfica guardada en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\output\temperatura_nacional_stl.png
+2026-07-03 13:03:47 [INFO] [tmed] CSV desestacionalizado guardado en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\output\tmed_promedio_desestacionalizado.csv
+2026-07-03 13:03:47 [INFO] [prec] Serie mensual construida: 1985-01-01 a 2026-05-01 (497 meses).
+2026-07-03 13:03:47 [INFO] [prec] Gráfica guardada en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\output\precipitacion_nacional_stl.png
+2026-07-03 13:03:47 [INFO] [prec] CSV desestacionalizado guardado en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\output\prec_promedio_desestacionalizado.csv
+2026-07-03 13:28:48 [INFO] [tmed] Serie mensual construida: 1985-01-01 a 2026-05-01 (497 meses).
+2026-07-03 13:28:49 [INFO] [tmed] Gráfica guardada en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\output\temperatura_nacional_stl.png
+2026-07-03 13:28:49 [INFO] [tmed] CSV desestacionalizado guardado en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\output\tmed_promedio_desestacionalizado.csv
+2026-07-03 13:28:49 [INFO] [prec] Serie mensual construida: 1985-01-01 a 2026-05-01 (497 meses).
+2026-07-03 13:28:49 [INFO] [prec] Gráfica guardada en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\output\precipitacion_nacional_stl.png
+2026-07-03 13:28:49 [INFO] [prec] CSV desestacionalizado guardado en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\output\prec_promedio_desestacionalizado.csv
+2026-07-03 13:29:51 [INFO] [tmed] Serie mensual construida: 1985-01-01 a 2026-05-01 (497 meses).
+2026-07-03 13:29:51 [INFO] [tmed] Gráfica guardada en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\output\temperatura_nacional_stl.png
+2026-07-03 13:29:51 [INFO] [tmed] CSV desestacionalizado guardado en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\output\tmed_promedio_desestacionalizado.csv
+2026-07-03 13:29:51 [INFO] [prec] Serie mensual construida: 1985-01-01 a 2026-05-01 (497 meses).
+2026-07-03 13:29:52 [INFO] [prec] Gráfica guardada en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\output\precipitacion_nacional_stl.png
+2026-07-03 13:29:52 [INFO] [prec] CSV desestacionalizado guardado en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\output\prec_promedio_desestacionalizado.csv
+2026-07-03 14:05:51 [INFO] [tmed] Serie mensual construida: 1985-01-01 a 2026-05-01 (497 meses).
+2026-07-03 14:05:52 [INFO] [tmed] Gráfica guardada en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\output\temperatura_nacional_stl.png
+2026-07-03 14:05:52 [INFO] [tmed] CSV desestacionalizado guardado en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\output\tmed_promedio_desestacionalizado.csv
+2026-07-03 14:05:53 [INFO] [prec] Serie mensual construida: 1985-01-01 a 2026-05-01 (497 meses).
+2026-07-03 14:05:54 [INFO] [prec] Gráfica guardada en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\output\precipitacion_nacional_stl.png
+2026-07-03 14:05:54 [INFO] [prec] CSV desestacionalizado guardado en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\output\prec_promedio_desestacionalizado.csv
+2026-07-06 15:09:24 [INFO] [tmed] Serie mensual construida: 1985-01-01 a 2026-05-01 (497 meses).
+2026-07-06 15:09:25 [INFO] [tmed] Gráfica guardada en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\output\temperatura_nacional_stl.png
+2026-07-06 15:09:25 [INFO] [tmed] CSV desestacionalizado guardado en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\output\tmed_promedio_desestacionalizado.csv
+2026-07-06 15:09:25 [INFO] [prec] Serie mensual construida: 1985-01-01 a 2026-05-01 (497 meses).
+2026-07-06 15:09:25 [INFO] [prec] Gráfica guardada en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\output\precipitacion_nacional_stl.png
+2026-07-06 15:09:25 [INFO] [prec] CSV desestacionalizado guardado en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\output\prec_promedio_desestacionalizado.csv

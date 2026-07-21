@@ -1,0 +1,40 @@
+# Proyecto ENSO -- dependencias de Python.
+# Generado a partir de los imports reales de todos los scripts del proyecto
+# (ver INSTALAR_EN_OTRA_COMPUTADORA.md) + `pip freeze` de las versiones que
+# funcionan hoy (2026-07-16). Instalar con:
+#
+#   pip install -r requirements.txt
+#
+# Requiere Python 3.12 (ver INSTALAR_EN_OTRA_COMPUTADORA.md, paso 1).
+
+# --- Datos y calculo ---
+pandas==3.0.3
+numpy==2.4.6
+scipy==1.17.1
+statsmodels==0.14.6
+
+# --- Excel / HTML / PDF (lectura de fuentes crudas) ---
+openpyxl==3.1.5
+lxml==6.1.1
+beautifulsoup4==4.14.3
+pdfplumber==0.11.10
+
+# --- Geoespacial (monitor_sequia: ponderacion por area municipal) ---
+geopandas==1.1.4
+shapely==2.1.2
+pyproj==3.7.2
+pyogrio==0.13.0
+
+# --- Descarga / scraping ---
+requests==2.34.2
+playwright==1.61.0
+# Tras instalar el paquete, el navegador headless se instala aparte:
+#   playwright install chromium
+# (ver INSTALAR_EN_OTRA_COMPUTADORA.md, paso 3)
+
+# --- APIs con token ---
+INEGIpy==2.0.0
+python-dotenv==1.2.2
+
+# --- Graficas ---
+matplotlib==3.10.9

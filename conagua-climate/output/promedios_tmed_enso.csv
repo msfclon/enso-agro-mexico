@@ -1,0 +1,397 @@
+﻿estado,estacion,fase_enso,temp_media_promedio
+Aguascalientes,Invierno,El Niño,13.345714285714287
+Aguascalientes,Invierno,La Niña,13.90566037735849
+Aguascalientes,Invierno,Neutral,13.608108108108109
+Aguascalientes,Otoño,El Niño,17.519444444444446
+Aguascalientes,Otoño,La Niña,17.297826086956523
+Aguascalientes,Otoño,Neutral,17.6
+Aguascalientes,Primavera,El Niño,18.215384615384615
+Aguascalientes,Primavera,La Niña,19.0775
+Aguascalientes,Primavera,Neutral,19.435
+Aguascalientes,Verano,El Niño,20.2
+Aguascalientes,Verano,La Niña,20.568421052631578
+Aguascalientes,Verano,Neutral,20.457142857142856
+Baja California,Invierno,El Niño,13.285714285714286
+Baja California,Invierno,La Niña,13.758490566037736
+Baja California,Invierno,Neutral,13.856756756756758
+Baja California,Otoño,El Niño,20.783333333333335
+Baja California,Otoño,La Niña,20.797826086956523
+Baja California,Otoño,Neutral,21.178048780487803
+Baja California,Primavera,El Niño,17.534615384615385
+Baja California,Primavera,La Niña,17.6575
+Baja California,Primavera,Neutral,18.290000000000003
+Baja California,Verano,El Niño,24.75862068965517
+Baja California,Verano,La Niña,25.513157894736842
+Baja California,Verano,Neutral,25.28392857142857
+Baja California Sur,Invierno,El Niño,17.58857142857143
+Baja California Sur,Invierno,La Niña,18.013207547169813
+Baja California Sur,Invierno,Neutral,17.66216216216216
+Baja California Sur,Otoño,El Niño,24.866666666666667
+Baja California Sur,Otoño,La Niña,24.991304347826084
+Baja California Sur,Otoño,Neutral,24.975609756097562
+Baja California Sur,Primavera,El Niño,20.88076923076923
+Baja California Sur,Primavera,La Niña,21.1475
+Baja California Sur,Primavera,Neutral,21.68
+Baja California Sur,Verano,El Niño,27.475862068965515
+Baja California Sur,Verano,La Niña,27.805263157894736
+Baja California Sur,Verano,Neutral,27.707142857142856
+Campeche,Invierno,El Niño,23.92285714285714
+Campeche,Invierno,La Niña,24.116981132075473
+Campeche,Invierno,Neutral,24.05675675675676
+Campeche,Otoño,El Niño,26.46388888888889
+Campeche,Otoño,La Niña,26.48913043478261
+Campeche,Otoño,Neutral,26.463414634146343
+Campeche,Primavera,El Niño,27.634615384615383
+Campeche,Primavera,La Niña,27.9125
+Campeche,Primavera,Neutral,28.303333333333335
+Campeche,Verano,El Niño,28.00344827586207
+Campeche,Verano,La Niña,28.526315789473685
+Campeche,Verano,Neutral,28.176785714285717
+Chiapas,Invierno,El Niño,22.702857142857145
+Chiapas,Invierno,La Niña,22.743396226415097
+Chiapas,Invierno,Neutral,22.63783783783784
+Chiapas,Otoño,El Niño,24.308333333333334
+Chiapas,Otoño,La Niña,24.317391304347826
+Chiapas,Otoño,Neutral,24.17560975609756
+Chiapas,Primavera,El Niño,25.503846153846155
+Chiapas,Primavera,La Niña,25.4125
+Chiapas,Primavera,Neutral,25.948333333333334
+Chiapas,Verano,El Niño,25.03103448275862
+Chiapas,Verano,La Niña,25.528947368421054
+Chiapas,Verano,Neutral,25.332142857142856
+Chihuahua,Invierno,El Niño,10.485714285714286
+Chihuahua,Invierno,La Niña,11.186792452830188
+Chihuahua,Invierno,Neutral,10.57027027027027
+Chihuahua,Otoño,El Niño,18.202777777777776
+Chihuahua,Otoño,La Niña,18.4
+Chihuahua,Otoño,Neutral,18.048780487804876
+Chihuahua,Primavera,El Niño,17.146153846153847
+Chihuahua,Primavera,La Niña,18.7175
+Chihuahua,Primavera,Neutral,19.08833333333333
+Chihuahua,Verano,El Niño,24.53448275862069
+Chihuahua,Verano,La Niña,24.78684210526316
+Chihuahua,Verano,Neutral,24.478571428571428
+Ciudad de México,Invierno,El Niño,14.442857142857143
+Ciudad de México,Invierno,La Niña,14.728301886792453
+Ciudad de México,Invierno,Neutral,14.537837837837838
+Ciudad de México,Otoño,El Niño,16.424999999999997
+Ciudad de México,Otoño,La Niña,16.482608695652175
+Ciudad de México,Otoño,Neutral,16.417073170731708
+Ciudad de México,Primavera,El Niño,17.88076923076923
+Ciudad de México,Primavera,La Niña,18.3725
+Ciudad de México,Primavera,Neutral,18.55666666666667
+Ciudad de México,Verano,El Niño,17.548275862068966
+Ciudad de México,Verano,La Niña,18.57894736842105
+Ciudad de México,Verano,Neutral,17.9125
+Coahuila,Invierno,El Niño,13.617142857142857
+Coahuila,Invierno,La Niña,14.4
+Coahuila,Invierno,Neutral,13.694594594594594
+Coahuila,Otoño,El Niño,20.74722222222222
+Coahuila,Otoño,La Niña,21.241304347826087
+Coahuila,Otoño,Neutral,20.88780487804878
+Coahuila,Primavera,El Niño,20.29615384615385
+Coahuila,Primavera,La Niña,22.3325
+Coahuila,Primavera,Neutral,22.698333333333334
+Coahuila,Verano,El Niño,26.17241379310345
+Coahuila,Verano,La Niña,27.260526315789477
+Coahuila,Verano,Neutral,27.053571428571427
+Colima,Invierno,El Niño,24.154285714285713
+Colima,Invierno,La Niña,24.516981132075472
+Colima,Invierno,Neutral,24.15945945945946
+Colima,Otoño,El Niño,26.552777777777777
+Colima,Otoño,La Niña,26.917391304347827
+Colima,Otoño,Neutral,26.50243902439024
+Colima,Primavera,El Niño,25.03846153846154
+Colima,Primavera,La Niña,25.0475
+Colima,Primavera,Neutral,25.798333333333336
+Colima,Verano,El Niño,27.096551724137928
+Colima,Verano,La Niña,27.65526315789474
+Colima,Verano,Neutral,27.537499999999998
+Durango,Invierno,El Niño,12.117142857142857
+Durango,Invierno,La Niña,12.671698113207547
+Durango,Invierno,Neutral,12.22972972972973
+Durango,Otoño,El Niño,17.805555555555557
+Durango,Otoño,La Niña,17.817391304347826
+Durango,Otoño,Neutral,17.78048780487805
+Durango,Primavera,El Niño,17.753846153846155
+Durango,Primavera,La Niña,18.942500000000003
+Durango,Primavera,Neutral,19.31833333333333
+Durango,Verano,El Niño,22.275862068965516
+Durango,Verano,La Niña,22.492105263157896
+Durango,Verano,Neutral,22.417857142857144
+Estado de México,Invierno,El Niño,12.38
+Estado de México,Invierno,La Niña,12.424528301886792
+Estado de México,Invierno,Neutral,12.5
+Estado de México,Otoño,El Niño,14.677777777777777
+Estado de México,Otoño,La Niña,14.306521739130435
+Estado de México,Otoño,Neutral,14.775609756097559
+Estado de México,Primavera,El Niño,15.776923076923076
+Estado de México,Primavera,La Niña,15.997499999999999
+Estado de México,Primavera,Neutral,16.418333333333333
+Estado de México,Verano,El Niño,16.041379310344826
+Estado de México,Verano,La Niña,16.26842105263158
+Estado de México,Verano,Neutral,16.182142857142857
+Guanajuato,Invierno,El Niño,14.977142857142859
+Guanajuato,Invierno,La Niña,15.630188679245283
+Guanajuato,Invierno,Neutral,15.25945945945946
+Guanajuato,Otoño,El Niño,18.394444444444446
+Guanajuato,Otoño,La Niña,18.31086956521739
+Guanajuato,Otoño,Neutral,18.412195121951218
+Guanajuato,Primavera,El Niño,19.503846153846155
+Guanajuato,Primavera,La Niña,20.9725
+Guanajuato,Primavera,Neutral,20.83833333333333
+Guanajuato,Verano,El Niño,20.33103448275862
+Guanajuato,Verano,La Niña,21.05263157894737
+Guanajuato,Verano,Neutral,20.78392857142857
+Guerrero,Invierno,El Niño,23.697142857142858
+Guerrero,Invierno,La Niña,23.88679245283019
+Guerrero,Invierno,Neutral,23.910810810810812
+Guerrero,Otoño,El Niño,25.019444444444446
+Guerrero,Otoño,La Niña,24.928260869565218
+Guerrero,Otoño,Neutral,24.917073170731708
+Guerrero,Primavera,El Niño,26.273076923076925
+Guerrero,Primavera,La Niña,26.2175
+Guerrero,Primavera,Neutral,26.805
+Guerrero,Verano,El Niño,25.906896551724138
+Guerrero,Verano,La Niña,25.757894736842104
+Guerrero,Verano,Neutral,25.88214285714286
+Hidalgo,Invierno,El Niño,14.465714285714286
+Hidalgo,Invierno,La Niña,14.841509433962264
+Hidalgo,Invierno,Neutral,14.316216216216217
+Hidalgo,Otoño,El Niño,17.016666666666666
+Hidalgo,Otoño,La Niña,17.289130434782606
+Hidalgo,Otoño,Neutral,17.085365853658537
+Hidalgo,Primavera,El Niño,18.307692307692307
+Hidalgo,Primavera,La Niña,18.93
+Hidalgo,Primavera,Neutral,19.415000000000003
+Hidalgo,Verano,El Niño,18.620689655172413
+Hidalgo,Verano,La Niña,19.813157894736843
+Hidalgo,Verano,Neutral,19.426785714285717
+Jalisco,Invierno,El Niño,17.254285714285714
+Jalisco,Invierno,La Niña,17.849056603773583
+Jalisco,Invierno,Neutral,17.383783783783784
+Jalisco,Otoño,El Niño,20.875
+Jalisco,Otoño,La Niña,21.05
+Jalisco,Otoño,Neutral,20.81219512195122
+Jalisco,Primavera,El Niño,21.165384615384614
+Jalisco,Primavera,La Niña,21.9175
+Jalisco,Primavera,Neutral,22.308333333333334
+Jalisco,Verano,El Niño,22.92758620689655
+Jalisco,Verano,La Niña,23.260526315789473
+Jalisco,Verano,Neutral,23.057142857142857
+Michoacán,Invierno,El Niño,16.877142857142857
+Michoacán,Invierno,La Niña,17.2
+Michoacán,Invierno,Neutral,17.12702702702703
+Michoacán,Otoño,El Niño,19.619444444444444
+Michoacán,Otoño,La Niña,19.60217391304348
+Michoacán,Otoño,Neutral,19.63170731707317
+Michoacán,Primavera,El Niño,20.926923076923078
+Michoacán,Primavera,La Niña,21.232499999999998
+Michoacán,Primavera,Neutral,21.598333333333336
+Michoacán,Verano,El Niño,21.268965517241377
+Michoacán,Verano,La Niña,21.49473684210526
+Michoacán,Verano,Neutral,21.355357142857144
+Morelos,Invierno,El Niño,19.49142857142857
+Morelos,Invierno,La Niña,19.730188679245284
+Morelos,Invierno,Neutral,19.624324324324323
+Morelos,Otoño,El Niño,21.258333333333333
+Morelos,Otoño,La Niña,21.206521739130434
+Morelos,Otoño,Neutral,21.117073170731707
+Morelos,Primavera,El Niño,23.70384615384615
+Morelos,Primavera,La Niña,23.815
+Morelos,Primavera,Neutral,24.053333333333335
+Morelos,Verano,El Niño,22.624137931034483
+Morelos,Verano,La Niña,22.82894736842105
+Morelos,Verano,Neutral,22.405357142857145
+Nacional,Invierno,El Niño,17.07714285714286
+Nacional,Invierno,La Niña,17.271698113207545
+Nacional,Invierno,Neutral,17.227027027027027
+Nacional,Otoño,El Niño,21.541666666666668
+Nacional,Otoño,La Niña,21.77173913043478
+Nacional,Otoño,Neutral,21.592682926829266
+Nacional,Primavera,El Niño,21.426923076923078
+Nacional,Primavera,La Niña,22.0825
+Nacional,Primavera,Neutral,22.545
+Nacional,Verano,El Niño,24.13448275862069
+Nacional,Verano,La Niña,25.297368421052635
+Nacional,Verano,Neutral,24.794642857142858
+Nayarit,Invierno,El Niño,21.708571428571428
+Nayarit,Invierno,La Niña,22.03018867924528
+Nayarit,Invierno,Neutral,22.17297297297297
+Nayarit,Otoño,El Niño,26.427777777777777
+Nayarit,Otoño,La Niña,26.721739130434784
+Nayarit,Otoño,Neutral,26.46829268292683
+Nayarit,Primavera,El Niño,24.54615384615385
+Nayarit,Primavera,La Niña,24.7375
+Nayarit,Primavera,Neutral,25.561666666666667
+Nayarit,Verano,El Niño,27.910344827586208
+Nayarit,Verano,La Niña,28.02894736842105
+Nayarit,Verano,Neutral,28.10892857142857
+Nuevo León,Invierno,El Niño,14.385714285714286
+Nuevo León,Invierno,La Niña,15.420754716981131
+Nuevo León,Invierno,Neutral,14.41891891891892
+Nuevo León,Otoño,El Niño,20.83888888888889
+Nuevo León,Otoño,La Niña,21.61304347826087
+Nuevo León,Otoño,Neutral,20.72439024390244
+Nuevo León,Primavera,El Niño,20.823076923076922
+Nuevo León,Primavera,La Niña,22.5475
+Nuevo León,Primavera,Neutral,22.240000000000002
+Nuevo León,Verano,El Niño,25.344827586206897
+Nuevo León,Verano,La Niña,27.06578947368421
+Nuevo León,Verano,Neutral,26.230357142857144
+Oaxaca,Invierno,El Niño,20.928571428571427
+Oaxaca,Invierno,La Niña,20.9811320754717
+Oaxaca,Invierno,Neutral,20.813513513513513
+Oaxaca,Otoño,El Niño,23.1
+Oaxaca,Otoño,La Niña,22.839130434782607
+Oaxaca,Otoño,Neutral,22.68536585365854
+Oaxaca,Primavera,El Niño,23.66923076923077
+Oaxaca,Primavera,La Niña,24.27
+Oaxaca,Primavera,Neutral,24.888333333333332
+Oaxaca,Verano,El Niño,23.57586206896552
+Oaxaca,Verano,La Niña,24.371052631578948
+Oaxaca,Verano,Neutral,24.223214285714285
+Puebla,Invierno,El Niño,15.2
+Puebla,Invierno,La Niña,15.513207547169813
+Puebla,Invierno,Neutral,15.462162162162162
+Puebla,Otoño,El Niño,17.72222222222222
+Puebla,Otoño,La Niña,17.495652173913044
+Puebla,Otoño,Neutral,17.817073170731707
+Puebla,Primavera,El Niño,18.846153846153847
+Puebla,Primavera,La Niña,19.2425
+Puebla,Primavera,Neutral,19.601666666666667
+Puebla,Verano,El Niño,19.193103448275863
+Puebla,Verano,La Niña,19.455263157894734
+Puebla,Verano,Neutral,19.348214285714285
+Querétaro,Invierno,El Niño,15.462857142857144
+Querétaro,Invierno,La Niña,15.852830188679246
+Querétaro,Invierno,Neutral,15.645945945945945
+Querétaro,Otoño,El Niño,18.458333333333332
+Querétaro,Otoño,La Niña,18.30217391304348
+Querétaro,Otoño,Neutral,18.51707317073171
+Querétaro,Primavera,El Niño,19.91923076923077
+Querétaro,Primavera,La Niña,20.494999999999997
+Querétaro,Primavera,Neutral,21.058333333333334
+Querétaro,Verano,El Niño,20.513793103448275
+Querétaro,Verano,La Niña,21.142105263157895
+Querétaro,Verano,Neutral,20.81964285714286
+Quintana Roo,Invierno,El Niño,23.96
+Quintana Roo,Invierno,La Niña,24.29245283018868
+Quintana Roo,Invierno,Neutral,24.032432432432433
+Quintana Roo,Otoño,El Niño,26.797222222222224
+Quintana Roo,Otoño,La Niña,26.94347826086957
+Quintana Roo,Otoño,Neutral,26.75121951219512
+Quintana Roo,Primavera,El Niño,26.72307692307692
+Quintana Roo,Primavera,La Niña,26.839999999999996
+Quintana Roo,Primavera,Neutral,27.26833333333333
+Quintana Roo,Verano,El Niño,27.917241379310347
+Quintana Roo,Verano,La Niña,28.576315789473686
+Quintana Roo,Verano,Neutral,28.42142857142857
+San Luis Potosí,Invierno,El Niño,17.16
+San Luis Potosí,Invierno,La Niña,17.91509433962264
+San Luis Potosí,Invierno,Neutral,16.94864864864865
+San Luis Potosí,Otoño,El Niño,21.686111111111114
+San Luis Potosí,Otoño,La Niña,22.15
+San Luis Potosí,Otoño,Neutral,21.690243902439022
+San Luis Potosí,Primavera,El Niño,22.299999999999997
+San Luis Potosí,Primavera,La Niña,23.7975
+San Luis Potosí,Primavera,Neutral,24.05666666666667
+San Luis Potosí,Verano,El Niño,24.2
+San Luis Potosí,Verano,La Niña,25.739473684210527
+San Luis Potosí,Verano,Neutral,25.458928571428572
+Sinaloa,Invierno,El Niño,19.877142857142857
+Sinaloa,Invierno,La Niña,20.143396226415092
+Sinaloa,Invierno,Neutral,20.048648648648648
+Sinaloa,Otoño,El Niño,26.75277777777778
+Sinaloa,Otoño,La Niña,26.95
+Sinaloa,Otoño,Neutral,26.71707317073171
+Sinaloa,Primavera,El Niño,23.77692307692308
+Sinaloa,Primavera,La Niña,24.09
+Sinaloa,Primavera,Neutral,24.715
+Sinaloa,Verano,El Niño,29.889655172413793
+Sinaloa,Verano,La Niña,29.821052631578947
+Sinaloa,Verano,Neutral,29.73392857142857
+Sonora,Invierno,El Niño,14.72
+Sonora,Invierno,La Niña,15.21320754716981
+Sonora,Invierno,Neutral,15.116216216216214
+Sonora,Otoño,El Niño,23.691666666666666
+Sonora,Otoño,La Niña,23.93913043478261
+Sonora,Otoño,Neutral,23.873170731707315
+Sonora,Primavera,El Niño,20.638461538461538
+Sonora,Primavera,La Niña,21.335
+Sonora,Primavera,Neutral,21.85
+Sonora,Verano,El Niño,29.682758620689654
+Sonora,Verano,La Niña,29.986842105263158
+Sonora,Verano,Neutral,29.530357142857145
+Tabasco,Invierno,El Niño,24.205714285714286
+Tabasco,Invierno,La Niña,24.098113207547172
+Tabasco,Invierno,Neutral,24.262162162162163
+Tabasco,Otoño,El Niño,27.163888888888888
+Tabasco,Otoño,La Niña,26.589130434782607
+Tabasco,Otoño,Neutral,27.095121951219515
+Tabasco,Primavera,El Niño,28.053846153846152
+Tabasco,Primavera,La Niña,27.875
+Tabasco,Primavera,Neutral,28.555
+Tabasco,Verano,El Niño,29.00344827586207
+Tabasco,Verano,La Niña,28.71578947368421
+Tabasco,Verano,Neutral,28.623214285714287
+Tamaulipas,Invierno,El Niño,18.042857142857144
+Tamaulipas,Invierno,La Niña,18.579245283018867
+Tamaulipas,Invierno,Neutral,18.16216216216216
+Tamaulipas,Otoño,El Niño,24.21388888888889
+Tamaulipas,Otoño,La Niña,24.434782608695652
+Tamaulipas,Otoño,Neutral,24.202439024390245
+Tamaulipas,Primavera,El Niño,23.99230769230769
+Tamaulipas,Primavera,La Niña,25.1575
+Tamaulipas,Primavera,Neutral,25.490000000000002
+Tamaulipas,Verano,El Niño,28.193103448275863
+Tamaulipas,Verano,La Niña,28.873684210526317
+Tamaulipas,Verano,Neutral,28.669642857142858
+Tlaxcala,Invierno,El Niño,12.242857142857142
+Tlaxcala,Invierno,La Niña,12.383018867924527
+Tlaxcala,Invierno,Neutral,12.294594594594594
+Tlaxcala,Otoño,El Niño,14.58888888888889
+Tlaxcala,Otoño,La Niña,14.376086956521737
+Tlaxcala,Otoño,Neutral,14.541463414634148
+Tlaxcala,Primavera,El Niño,15.742307692307692
+Tlaxcala,Primavera,La Niña,15.719999999999999
+Tlaxcala,Primavera,Neutral,16.25166666666667
+Tlaxcala,Verano,El Niño,15.837931034482759
+Tlaxcala,Verano,La Niña,16.186842105263157
+Tlaxcala,Verano,Neutral,15.866071428571429
+Veracruz,Invierno,El Niño,19.52
+Veracruz,Invierno,La Niña,19.58867924528302
+Veracruz,Invierno,Neutral,19.481081081081083
+Veracruz,Otoño,El Niño,23.108333333333334
+Veracruz,Otoño,La Niña,22.804347826086957
+Veracruz,Otoño,Neutral,23.09512195121951
+Veracruz,Primavera,El Niño,23.61923076923077
+Veracruz,Primavera,La Niña,24.169999999999998
+Veracruz,Primavera,Neutral,24.721666666666668
+Veracruz,Verano,El Niño,25.23793103448276
+Veracruz,Verano,La Niña,25.242105263157896
+Veracruz,Verano,Neutral,25.173214285714288
+Yucatán,Invierno,El Niño,23.51142857142857
+Yucatán,Invierno,La Niña,23.754716981132077
+Yucatán,Invierno,Neutral,23.75135135135135
+Yucatán,Otoño,El Niño,26.541666666666668
+Yucatán,Otoño,La Niña,26.26086956521739
+Yucatán,Otoño,Neutral,26.404878048780485
+Yucatán,Primavera,El Niño,27.111538461538462
+Yucatán,Primavera,La Niña,27.3225
+Yucatán,Primavera,Neutral,27.790000000000003
+Yucatán,Verano,El Niño,28.082758620689653
+Yucatán,Verano,La Niña,28.428947368421053
+Yucatán,Verano,Neutral,28.20357142857143
+Zacatecas,Invierno,El Niño,12.817142857142857
+Zacatecas,Invierno,La Niña,13.516981132075472
+Zacatecas,Invierno,Neutral,12.994594594594595
+Zacatecas,Otoño,El Niño,17.219444444444445
+Zacatecas,Otoño,La Niña,17.178260869565218
+Zacatecas,Otoño,Neutral,17.33170731707317
+Zacatecas,Primavera,El Niño,17.857692307692307
+Zacatecas,Primavera,La Niña,18.85
+Zacatecas,Primavera,Neutral,19.025
+Zacatecas,Verano,El Niño,20.49310344827586
+Zacatecas,Verano,La Niña,20.75263157894737
+Zacatecas,Verano,Neutral,20.530357142857145

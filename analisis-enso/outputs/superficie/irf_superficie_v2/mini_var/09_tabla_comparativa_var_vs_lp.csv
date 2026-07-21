@@ -1,0 +1,7 @@
+variable,ciclo,p_bic,n_efectivo,obs_por_parametro,estable,modulo_max,h_sig_lp,h_sig_var,aspereza_lp,aspereza_var,h_convergencia_estable_var
+sup_sembrada_ha,OI,2,95,19.0,True,0.8879,[],[],1.1098,0.118,0
+sup_sembrada_ha,PV,2,96,19.2,True,0.8897,[],[0],1.5393,0.265,1
+sup_cosechada_ha,OI,2,98,19.6,True,0.8951,[5],[],1.0816,0.0916,0
+sup_cosechada_ha,PV,2,98,19.6,True,0.8863,"[9, 10]",[],2.396,0.4509,0
+sup_siniestrada_ha,OI,2,98,19.6,True,0.8964,"[2, 10]","[3, 4]",2.5818,0.6385,5
+sup_siniestrada_ha,PV,2,98,19.6,True,0.8975,[],"[3, 4, 5]",1.8237,0.3755,6

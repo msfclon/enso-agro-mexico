@@ -1,0 +1,6 @@
+variable,ciclo,fecha_corte,flujo_ha
+sup_sembrada_ha,OI,2019-09-01,-0.01
+sup_sembrada_ha,OI,2025-04-01,-195.0
+sup_sembrada_ha,OI,2026-04-01,-2.15
+sup_sembrada_ha,PV,2022-12-01,-8.0
+sup_sembrada_ha,PV,2026-01-01,-132.0

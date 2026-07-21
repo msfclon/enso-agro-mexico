@@ -1,0 +1,837 @@
+2026-07-01 07:45:05 [INFO] 1985: descargado correctamente (131539 bytes) -> C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\1985.pdf
+2026-07-01 07:45:06 [INFO] 1986: descargado correctamente (131676 bytes) -> C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\1986.pdf
+2026-07-01 07:45:07 [INFO] 1987: descargado correctamente (131506 bytes) -> C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\1987.pdf
+2026-07-01 07:45:08 [INFO] 1988: descargado correctamente (131669 bytes) -> C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\1988.pdf
+2026-07-01 07:45:08 [INFO] 1989: descargado correctamente (131622 bytes) -> C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\1989.pdf
+2026-07-01 07:45:09 [INFO] 1990: descargado correctamente (131461 bytes) -> C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\1990.pdf
+2026-07-01 07:45:10 [INFO] 1991: descargado correctamente (131430 bytes) -> C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\1991.pdf
+2026-07-01 07:45:11 [INFO] 1992: descargado correctamente (131651 bytes) -> C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\1992.pdf
+2026-07-01 07:45:12 [INFO] 1993: descargado correctamente (131612 bytes) -> C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\1993.pdf
+2026-07-01 07:45:12 [INFO] 1994: descargado correctamente (131476 bytes) -> C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\1994.pdf
+2026-07-01 07:45:13 [INFO] 1995: descargado correctamente (131653 bytes) -> C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\1995.pdf
+2026-07-01 07:45:14 [INFO] 1996: descargado correctamente (131570 bytes) -> C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\1996.pdf
+2026-07-01 07:45:15 [INFO] 1997: descargado correctamente (131656 bytes) -> C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\1997.pdf
+2026-07-01 07:45:16 [INFO] 1998: descargado correctamente (131523 bytes) -> C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\1998.pdf
+2026-07-01 07:45:16 [INFO] 1999: descargado correctamente (131499 bytes) -> C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\1999.pdf
+2026-07-01 07:45:17 [INFO] 2000: descargado correctamente (131504 bytes) -> C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\2000.pdf
+2026-07-01 07:45:18 [INFO] 2001: descargado correctamente (131642 bytes) -> C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\2001.pdf
+2026-07-01 07:45:19 [INFO] 2002: descargado correctamente (131408 bytes) -> C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\2002.pdf
+2026-07-01 07:45:20 [INFO] 2003: descargado correctamente (131511 bytes) -> C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\2003.pdf
+2026-07-01 07:45:20 [INFO] 2004: descargado correctamente (131481 bytes) -> C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\2004.pdf
+2026-07-01 07:46:15 [INFO] 1985: ya existe en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\1985.pdf, se omite descarga.
+2026-07-01 07:46:15 [INFO] 1986: ya existe en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\1986.pdf, se omite descarga.
+2026-07-01 07:46:15 [INFO] 1987: ya existe en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\1987.pdf, se omite descarga.
+2026-07-01 07:46:15 [INFO] 1988: ya existe en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\1988.pdf, se omite descarga.
+2026-07-01 07:46:15 [INFO] 1989: ya existe en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\1989.pdf, se omite descarga.
+2026-07-01 07:46:15 [INFO] 1990: ya existe en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\1990.pdf, se omite descarga.
+2026-07-01 07:46:15 [INFO] 1991: ya existe en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\1991.pdf, se omite descarga.
+2026-07-01 07:46:15 [INFO] 1992: ya existe en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\1992.pdf, se omite descarga.
+2026-07-01 07:46:15 [INFO] 1993: ya existe en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\1993.pdf, se omite descarga.
+2026-07-01 07:46:15 [INFO] 1994: ya existe en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\1994.pdf, se omite descarga.
+2026-07-01 07:46:15 [INFO] 1995: ya existe en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\1995.pdf, se omite descarga.
+2026-07-01 07:46:15 [INFO] 1996: ya existe en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\1996.pdf, se omite descarga.
+2026-07-01 07:46:15 [INFO] 1997: ya existe en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\1997.pdf, se omite descarga.
+2026-07-01 07:46:15 [INFO] 1998: ya existe en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\1998.pdf, se omite descarga.
+2026-07-01 07:46:15 [INFO] 1999: ya existe en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\1999.pdf, se omite descarga.
+2026-07-01 07:46:15 [INFO] 2000: ya existe en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\2000.pdf, se omite descarga.
+2026-07-01 07:46:15 [INFO] 2001: ya existe en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\2001.pdf, se omite descarga.
+2026-07-01 07:46:15 [INFO] 2002: ya existe en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\2002.pdf, se omite descarga.
+2026-07-01 07:46:15 [INFO] 2003: ya existe en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\2003.pdf, se omite descarga.
+2026-07-01 07:46:15 [INFO] 2004: ya existe en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\2004.pdf, se omite descarga.
+2026-07-01 07:46:15 [INFO] 2005: descargado correctamente (131653 bytes) -> C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\2005.pdf
+2026-07-01 07:46:16 [INFO] 2006: descargado correctamente (131651 bytes) -> C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\2006.pdf
+2026-07-01 07:46:17 [INFO] 2007: descargado correctamente (131690 bytes) -> C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\2007.pdf
+2026-07-01 07:46:18 [INFO] 2008: descargado correctamente (131657 bytes) -> C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\2008.pdf
+2026-07-01 07:46:18 [INFO] 2009: descargado correctamente (131656 bytes) -> C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\2009.pdf
+2026-07-01 07:46:19 [INFO] 2010: descargado correctamente (131515 bytes) -> C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\2010.pdf
+2026-07-01 07:46:20 [INFO] 2011: descargado correctamente (131638 bytes) -> C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\2011.pdf
+2026-07-01 07:46:21 [INFO] 2012: descargado correctamente (131631 bytes) -> C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\2012.pdf
+2026-07-01 07:46:22 [INFO] 2013: descargado correctamente (131630 bytes) -> C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\2013.pdf
+2026-07-01 07:46:22 [INFO] 2014: descargado correctamente (131330 bytes) -> C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\2014.pdf
+2026-07-01 07:46:23 [INFO] 2015: descargado correctamente (131644 bytes) -> C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\2015.pdf
+2026-07-01 07:46:24 [INFO] 2016: descargado correctamente (131700 bytes) -> C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\2016.pdf
+2026-07-01 07:46:25 [INFO] 2017: descargado correctamente (131413 bytes) -> C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\2017.pdf
+2026-07-01 07:46:25 [INFO] 2018: descargado correctamente (131497 bytes) -> C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\2018.pdf
+2026-07-01 07:46:26 [INFO] 2019: descargado correctamente (131467 bytes) -> C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\2019.pdf
+2026-07-01 07:46:27 [INFO] 2020: descargado correctamente (131630 bytes) -> C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\2020.pdf
+2026-07-01 07:46:28 [INFO] 2021: descargado correctamente (131616 bytes) -> C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\2021.pdf
+2026-07-01 07:46:29 [INFO] 2022: descargado correctamente (131698 bytes) -> C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\2022.pdf
+2026-07-01 07:46:29 [INFO] 2023: descargado correctamente (131685 bytes) -> C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\2023.pdf
+2026-07-01 07:46:30 [INFO] 2024: descargado correctamente (131638 bytes) -> C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\2024.pdf
+2026-07-01 07:46:31 [INFO] 2025: descargado correctamente (131547 bytes) -> C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\2025.pdf
+2026-07-01 07:46:32 [INFO] 2026: descargado correctamente (109670 bytes) -> C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\2026.pdf
+2026-07-01 07:46:32 [INFO] Resumen: 42 PDFs disponibles, 0 no disponibles.
+2026-07-01 14:14:25 [INFO] [tmed] 1985: ya existe en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\1985.pdf, se omite descarga.
+2026-07-01 14:14:25 [INFO] [tmed] 1986: ya existe en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\1986.pdf, se omite descarga.
+2026-07-01 14:14:25 [INFO] [tmed] 1987: ya existe en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\1987.pdf, se omite descarga.
+2026-07-01 14:14:25 [INFO] [tmed] 1988: ya existe en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\1988.pdf, se omite descarga.
+2026-07-01 14:14:25 [INFO] [tmed] 1989: ya existe en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\1989.pdf, se omite descarga.
+2026-07-01 14:14:25 [INFO] [tmed] 1990: ya existe en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\1990.pdf, se omite descarga.
+2026-07-01 14:14:25 [INFO] [tmed] 1991: ya existe en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\1991.pdf, se omite descarga.
+2026-07-01 14:14:25 [INFO] [tmed] 1992: ya existe en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\1992.pdf, se omite descarga.
+2026-07-01 14:14:25 [INFO] [tmed] 1993: ya existe en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\1993.pdf, se omite descarga.
+2026-07-01 14:14:25 [INFO] [tmed] 1994: ya existe en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\1994.pdf, se omite descarga.
+2026-07-01 14:14:25 [INFO] [tmed] 1995: ya existe en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\1995.pdf, se omite descarga.
+2026-07-01 14:14:25 [INFO] [tmed] 1996: ya existe en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\1996.pdf, se omite descarga.
+2026-07-01 14:14:25 [INFO] [tmed] 1997: ya existe en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\1997.pdf, se omite descarga.
+2026-07-01 14:14:25 [INFO] [tmed] 1998: ya existe en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\1998.pdf, se omite descarga.
+2026-07-01 14:14:25 [INFO] [tmed] 1999: ya existe en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\1999.pdf, se omite descarga.
+2026-07-01 14:14:25 [INFO] [tmed] 2000: ya existe en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\2000.pdf, se omite descarga.
+2026-07-01 14:14:25 [INFO] [tmed] 2001: ya existe en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\2001.pdf, se omite descarga.
+2026-07-01 14:14:25 [INFO] [tmed] 2002: ya existe en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\2002.pdf, se omite descarga.
+2026-07-01 14:14:25 [INFO] [tmed] 2003: ya existe en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\2003.pdf, se omite descarga.
+2026-07-01 14:14:25 [INFO] [tmed] 2004: ya existe en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\2004.pdf, se omite descarga.
+2026-07-01 14:14:25 [INFO] [tmed] 2005: ya existe en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\2005.pdf, se omite descarga.
+2026-07-01 14:14:25 [INFO] [tmed] 2006: ya existe en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\2006.pdf, se omite descarga.
+2026-07-01 14:14:25 [INFO] [tmed] 2007: ya existe en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\2007.pdf, se omite descarga.
+2026-07-01 14:14:25 [INFO] [tmed] 2008: ya existe en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\2008.pdf, se omite descarga.
+2026-07-01 14:14:25 [INFO] [tmed] 2009: ya existe en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\2009.pdf, se omite descarga.
+2026-07-01 14:14:25 [INFO] [tmed] 2010: ya existe en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\2010.pdf, se omite descarga.
+2026-07-01 14:14:25 [INFO] [tmed] 2011: ya existe en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\2011.pdf, se omite descarga.
+2026-07-01 14:14:25 [INFO] [tmed] 2012: ya existe en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\2012.pdf, se omite descarga.
+2026-07-01 14:14:25 [INFO] [tmed] 2013: ya existe en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\2013.pdf, se omite descarga.
+2026-07-01 14:14:25 [INFO] [tmed] 2014: ya existe en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\2014.pdf, se omite descarga.
+2026-07-01 14:14:25 [INFO] [tmed] 2015: ya existe en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\2015.pdf, se omite descarga.
+2026-07-01 14:14:25 [INFO] [tmed] 2016: ya existe en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\2016.pdf, se omite descarga.
+2026-07-01 14:14:25 [INFO] [tmed] 2017: ya existe en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\2017.pdf, se omite descarga.
+2026-07-01 14:14:25 [INFO] [tmed] 2018: ya existe en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\2018.pdf, se omite descarga.
+2026-07-01 14:14:25 [INFO] [tmed] 2019: ya existe en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\2019.pdf, se omite descarga.
+2026-07-01 14:14:25 [INFO] [tmed] 2020: ya existe en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\2020.pdf, se omite descarga.
+2026-07-01 14:14:25 [INFO] [tmed] 2021: ya existe en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\2021.pdf, se omite descarga.
+2026-07-01 14:14:25 [INFO] [tmed] 2022: ya existe en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\2022.pdf, se omite descarga.
+2026-07-01 14:14:25 [INFO] [tmed] 2023: ya existe en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\2023.pdf, se omite descarga.
+2026-07-01 14:14:25 [INFO] [tmed] 2024: ya existe en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\2024.pdf, se omite descarga.
+2026-07-01 14:14:25 [INFO] [tmed] 2025: ya existe en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\2025.pdf, se omite descarga.
+2026-07-01 14:14:25 [INFO] [tmed] 2026: ya existe en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\2026.pdf, se omite descarga.
+2026-07-01 14:14:25 [INFO] [tmed] Resumen: 42 PDFs disponibles, 0 no disponibles.
+2026-07-01 14:14:25 [INFO] [prec] 1985: descargado correctamente (132578 bytes) -> C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\prec\1985.pdf
+2026-07-01 14:14:26 [INFO] [prec] 1986: descargado correctamente (132532 bytes) -> C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\prec\1986.pdf
+2026-07-01 14:14:27 [INFO] [prec] 1987: descargado correctamente (132565 bytes) -> C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\prec\1987.pdf
+2026-07-01 14:14:28 [INFO] [prec] 1988: descargado correctamente (132526 bytes) -> C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\prec\1988.pdf
+2026-07-01 14:14:28 [INFO] [prec] 1989: descargado correctamente (132519 bytes) -> C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\prec\1989.pdf
+2026-07-01 14:14:29 [INFO] [prec] 1990: descargado correctamente (132422 bytes) -> C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\prec\1990.pdf
+2026-07-01 14:14:30 [INFO] [prec] 1991: descargado correctamente (132542 bytes) -> C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\prec\1991.pdf
+2026-07-01 14:14:31 [INFO] [prec] 1992: descargado correctamente (132606 bytes) -> C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\prec\1992.pdf
+2026-07-01 14:14:32 [INFO] [prec] 1993: descargado correctamente (132527 bytes) -> C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\prec\1993.pdf
+2026-07-01 14:14:32 [INFO] [prec] 1994: descargado correctamente (132302 bytes) -> C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\prec\1994.pdf
+2026-07-01 14:14:33 [INFO] [prec] 1995: descargado correctamente (132371 bytes) -> C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\prec\1995.pdf
+2026-07-01 14:14:34 [INFO] [prec] 1996: descargado correctamente (132311 bytes) -> C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\prec\1996.pdf
+2026-07-01 14:14:36 [INFO] [prec] 1997: descargado correctamente (132596 bytes) -> C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\prec\1997.pdf
+2026-07-01 14:14:36 [INFO] [prec] 1998: descargado correctamente (132430 bytes) -> C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\prec\1998.pdf
+2026-07-01 14:14:37 [INFO] [prec] 1999: descargado correctamente (132408 bytes) -> C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\prec\1999.pdf
+2026-07-01 14:14:38 [INFO] [prec] 2000: descargado correctamente (132473 bytes) -> C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\prec\2000.pdf
+2026-07-01 14:14:39 [INFO] [prec] 2001: descargado correctamente (132532 bytes) -> C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\prec\2001.pdf
+2026-07-01 14:14:40 [INFO] [prec] 2002: descargado correctamente (132564 bytes) -> C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\prec\2002.pdf
+2026-07-01 14:14:41 [INFO] [prec] 2003: descargado correctamente (132472 bytes) -> C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\prec\2003.pdf
+2026-07-01 14:14:43 [INFO] [prec] 2004: descargado correctamente (132331 bytes) -> C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\prec\2004.pdf
+2026-07-01 14:14:44 [INFO] [prec] 2005: descargado correctamente (132496 bytes) -> C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\prec\2005.pdf
+2026-07-01 14:14:45 [INFO] [prec] 2006: descargado correctamente (132555 bytes) -> C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\prec\2006.pdf
+2026-07-01 14:14:46 [INFO] [prec] 2007: descargado correctamente (132574 bytes) -> C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\prec\2007.pdf
+2026-07-01 14:14:47 [INFO] [prec] 2008: descargado correctamente (132224 bytes) -> C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\prec\2008.pdf
+2026-07-01 14:14:48 [INFO] [prec] 2009: descargado correctamente (132522 bytes) -> C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\prec\2009.pdf
+2026-07-01 14:14:49 [INFO] [prec] 2010: descargado correctamente (132505 bytes) -> C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\prec\2010.pdf
+2026-07-01 14:14:50 [INFO] [prec] 2011: descargado correctamente (132389 bytes) -> C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\prec\2011.pdf
+2026-07-01 14:14:51 [INFO] [prec] 2012: descargado correctamente (132548 bytes) -> C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\prec\2012.pdf
+2026-07-01 14:14:52 [INFO] [prec] 2013: descargado correctamente (132589 bytes) -> C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\prec\2013.pdf
+2026-07-01 14:14:53 [INFO] [prec] 2014: descargado correctamente (132325 bytes) -> C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\prec\2014.pdf
+2026-07-01 14:14:54 [INFO] [prec] 2015: descargado correctamente (132660 bytes) -> C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\prec\2015.pdf
+2026-07-01 14:14:55 [INFO] [prec] 2016: descargado correctamente (132577 bytes) -> C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\prec\2016.pdf
+2026-07-01 14:14:56 [INFO] [prec] 2017: descargado correctamente (132341 bytes) -> C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\prec\2017.pdf
+2026-07-01 14:14:57 [INFO] [prec] 2018: descargado correctamente (132571 bytes) -> C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\prec\2018.pdf
+2026-07-01 14:14:58 [INFO] [prec] 2019: descargado correctamente (132540 bytes) -> C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\prec\2019.pdf
+2026-07-01 14:14:59 [INFO] [prec] 2020: descargado correctamente (132531 bytes) -> C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\prec\2020.pdf
+2026-07-01 14:15:00 [INFO] [prec] 2021: descargado correctamente (132494 bytes) -> C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\prec\2021.pdf
+2026-07-01 14:15:01 [INFO] [prec] 2022: descargado correctamente (132244 bytes) -> C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\prec\2022.pdf
+2026-07-01 14:15:02 [INFO] [prec] 2023: descargado correctamente (132493 bytes) -> C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\prec\2023.pdf
+2026-07-01 14:15:03 [INFO] [prec] 2024: descargado correctamente (132332 bytes) -> C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\prec\2024.pdf
+2026-07-01 14:15:04 [INFO] [prec] 2025: descargado correctamente (132586 bytes) -> C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\prec\2025.pdf
+2026-07-01 14:15:05 [INFO] [prec] 2026: descargado correctamente (112959 bytes) -> C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\raw\prec\2026.pdf
+2026-07-01 14:15:05 [INFO] [prec] Resumen: 42 PDFs disponibles, 0 no disponibles.
+2026-07-16 13:21:39 [INFO] [tmed] 1985: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1985.pdf, se omite descarga.
+2026-07-16 13:21:39 [INFO] [tmed] 1986: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1986.pdf, se omite descarga.
+2026-07-16 13:21:39 [INFO] [tmed] 1987: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1987.pdf, se omite descarga.
+2026-07-16 13:21:39 [INFO] [tmed] 1988: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1988.pdf, se omite descarga.
+2026-07-16 13:21:39 [INFO] [tmed] 1989: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1989.pdf, se omite descarga.
+2026-07-16 13:21:39 [INFO] [tmed] 1990: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1990.pdf, se omite descarga.
+2026-07-16 13:21:39 [INFO] [tmed] 1991: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1991.pdf, se omite descarga.
+2026-07-16 13:21:39 [INFO] [tmed] 1992: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1992.pdf, se omite descarga.
+2026-07-16 13:21:39 [INFO] [tmed] 1993: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1993.pdf, se omite descarga.
+2026-07-16 13:21:39 [INFO] [tmed] 1994: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1994.pdf, se omite descarga.
+2026-07-16 13:21:39 [INFO] [tmed] 1995: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1995.pdf, se omite descarga.
+2026-07-16 13:21:39 [INFO] [tmed] 1996: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1996.pdf, se omite descarga.
+2026-07-16 13:21:39 [INFO] [tmed] 1997: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1997.pdf, se omite descarga.
+2026-07-16 13:21:39 [INFO] [tmed] 1998: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1998.pdf, se omite descarga.
+2026-07-16 13:21:39 [INFO] [tmed] 1999: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1999.pdf, se omite descarga.
+2026-07-16 13:21:39 [INFO] [tmed] 2000: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2000.pdf, se omite descarga.
+2026-07-16 13:21:39 [INFO] [tmed] 2001: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2001.pdf, se omite descarga.
+2026-07-16 13:21:39 [INFO] [tmed] 2002: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2002.pdf, se omite descarga.
+2026-07-16 13:21:39 [INFO] [tmed] 2003: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2003.pdf, se omite descarga.
+2026-07-16 13:21:39 [INFO] [tmed] 2004: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2004.pdf, se omite descarga.
+2026-07-16 13:21:39 [INFO] [tmed] 2005: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2005.pdf, se omite descarga.
+2026-07-16 13:21:39 [INFO] [tmed] 2006: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2006.pdf, se omite descarga.
+2026-07-16 13:21:39 [INFO] [tmed] 2007: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2007.pdf, se omite descarga.
+2026-07-16 13:21:39 [INFO] [tmed] 2008: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2008.pdf, se omite descarga.
+2026-07-16 13:21:39 [INFO] [tmed] 2009: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2009.pdf, se omite descarga.
+2026-07-16 13:21:39 [INFO] [tmed] 2010: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2010.pdf, se omite descarga.
+2026-07-16 13:21:39 [INFO] [tmed] 2011: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2011.pdf, se omite descarga.
+2026-07-16 13:21:39 [INFO] [tmed] 2012: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2012.pdf, se omite descarga.
+2026-07-16 13:21:39 [INFO] [tmed] 2013: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2013.pdf, se omite descarga.
+2026-07-16 13:21:39 [INFO] [tmed] 2014: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2014.pdf, se omite descarga.
+2026-07-16 13:21:39 [INFO] [tmed] 2015: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2015.pdf, se omite descarga.
+2026-07-16 13:21:39 [INFO] [tmed] 2016: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2016.pdf, se omite descarga.
+2026-07-16 13:21:39 [INFO] [tmed] 2017: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2017.pdf, se omite descarga.
+2026-07-16 13:21:39 [INFO] [tmed] 2018: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2018.pdf, se omite descarga.
+2026-07-16 13:21:39 [INFO] [tmed] 2019: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2019.pdf, se omite descarga.
+2026-07-16 13:21:39 [INFO] [tmed] 2020: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2020.pdf, se omite descarga.
+2026-07-16 13:21:39 [INFO] [tmed] 2021: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2021.pdf, se omite descarga.
+2026-07-16 13:21:39 [INFO] [tmed] 2022: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2022.pdf, se omite descarga.
+2026-07-16 13:21:39 [INFO] [tmed] 2023: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2023.pdf, se omite descarga.
+2026-07-16 13:21:39 [INFO] [tmed] 2024: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2024.pdf, se omite descarga.
+2026-07-16 13:21:39 [INFO] [tmed] 2025: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2025.pdf, se omite descarga.
+2026-07-16 13:21:39 [INFO] [tmed] 2026: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2026.pdf, se omite descarga.
+2026-07-16 13:21:39 [INFO] [tmed] Resumen: 42 PDFs disponibles, 0 no disponibles.
+2026-07-16 13:21:39 [INFO] [prec] 1985: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1985.pdf, se omite descarga.
+2026-07-16 13:21:39 [INFO] [prec] 1986: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1986.pdf, se omite descarga.
+2026-07-16 13:21:39 [INFO] [prec] 1987: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1987.pdf, se omite descarga.
+2026-07-16 13:21:39 [INFO] [prec] 1988: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1988.pdf, se omite descarga.
+2026-07-16 13:21:39 [INFO] [prec] 1989: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1989.pdf, se omite descarga.
+2026-07-16 13:21:39 [INFO] [prec] 1990: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1990.pdf, se omite descarga.
+2026-07-16 13:21:39 [INFO] [prec] 1991: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1991.pdf, se omite descarga.
+2026-07-16 13:21:39 [INFO] [prec] 1992: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1992.pdf, se omite descarga.
+2026-07-16 13:21:39 [INFO] [prec] 1993: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1993.pdf, se omite descarga.
+2026-07-16 13:21:39 [INFO] [prec] 1994: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1994.pdf, se omite descarga.
+2026-07-16 13:21:39 [INFO] [prec] 1995: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1995.pdf, se omite descarga.
+2026-07-16 13:21:39 [INFO] [prec] 1996: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1996.pdf, se omite descarga.
+2026-07-16 13:21:39 [INFO] [prec] 1997: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1997.pdf, se omite descarga.
+2026-07-16 13:21:39 [INFO] [prec] 1998: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1998.pdf, se omite descarga.
+2026-07-16 13:21:39 [INFO] [prec] 1999: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1999.pdf, se omite descarga.
+2026-07-16 13:21:39 [INFO] [prec] 2000: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2000.pdf, se omite descarga.
+2026-07-16 13:21:39 [INFO] [prec] 2001: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2001.pdf, se omite descarga.
+2026-07-16 13:21:39 [INFO] [prec] 2002: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2002.pdf, se omite descarga.
+2026-07-16 13:21:39 [INFO] [prec] 2003: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2003.pdf, se omite descarga.
+2026-07-16 13:21:39 [INFO] [prec] 2004: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2004.pdf, se omite descarga.
+2026-07-16 13:21:39 [INFO] [prec] 2005: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2005.pdf, se omite descarga.
+2026-07-16 13:21:39 [INFO] [prec] 2006: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2006.pdf, se omite descarga.
+2026-07-16 13:21:39 [INFO] [prec] 2007: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2007.pdf, se omite descarga.
+2026-07-16 13:21:39 [INFO] [prec] 2008: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2008.pdf, se omite descarga.
+2026-07-16 13:21:39 [INFO] [prec] 2009: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2009.pdf, se omite descarga.
+2026-07-16 13:21:39 [INFO] [prec] 2010: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2010.pdf, se omite descarga.
+2026-07-16 13:21:39 [INFO] [prec] 2011: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2011.pdf, se omite descarga.
+2026-07-16 13:21:39 [INFO] [prec] 2012: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2012.pdf, se omite descarga.
+2026-07-16 13:21:39 [INFO] [prec] 2013: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2013.pdf, se omite descarga.
+2026-07-16 13:21:39 [INFO] [prec] 2014: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2014.pdf, se omite descarga.
+2026-07-16 13:21:39 [INFO] [prec] 2015: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2015.pdf, se omite descarga.
+2026-07-16 13:21:39 [INFO] [prec] 2016: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2016.pdf, se omite descarga.
+2026-07-16 13:21:39 [INFO] [prec] 2017: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2017.pdf, se omite descarga.
+2026-07-16 13:21:39 [INFO] [prec] 2018: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2018.pdf, se omite descarga.
+2026-07-16 13:21:39 [INFO] [prec] 2019: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2019.pdf, se omite descarga.
+2026-07-16 13:21:39 [INFO] [prec] 2020: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2020.pdf, se omite descarga.
+2026-07-16 13:21:39 [INFO] [prec] 2021: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2021.pdf, se omite descarga.
+2026-07-16 13:21:39 [INFO] [prec] 2022: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2022.pdf, se omite descarga.
+2026-07-16 13:21:39 [INFO] [prec] 2023: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2023.pdf, se omite descarga.
+2026-07-16 13:21:39 [INFO] [prec] 2024: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2024.pdf, se omite descarga.
+2026-07-16 13:21:39 [INFO] [prec] 2025: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2025.pdf, se omite descarga.
+2026-07-16 13:21:39 [INFO] [prec] 2026: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2026.pdf, se omite descarga.
+2026-07-16 13:21:39 [INFO] [prec] Resumen: 42 PDFs disponibles, 0 no disponibles.
+2026-07-16 13:33:11 [INFO] [tmed] 1985: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1985.pdf, se omite descarga.
+2026-07-16 13:33:11 [INFO] [tmed] 1986: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1986.pdf, se omite descarga.
+2026-07-16 13:33:11 [INFO] [tmed] 1987: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1987.pdf, se omite descarga.
+2026-07-16 13:33:11 [INFO] [tmed] 1988: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1988.pdf, se omite descarga.
+2026-07-16 13:33:11 [INFO] [tmed] 1989: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1989.pdf, se omite descarga.
+2026-07-16 13:33:11 [INFO] [tmed] 1990: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1990.pdf, se omite descarga.
+2026-07-16 13:33:11 [INFO] [tmed] 1991: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1991.pdf, se omite descarga.
+2026-07-16 13:33:11 [INFO] [tmed] 1992: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1992.pdf, se omite descarga.
+2026-07-16 13:33:11 [INFO] [tmed] 1993: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1993.pdf, se omite descarga.
+2026-07-16 13:33:11 [INFO] [tmed] 1994: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1994.pdf, se omite descarga.
+2026-07-16 13:33:11 [INFO] [tmed] 1995: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1995.pdf, se omite descarga.
+2026-07-16 13:33:11 [INFO] [tmed] 1996: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1996.pdf, se omite descarga.
+2026-07-16 13:33:11 [INFO] [tmed] 1997: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1997.pdf, se omite descarga.
+2026-07-16 13:33:11 [INFO] [tmed] 1998: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1998.pdf, se omite descarga.
+2026-07-16 13:33:11 [INFO] [tmed] 1999: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1999.pdf, se omite descarga.
+2026-07-16 13:33:11 [INFO] [tmed] 2000: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2000.pdf, se omite descarga.
+2026-07-16 13:33:11 [INFO] [tmed] 2001: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2001.pdf, se omite descarga.
+2026-07-16 13:33:11 [INFO] [tmed] 2002: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2002.pdf, se omite descarga.
+2026-07-16 13:33:11 [INFO] [tmed] 2003: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2003.pdf, se omite descarga.
+2026-07-16 13:33:11 [INFO] [tmed] 2004: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2004.pdf, se omite descarga.
+2026-07-16 13:33:11 [INFO] [tmed] 2005: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2005.pdf, se omite descarga.
+2026-07-16 13:33:11 [INFO] [tmed] 2006: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2006.pdf, se omite descarga.
+2026-07-16 13:33:11 [INFO] [tmed] 2007: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2007.pdf, se omite descarga.
+2026-07-16 13:33:11 [INFO] [tmed] 2008: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2008.pdf, se omite descarga.
+2026-07-16 13:33:11 [INFO] [tmed] 2009: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2009.pdf, se omite descarga.
+2026-07-16 13:33:11 [INFO] [tmed] 2010: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2010.pdf, se omite descarga.
+2026-07-16 13:33:11 [INFO] [tmed] 2011: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2011.pdf, se omite descarga.
+2026-07-16 13:33:11 [INFO] [tmed] 2012: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2012.pdf, se omite descarga.
+2026-07-16 13:33:11 [INFO] [tmed] 2013: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2013.pdf, se omite descarga.
+2026-07-16 13:33:11 [INFO] [tmed] 2014: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2014.pdf, se omite descarga.
+2026-07-16 13:33:11 [INFO] [tmed] 2015: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2015.pdf, se omite descarga.
+2026-07-16 13:33:11 [INFO] [tmed] 2016: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2016.pdf, se omite descarga.
+2026-07-16 13:33:11 [INFO] [tmed] 2017: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2017.pdf, se omite descarga.
+2026-07-16 13:33:11 [INFO] [tmed] 2018: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2018.pdf, se omite descarga.
+2026-07-16 13:33:11 [INFO] [tmed] 2019: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2019.pdf, se omite descarga.
+2026-07-16 13:33:11 [INFO] [tmed] 2020: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2020.pdf, se omite descarga.
+2026-07-16 13:33:11 [INFO] [tmed] 2021: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2021.pdf, se omite descarga.
+2026-07-16 13:33:11 [INFO] [tmed] 2022: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2022.pdf, se omite descarga.
+2026-07-16 13:33:11 [INFO] [tmed] 2023: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2023.pdf, se omite descarga.
+2026-07-16 13:33:11 [INFO] [tmed] 2024: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2024.pdf, se omite descarga.
+2026-07-16 13:33:11 [INFO] [tmed] 2025: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2025.pdf, se omite descarga.
+2026-07-16 13:33:11 [INFO] [tmed] 2026: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2026.pdf, se omite descarga.
+2026-07-16 13:33:11 [INFO] [tmed] Resumen: 42 PDFs disponibles, 0 no disponibles.
+2026-07-16 13:33:11 [INFO] [prec] 1985: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1985.pdf, se omite descarga.
+2026-07-16 13:33:11 [INFO] [prec] 1986: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1986.pdf, se omite descarga.
+2026-07-16 13:33:11 [INFO] [prec] 1987: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1987.pdf, se omite descarga.
+2026-07-16 13:33:11 [INFO] [prec] 1988: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1988.pdf, se omite descarga.
+2026-07-16 13:33:11 [INFO] [prec] 1989: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1989.pdf, se omite descarga.
+2026-07-16 13:33:11 [INFO] [prec] 1990: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1990.pdf, se omite descarga.
+2026-07-16 13:33:11 [INFO] [prec] 1991: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1991.pdf, se omite descarga.
+2026-07-16 13:33:11 [INFO] [prec] 1992: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1992.pdf, se omite descarga.
+2026-07-16 13:33:11 [INFO] [prec] 1993: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1993.pdf, se omite descarga.
+2026-07-16 13:33:11 [INFO] [prec] 1994: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1994.pdf, se omite descarga.
+2026-07-16 13:33:11 [INFO] [prec] 1995: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1995.pdf, se omite descarga.
+2026-07-16 13:33:11 [INFO] [prec] 1996: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1996.pdf, se omite descarga.
+2026-07-16 13:33:11 [INFO] [prec] 1997: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1997.pdf, se omite descarga.
+2026-07-16 13:33:11 [INFO] [prec] 1998: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1998.pdf, se omite descarga.
+2026-07-16 13:33:11 [INFO] [prec] 1999: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1999.pdf, se omite descarga.
+2026-07-16 13:33:11 [INFO] [prec] 2000: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2000.pdf, se omite descarga.
+2026-07-16 13:33:11 [INFO] [prec] 2001: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2001.pdf, se omite descarga.
+2026-07-16 13:33:11 [INFO] [prec] 2002: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2002.pdf, se omite descarga.
+2026-07-16 13:33:11 [INFO] [prec] 2003: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2003.pdf, se omite descarga.
+2026-07-16 13:33:11 [INFO] [prec] 2004: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2004.pdf, se omite descarga.
+2026-07-16 13:33:11 [INFO] [prec] 2005: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2005.pdf, se omite descarga.
+2026-07-16 13:33:11 [INFO] [prec] 2006: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2006.pdf, se omite descarga.
+2026-07-16 13:33:11 [INFO] [prec] 2007: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2007.pdf, se omite descarga.
+2026-07-16 13:33:11 [INFO] [prec] 2008: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2008.pdf, se omite descarga.
+2026-07-16 13:33:11 [INFO] [prec] 2009: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2009.pdf, se omite descarga.
+2026-07-16 13:33:11 [INFO] [prec] 2010: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2010.pdf, se omite descarga.
+2026-07-16 13:33:11 [INFO] [prec] 2011: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2011.pdf, se omite descarga.
+2026-07-16 13:33:11 [INFO] [prec] 2012: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2012.pdf, se omite descarga.
+2026-07-16 13:33:11 [INFO] [prec] 2013: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2013.pdf, se omite descarga.
+2026-07-16 13:33:11 [INFO] [prec] 2014: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2014.pdf, se omite descarga.
+2026-07-16 13:33:11 [INFO] [prec] 2015: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2015.pdf, se omite descarga.
+2026-07-16 13:33:11 [INFO] [prec] 2016: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2016.pdf, se omite descarga.
+2026-07-16 13:33:11 [INFO] [prec] 2017: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2017.pdf, se omite descarga.
+2026-07-16 13:33:11 [INFO] [prec] 2018: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2018.pdf, se omite descarga.
+2026-07-16 13:33:11 [INFO] [prec] 2019: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2019.pdf, se omite descarga.
+2026-07-16 13:33:11 [INFO] [prec] 2020: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2020.pdf, se omite descarga.
+2026-07-16 13:33:11 [INFO] [prec] 2021: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2021.pdf, se omite descarga.
+2026-07-16 13:33:11 [INFO] [prec] 2022: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2022.pdf, se omite descarga.
+2026-07-16 13:33:11 [INFO] [prec] 2023: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2023.pdf, se omite descarga.
+2026-07-16 13:33:11 [INFO] [prec] 2024: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2024.pdf, se omite descarga.
+2026-07-16 13:33:11 [INFO] [prec] 2025: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2025.pdf, se omite descarga.
+2026-07-16 13:33:11 [INFO] [prec] 2026: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2026.pdf, se omite descarga.
+2026-07-16 13:33:11 [INFO] [prec] Resumen: 42 PDFs disponibles, 0 no disponibles.
+2026-07-16 14:08:51 [INFO] [tmed] 1985: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1985.pdf, se omite descarga.
+2026-07-16 14:08:51 [INFO] [tmed] 1986: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1986.pdf, se omite descarga.
+2026-07-16 14:08:51 [INFO] [tmed] 1987: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1987.pdf, se omite descarga.
+2026-07-16 14:08:51 [INFO] [tmed] 1988: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1988.pdf, se omite descarga.
+2026-07-16 14:08:51 [INFO] [tmed] 1989: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1989.pdf, se omite descarga.
+2026-07-16 14:08:51 [INFO] [tmed] 1990: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1990.pdf, se omite descarga.
+2026-07-16 14:08:51 [INFO] [tmed] 1991: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1991.pdf, se omite descarga.
+2026-07-16 14:08:51 [INFO] [tmed] 1992: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1992.pdf, se omite descarga.
+2026-07-16 14:08:51 [INFO] [tmed] 1993: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1993.pdf, se omite descarga.
+2026-07-16 14:08:51 [INFO] [tmed] 1994: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1994.pdf, se omite descarga.
+2026-07-16 14:08:51 [INFO] [tmed] 1995: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1995.pdf, se omite descarga.
+2026-07-16 14:08:51 [INFO] [tmed] 1996: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1996.pdf, se omite descarga.
+2026-07-16 14:08:51 [INFO] [tmed] 1997: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1997.pdf, se omite descarga.
+2026-07-16 14:08:51 [INFO] [tmed] 1998: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1998.pdf, se omite descarga.
+2026-07-16 14:08:51 [INFO] [tmed] 1999: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1999.pdf, se omite descarga.
+2026-07-16 14:08:51 [INFO] [tmed] 2000: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2000.pdf, se omite descarga.
+2026-07-16 14:08:51 [INFO] [tmed] 2001: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2001.pdf, se omite descarga.
+2026-07-16 14:08:51 [INFO] [tmed] 2002: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2002.pdf, se omite descarga.
+2026-07-16 14:08:51 [INFO] [tmed] 2003: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2003.pdf, se omite descarga.
+2026-07-16 14:08:51 [INFO] [tmed] 2004: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2004.pdf, se omite descarga.
+2026-07-16 14:08:51 [INFO] [tmed] 2005: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2005.pdf, se omite descarga.
+2026-07-16 14:08:51 [INFO] [tmed] 2006: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2006.pdf, se omite descarga.
+2026-07-16 14:08:51 [INFO] [tmed] 2007: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2007.pdf, se omite descarga.
+2026-07-16 14:08:51 [INFO] [tmed] 2008: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2008.pdf, se omite descarga.
+2026-07-16 14:08:51 [INFO] [tmed] 2009: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2009.pdf, se omite descarga.
+2026-07-16 14:08:51 [INFO] [tmed] 2010: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2010.pdf, se omite descarga.
+2026-07-16 14:08:51 [INFO] [tmed] 2011: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2011.pdf, se omite descarga.
+2026-07-16 14:08:51 [INFO] [tmed] 2012: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2012.pdf, se omite descarga.
+2026-07-16 14:08:51 [INFO] [tmed] 2013: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2013.pdf, se omite descarga.
+2026-07-16 14:08:51 [INFO] [tmed] 2014: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2014.pdf, se omite descarga.
+2026-07-16 14:08:51 [INFO] [tmed] 2015: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2015.pdf, se omite descarga.
+2026-07-16 14:08:51 [INFO] [tmed] 2016: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2016.pdf, se omite descarga.
+2026-07-16 14:08:51 [INFO] [tmed] 2017: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2017.pdf, se omite descarga.
+2026-07-16 14:08:51 [INFO] [tmed] 2018: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2018.pdf, se omite descarga.
+2026-07-16 14:08:51 [INFO] [tmed] 2019: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2019.pdf, se omite descarga.
+2026-07-16 14:08:51 [INFO] [tmed] 2020: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2020.pdf, se omite descarga.
+2026-07-16 14:08:51 [INFO] [tmed] 2021: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2021.pdf, se omite descarga.
+2026-07-16 14:08:51 [INFO] [tmed] 2022: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2022.pdf, se omite descarga.
+2026-07-16 14:08:51 [INFO] [tmed] 2023: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2023.pdf, se omite descarga.
+2026-07-16 14:08:51 [INFO] [tmed] 2024: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2024.pdf, se omite descarga.
+2026-07-16 14:08:51 [INFO] [tmed] 2025: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2025.pdf, se omite descarga.
+2026-07-16 14:08:51 [INFO] [tmed] 2026: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2026.pdf, se omite descarga.
+2026-07-16 14:08:51 [INFO] [tmed] Resumen: 42 PDFs disponibles, 0 no disponibles.
+2026-07-16 14:08:51 [INFO] [prec] 1985: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1985.pdf, se omite descarga.
+2026-07-16 14:08:51 [INFO] [prec] 1986: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1986.pdf, se omite descarga.
+2026-07-16 14:08:51 [INFO] [prec] 1987: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1987.pdf, se omite descarga.
+2026-07-16 14:08:51 [INFO] [prec] 1988: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1988.pdf, se omite descarga.
+2026-07-16 14:08:51 [INFO] [prec] 1989: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1989.pdf, se omite descarga.
+2026-07-16 14:08:51 [INFO] [prec] 1990: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1990.pdf, se omite descarga.
+2026-07-16 14:08:51 [INFO] [prec] 1991: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1991.pdf, se omite descarga.
+2026-07-16 14:08:51 [INFO] [prec] 1992: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1992.pdf, se omite descarga.
+2026-07-16 14:08:51 [INFO] [prec] 1993: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1993.pdf, se omite descarga.
+2026-07-16 14:08:51 [INFO] [prec] 1994: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1994.pdf, se omite descarga.
+2026-07-16 14:08:51 [INFO] [prec] 1995: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1995.pdf, se omite descarga.
+2026-07-16 14:08:51 [INFO] [prec] 1996: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1996.pdf, se omite descarga.
+2026-07-16 14:08:51 [INFO] [prec] 1997: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1997.pdf, se omite descarga.
+2026-07-16 14:08:51 [INFO] [prec] 1998: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1998.pdf, se omite descarga.
+2026-07-16 14:08:51 [INFO] [prec] 1999: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1999.pdf, se omite descarga.
+2026-07-16 14:08:51 [INFO] [prec] 2000: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2000.pdf, se omite descarga.
+2026-07-16 14:08:51 [INFO] [prec] 2001: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2001.pdf, se omite descarga.
+2026-07-16 14:08:51 [INFO] [prec] 2002: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2002.pdf, se omite descarga.
+2026-07-16 14:08:51 [INFO] [prec] 2003: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2003.pdf, se omite descarga.
+2026-07-16 14:08:51 [INFO] [prec] 2004: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2004.pdf, se omite descarga.
+2026-07-16 14:08:51 [INFO] [prec] 2005: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2005.pdf, se omite descarga.
+2026-07-16 14:08:51 [INFO] [prec] 2006: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2006.pdf, se omite descarga.
+2026-07-16 14:08:51 [INFO] [prec] 2007: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2007.pdf, se omite descarga.
+2026-07-16 14:08:51 [INFO] [prec] 2008: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2008.pdf, se omite descarga.
+2026-07-16 14:08:51 [INFO] [prec] 2009: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2009.pdf, se omite descarga.
+2026-07-16 14:08:51 [INFO] [prec] 2010: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2010.pdf, se omite descarga.
+2026-07-16 14:08:51 [INFO] [prec] 2011: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2011.pdf, se omite descarga.
+2026-07-16 14:08:51 [INFO] [prec] 2012: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2012.pdf, se omite descarga.
+2026-07-16 14:08:51 [INFO] [prec] 2013: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2013.pdf, se omite descarga.
+2026-07-16 14:08:51 [INFO] [prec] 2014: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2014.pdf, se omite descarga.
+2026-07-16 14:08:51 [INFO] [prec] 2015: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2015.pdf, se omite descarga.
+2026-07-16 14:08:51 [INFO] [prec] 2016: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2016.pdf, se omite descarga.
+2026-07-16 14:08:51 [INFO] [prec] 2017: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2017.pdf, se omite descarga.
+2026-07-16 14:08:51 [INFO] [prec] 2018: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2018.pdf, se omite descarga.
+2026-07-16 14:08:51 [INFO] [prec] 2019: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2019.pdf, se omite descarga.
+2026-07-16 14:08:51 [INFO] [prec] 2020: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2020.pdf, se omite descarga.
+2026-07-16 14:08:51 [INFO] [prec] 2021: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2021.pdf, se omite descarga.
+2026-07-16 14:08:51 [INFO] [prec] 2022: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2022.pdf, se omite descarga.
+2026-07-16 14:08:51 [INFO] [prec] 2023: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2023.pdf, se omite descarga.
+2026-07-16 14:08:51 [INFO] [prec] 2024: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2024.pdf, se omite descarga.
+2026-07-16 14:08:51 [INFO] [prec] 2025: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2025.pdf, se omite descarga.
+2026-07-16 14:08:51 [INFO] [prec] 2026: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2026.pdf, se omite descarga.
+2026-07-16 14:08:51 [INFO] [prec] Resumen: 42 PDFs disponibles, 0 no disponibles.
+2026-07-16 14:15:43 [INFO] [tmed] 1985: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1985.pdf, se omite descarga.
+2026-07-16 14:15:43 [INFO] [tmed] 1986: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1986.pdf, se omite descarga.
+2026-07-16 14:15:43 [INFO] [tmed] 1987: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1987.pdf, se omite descarga.
+2026-07-16 14:15:43 [INFO] [tmed] 1988: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1988.pdf, se omite descarga.
+2026-07-16 14:15:43 [INFO] [tmed] 1989: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1989.pdf, se omite descarga.
+2026-07-16 14:15:43 [INFO] [tmed] 1990: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1990.pdf, se omite descarga.
+2026-07-16 14:15:43 [INFO] [tmed] 1991: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1991.pdf, se omite descarga.
+2026-07-16 14:15:43 [INFO] [tmed] 1992: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1992.pdf, se omite descarga.
+2026-07-16 14:15:43 [INFO] [tmed] 1993: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1993.pdf, se omite descarga.
+2026-07-16 14:15:43 [INFO] [tmed] 1994: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1994.pdf, se omite descarga.
+2026-07-16 14:15:43 [INFO] [tmed] 1995: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1995.pdf, se omite descarga.
+2026-07-16 14:15:43 [INFO] [tmed] 1996: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1996.pdf, se omite descarga.
+2026-07-16 14:15:43 [INFO] [tmed] 1997: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1997.pdf, se omite descarga.
+2026-07-16 14:15:43 [INFO] [tmed] 1998: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1998.pdf, se omite descarga.
+2026-07-16 14:15:43 [INFO] [tmed] 1999: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1999.pdf, se omite descarga.
+2026-07-16 14:15:43 [INFO] [tmed] 2000: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2000.pdf, se omite descarga.
+2026-07-16 14:15:43 [INFO] [tmed] 2001: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2001.pdf, se omite descarga.
+2026-07-16 14:15:43 [INFO] [tmed] 2002: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2002.pdf, se omite descarga.
+2026-07-16 14:15:43 [INFO] [tmed] 2003: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2003.pdf, se omite descarga.
+2026-07-16 14:15:43 [INFO] [tmed] 2004: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2004.pdf, se omite descarga.
+2026-07-16 14:15:43 [INFO] [tmed] 2005: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2005.pdf, se omite descarga.
+2026-07-16 14:15:43 [INFO] [tmed] 2006: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2006.pdf, se omite descarga.
+2026-07-16 14:15:43 [INFO] [tmed] 2007: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2007.pdf, se omite descarga.
+2026-07-16 14:15:43 [INFO] [tmed] 2008: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2008.pdf, se omite descarga.
+2026-07-16 14:15:43 [INFO] [tmed] 2009: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2009.pdf, se omite descarga.
+2026-07-16 14:15:43 [INFO] [tmed] 2010: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2010.pdf, se omite descarga.
+2026-07-16 14:15:43 [INFO] [tmed] 2011: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2011.pdf, se omite descarga.
+2026-07-16 14:15:43 [INFO] [tmed] 2012: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2012.pdf, se omite descarga.
+2026-07-16 14:15:43 [INFO] [tmed] 2013: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2013.pdf, se omite descarga.
+2026-07-16 14:15:43 [INFO] [tmed] 2014: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2014.pdf, se omite descarga.
+2026-07-16 14:15:43 [INFO] [tmed] 2015: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2015.pdf, se omite descarga.
+2026-07-16 14:15:43 [INFO] [tmed] 2016: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2016.pdf, se omite descarga.
+2026-07-16 14:15:43 [INFO] [tmed] 2017: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2017.pdf, se omite descarga.
+2026-07-16 14:15:43 [INFO] [tmed] 2018: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2018.pdf, se omite descarga.
+2026-07-16 14:15:43 [INFO] [tmed] 2019: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2019.pdf, se omite descarga.
+2026-07-16 14:15:43 [INFO] [tmed] 2020: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2020.pdf, se omite descarga.
+2026-07-16 14:15:43 [INFO] [tmed] 2021: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2021.pdf, se omite descarga.
+2026-07-16 14:15:43 [INFO] [tmed] 2022: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2022.pdf, se omite descarga.
+2026-07-16 14:15:43 [INFO] [tmed] 2023: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2023.pdf, se omite descarga.
+2026-07-16 14:15:43 [INFO] [tmed] 2024: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2024.pdf, se omite descarga.
+2026-07-16 14:15:43 [INFO] [tmed] 2025: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2025.pdf, se omite descarga.
+2026-07-16 14:15:43 [INFO] [tmed] 2026: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2026.pdf, se omite descarga.
+2026-07-16 14:15:43 [INFO] [tmed] Resumen: 42 PDFs disponibles, 0 no disponibles.
+2026-07-16 14:15:43 [INFO] [prec] 1985: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1985.pdf, se omite descarga.
+2026-07-16 14:15:43 [INFO] [prec] 1986: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1986.pdf, se omite descarga.
+2026-07-16 14:15:43 [INFO] [prec] 1987: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1987.pdf, se omite descarga.
+2026-07-16 14:15:43 [INFO] [prec] 1988: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1988.pdf, se omite descarga.
+2026-07-16 14:15:43 [INFO] [prec] 1989: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1989.pdf, se omite descarga.
+2026-07-16 14:15:43 [INFO] [prec] 1990: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1990.pdf, se omite descarga.
+2026-07-16 14:15:43 [INFO] [prec] 1991: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1991.pdf, se omite descarga.
+2026-07-16 14:15:43 [INFO] [prec] 1992: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1992.pdf, se omite descarga.
+2026-07-16 14:15:43 [INFO] [prec] 1993: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1993.pdf, se omite descarga.
+2026-07-16 14:15:43 [INFO] [prec] 1994: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1994.pdf, se omite descarga.
+2026-07-16 14:15:43 [INFO] [prec] 1995: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1995.pdf, se omite descarga.
+2026-07-16 14:15:43 [INFO] [prec] 1996: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1996.pdf, se omite descarga.
+2026-07-16 14:15:43 [INFO] [prec] 1997: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1997.pdf, se omite descarga.
+2026-07-16 14:15:43 [INFO] [prec] 1998: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1998.pdf, se omite descarga.
+2026-07-16 14:15:43 [INFO] [prec] 1999: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1999.pdf, se omite descarga.
+2026-07-16 14:15:43 [INFO] [prec] 2000: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2000.pdf, se omite descarga.
+2026-07-16 14:15:43 [INFO] [prec] 2001: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2001.pdf, se omite descarga.
+2026-07-16 14:15:43 [INFO] [prec] 2002: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2002.pdf, se omite descarga.
+2026-07-16 14:15:43 [INFO] [prec] 2003: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2003.pdf, se omite descarga.
+2026-07-16 14:15:43 [INFO] [prec] 2004: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2004.pdf, se omite descarga.
+2026-07-16 14:15:43 [INFO] [prec] 2005: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2005.pdf, se omite descarga.
+2026-07-16 14:15:43 [INFO] [prec] 2006: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2006.pdf, se omite descarga.
+2026-07-16 14:15:43 [INFO] [prec] 2007: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2007.pdf, se omite descarga.
+2026-07-16 14:15:43 [INFO] [prec] 2008: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2008.pdf, se omite descarga.
+2026-07-16 14:15:43 [INFO] [prec] 2009: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2009.pdf, se omite descarga.
+2026-07-16 14:15:43 [INFO] [prec] 2010: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2010.pdf, se omite descarga.
+2026-07-16 14:15:43 [INFO] [prec] 2011: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2011.pdf, se omite descarga.
+2026-07-16 14:15:43 [INFO] [prec] 2012: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2012.pdf, se omite descarga.
+2026-07-16 14:15:43 [INFO] [prec] 2013: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2013.pdf, se omite descarga.
+2026-07-16 14:15:43 [INFO] [prec] 2014: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2014.pdf, se omite descarga.
+2026-07-16 14:15:43 [INFO] [prec] 2015: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2015.pdf, se omite descarga.
+2026-07-16 14:15:43 [INFO] [prec] 2016: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2016.pdf, se omite descarga.
+2026-07-16 14:15:43 [INFO] [prec] 2017: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2017.pdf, se omite descarga.
+2026-07-16 14:15:43 [INFO] [prec] 2018: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2018.pdf, se omite descarga.
+2026-07-16 14:15:43 [INFO] [prec] 2019: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2019.pdf, se omite descarga.
+2026-07-16 14:15:43 [INFO] [prec] 2020: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2020.pdf, se omite descarga.
+2026-07-16 14:15:43 [INFO] [prec] 2021: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2021.pdf, se omite descarga.
+2026-07-16 14:15:43 [INFO] [prec] 2022: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2022.pdf, se omite descarga.
+2026-07-16 14:15:43 [INFO] [prec] 2023: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2023.pdf, se omite descarga.
+2026-07-16 14:15:43 [INFO] [prec] 2024: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2024.pdf, se omite descarga.
+2026-07-16 14:15:43 [INFO] [prec] 2025: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2025.pdf, se omite descarga.
+2026-07-16 14:15:43 [INFO] [prec] 2026: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2026.pdf, se omite descarga.
+2026-07-16 14:15:43 [INFO] [prec] Resumen: 42 PDFs disponibles, 0 no disponibles.
+2026-07-16 14:55:36 [INFO] [tmed] 1985: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1985.pdf, se omite descarga.
+2026-07-16 14:55:36 [INFO] [tmed] 1986: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1986.pdf, se omite descarga.
+2026-07-16 14:55:36 [INFO] [tmed] 1987: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1987.pdf, se omite descarga.
+2026-07-16 14:55:36 [INFO] [tmed] 1988: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1988.pdf, se omite descarga.
+2026-07-16 14:55:36 [INFO] [tmed] 1989: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1989.pdf, se omite descarga.
+2026-07-16 14:55:36 [INFO] [tmed] 1990: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1990.pdf, se omite descarga.
+2026-07-16 14:55:36 [INFO] [tmed] 1991: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1991.pdf, se omite descarga.
+2026-07-16 14:55:36 [INFO] [tmed] 1992: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1992.pdf, se omite descarga.
+2026-07-16 14:55:36 [INFO] [tmed] 1993: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1993.pdf, se omite descarga.
+2026-07-16 14:55:36 [INFO] [tmed] 1994: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1994.pdf, se omite descarga.
+2026-07-16 14:55:36 [INFO] [tmed] 1995: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1995.pdf, se omite descarga.
+2026-07-16 14:55:36 [INFO] [tmed] 1996: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1996.pdf, se omite descarga.
+2026-07-16 14:55:36 [INFO] [tmed] 1997: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1997.pdf, se omite descarga.
+2026-07-16 14:55:36 [INFO] [tmed] 1998: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1998.pdf, se omite descarga.
+2026-07-16 14:55:36 [INFO] [tmed] 1999: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1999.pdf, se omite descarga.
+2026-07-16 14:55:36 [INFO] [tmed] 2000: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2000.pdf, se omite descarga.
+2026-07-16 14:55:36 [INFO] [tmed] 2001: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2001.pdf, se omite descarga.
+2026-07-16 14:55:36 [INFO] [tmed] 2002: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2002.pdf, se omite descarga.
+2026-07-16 14:55:36 [INFO] [tmed] 2003: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2003.pdf, se omite descarga.
+2026-07-16 14:55:36 [INFO] [tmed] 2004: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2004.pdf, se omite descarga.
+2026-07-16 14:55:36 [INFO] [tmed] 2005: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2005.pdf, se omite descarga.
+2026-07-16 14:55:36 [INFO] [tmed] 2006: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2006.pdf, se omite descarga.
+2026-07-16 14:55:36 [INFO] [tmed] 2007: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2007.pdf, se omite descarga.
+2026-07-16 14:55:36 [INFO] [tmed] 2008: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2008.pdf, se omite descarga.
+2026-07-16 14:55:36 [INFO] [tmed] 2009: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2009.pdf, se omite descarga.
+2026-07-16 14:55:36 [INFO] [tmed] 2010: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2010.pdf, se omite descarga.
+2026-07-16 14:55:36 [INFO] [tmed] 2011: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2011.pdf, se omite descarga.
+2026-07-16 14:55:36 [INFO] [tmed] 2012: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2012.pdf, se omite descarga.
+2026-07-16 14:55:36 [INFO] [tmed] 2013: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2013.pdf, se omite descarga.
+2026-07-16 14:55:36 [INFO] [tmed] 2014: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2014.pdf, se omite descarga.
+2026-07-16 14:55:36 [INFO] [tmed] 2015: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2015.pdf, se omite descarga.
+2026-07-16 14:55:36 [INFO] [tmed] 2016: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2016.pdf, se omite descarga.
+2026-07-16 14:55:36 [INFO] [tmed] 2017: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2017.pdf, se omite descarga.
+2026-07-16 14:55:36 [INFO] [tmed] 2018: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2018.pdf, se omite descarga.
+2026-07-16 14:55:36 [INFO] [tmed] 2019: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2019.pdf, se omite descarga.
+2026-07-16 14:55:36 [INFO] [tmed] 2020: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2020.pdf, se omite descarga.
+2026-07-16 14:55:36 [INFO] [tmed] 2021: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2021.pdf, se omite descarga.
+2026-07-16 14:55:36 [INFO] [tmed] 2022: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2022.pdf, se omite descarga.
+2026-07-16 14:55:36 [INFO] [tmed] 2023: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2023.pdf, se omite descarga.
+2026-07-16 14:55:36 [INFO] [tmed] 2024: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2024.pdf, se omite descarga.
+2026-07-16 14:55:36 [INFO] [tmed] 2025: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2025.pdf, se omite descarga.
+2026-07-16 14:55:36 [INFO] [tmed] 2026: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2026.pdf, se omite descarga.
+2026-07-16 14:55:36 [INFO] [tmed] Resumen: 42 PDFs disponibles, 0 no disponibles.
+2026-07-16 14:55:36 [INFO] [prec] 1985: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1985.pdf, se omite descarga.
+2026-07-16 14:55:36 [INFO] [prec] 1986: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1986.pdf, se omite descarga.
+2026-07-16 14:55:36 [INFO] [prec] 1987: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1987.pdf, se omite descarga.
+2026-07-16 14:55:36 [INFO] [prec] 1988: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1988.pdf, se omite descarga.
+2026-07-16 14:55:36 [INFO] [prec] 1989: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1989.pdf, se omite descarga.
+2026-07-16 14:55:36 [INFO] [prec] 1990: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1990.pdf, se omite descarga.
+2026-07-16 14:55:36 [INFO] [prec] 1991: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1991.pdf, se omite descarga.
+2026-07-16 14:55:36 [INFO] [prec] 1992: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1992.pdf, se omite descarga.
+2026-07-16 14:55:36 [INFO] [prec] 1993: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1993.pdf, se omite descarga.
+2026-07-16 14:55:36 [INFO] [prec] 1994: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1994.pdf, se omite descarga.
+2026-07-16 14:55:36 [INFO] [prec] 1995: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1995.pdf, se omite descarga.
+2026-07-16 14:55:36 [INFO] [prec] 1996: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1996.pdf, se omite descarga.
+2026-07-16 14:55:36 [INFO] [prec] 1997: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1997.pdf, se omite descarga.
+2026-07-16 14:55:36 [INFO] [prec] 1998: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1998.pdf, se omite descarga.
+2026-07-16 14:55:36 [INFO] [prec] 1999: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1999.pdf, se omite descarga.
+2026-07-16 14:55:36 [INFO] [prec] 2000: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2000.pdf, se omite descarga.
+2026-07-16 14:55:36 [INFO] [prec] 2001: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2001.pdf, se omite descarga.
+2026-07-16 14:55:36 [INFO] [prec] 2002: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2002.pdf, se omite descarga.
+2026-07-16 14:55:36 [INFO] [prec] 2003: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2003.pdf, se omite descarga.
+2026-07-16 14:55:36 [INFO] [prec] 2004: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2004.pdf, se omite descarga.
+2026-07-16 14:55:36 [INFO] [prec] 2005: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2005.pdf, se omite descarga.
+2026-07-16 14:55:36 [INFO] [prec] 2006: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2006.pdf, se omite descarga.
+2026-07-16 14:55:36 [INFO] [prec] 2007: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2007.pdf, se omite descarga.
+2026-07-16 14:55:36 [INFO] [prec] 2008: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2008.pdf, se omite descarga.
+2026-07-16 14:55:36 [INFO] [prec] 2009: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2009.pdf, se omite descarga.
+2026-07-16 14:55:36 [INFO] [prec] 2010: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2010.pdf, se omite descarga.
+2026-07-16 14:55:36 [INFO] [prec] 2011: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2011.pdf, se omite descarga.
+2026-07-16 14:55:36 [INFO] [prec] 2012: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2012.pdf, se omite descarga.
+2026-07-16 14:55:36 [INFO] [prec] 2013: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2013.pdf, se omite descarga.
+2026-07-16 14:55:36 [INFO] [prec] 2014: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2014.pdf, se omite descarga.
+2026-07-16 14:55:36 [INFO] [prec] 2015: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2015.pdf, se omite descarga.
+2026-07-16 14:55:36 [INFO] [prec] 2016: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2016.pdf, se omite descarga.
+2026-07-16 14:55:36 [INFO] [prec] 2017: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2017.pdf, se omite descarga.
+2026-07-16 14:55:36 [INFO] [prec] 2018: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2018.pdf, se omite descarga.
+2026-07-16 14:55:36 [INFO] [prec] 2019: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2019.pdf, se omite descarga.
+2026-07-16 14:55:36 [INFO] [prec] 2020: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2020.pdf, se omite descarga.
+2026-07-16 14:55:36 [INFO] [prec] 2021: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2021.pdf, se omite descarga.
+2026-07-16 14:55:36 [INFO] [prec] 2022: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2022.pdf, se omite descarga.
+2026-07-16 14:55:36 [INFO] [prec] 2023: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2023.pdf, se omite descarga.
+2026-07-16 14:55:36 [INFO] [prec] 2024: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2024.pdf, se omite descarga.
+2026-07-16 14:55:36 [INFO] [prec] 2025: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2025.pdf, se omite descarga.
+2026-07-16 14:55:36 [INFO] [prec] 2026: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2026.pdf, se omite descarga.
+2026-07-16 14:55:36 [INFO] [prec] Resumen: 42 PDFs disponibles, 0 no disponibles.
+2026-07-16 15:19:22 [INFO] [tmed] 1985: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1985.pdf, se omite descarga.
+2026-07-16 15:19:22 [INFO] [tmed] 1986: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1986.pdf, se omite descarga.
+2026-07-16 15:19:22 [INFO] [tmed] 1987: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1987.pdf, se omite descarga.
+2026-07-16 15:19:22 [INFO] [tmed] 1988: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1988.pdf, se omite descarga.
+2026-07-16 15:19:22 [INFO] [tmed] 1989: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1989.pdf, se omite descarga.
+2026-07-16 15:19:22 [INFO] [tmed] 1990: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1990.pdf, se omite descarga.
+2026-07-16 15:19:22 [INFO] [tmed] 1991: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1991.pdf, se omite descarga.
+2026-07-16 15:19:22 [INFO] [tmed] 1992: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1992.pdf, se omite descarga.
+2026-07-16 15:19:22 [INFO] [tmed] 1993: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1993.pdf, se omite descarga.
+2026-07-16 15:19:22 [INFO] [tmed] 1994: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1994.pdf, se omite descarga.
+2026-07-16 15:19:22 [INFO] [tmed] 1995: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1995.pdf, se omite descarga.
+2026-07-16 15:19:22 [INFO] [tmed] 1996: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1996.pdf, se omite descarga.
+2026-07-16 15:19:22 [INFO] [tmed] 1997: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1997.pdf, se omite descarga.
+2026-07-16 15:19:22 [INFO] [tmed] 1998: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1998.pdf, se omite descarga.
+2026-07-16 15:19:22 [INFO] [tmed] 1999: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1999.pdf, se omite descarga.
+2026-07-16 15:19:22 [INFO] [tmed] 2000: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2000.pdf, se omite descarga.
+2026-07-16 15:19:22 [INFO] [tmed] 2001: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2001.pdf, se omite descarga.
+2026-07-16 15:19:22 [INFO] [tmed] 2002: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2002.pdf, se omite descarga.
+2026-07-16 15:19:22 [INFO] [tmed] 2003: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2003.pdf, se omite descarga.
+2026-07-16 15:19:22 [INFO] [tmed] 2004: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2004.pdf, se omite descarga.
+2026-07-16 15:19:22 [INFO] [tmed] 2005: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2005.pdf, se omite descarga.
+2026-07-16 15:19:22 [INFO] [tmed] 2006: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2006.pdf, se omite descarga.
+2026-07-16 15:19:22 [INFO] [tmed] 2007: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2007.pdf, se omite descarga.
+2026-07-16 15:19:22 [INFO] [tmed] 2008: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2008.pdf, se omite descarga.
+2026-07-16 15:19:22 [INFO] [tmed] 2009: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2009.pdf, se omite descarga.
+2026-07-16 15:19:22 [INFO] [tmed] 2010: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2010.pdf, se omite descarga.
+2026-07-16 15:19:22 [INFO] [tmed] 2011: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2011.pdf, se omite descarga.
+2026-07-16 15:19:22 [INFO] [tmed] 2012: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2012.pdf, se omite descarga.
+2026-07-16 15:19:22 [INFO] [tmed] 2013: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2013.pdf, se omite descarga.
+2026-07-16 15:19:22 [INFO] [tmed] 2014: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2014.pdf, se omite descarga.
+2026-07-16 15:19:22 [INFO] [tmed] 2015: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2015.pdf, se omite descarga.
+2026-07-16 15:19:22 [INFO] [tmed] 2016: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2016.pdf, se omite descarga.
+2026-07-16 15:19:22 [INFO] [tmed] 2017: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2017.pdf, se omite descarga.
+2026-07-16 15:19:22 [INFO] [tmed] 2018: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2018.pdf, se omite descarga.
+2026-07-16 15:19:22 [INFO] [tmed] 2019: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2019.pdf, se omite descarga.
+2026-07-16 15:19:22 [INFO] [tmed] 2020: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2020.pdf, se omite descarga.
+2026-07-16 15:19:22 [INFO] [tmed] 2021: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2021.pdf, se omite descarga.
+2026-07-16 15:19:22 [INFO] [tmed] 2022: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2022.pdf, se omite descarga.
+2026-07-16 15:19:22 [INFO] [tmed] 2023: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2023.pdf, se omite descarga.
+2026-07-16 15:19:22 [INFO] [tmed] 2024: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2024.pdf, se omite descarga.
+2026-07-16 15:19:22 [INFO] [tmed] 2025: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2025.pdf, se omite descarga.
+2026-07-16 15:19:22 [INFO] [tmed] 2026: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2026.pdf, se omite descarga.
+2026-07-16 15:19:22 [INFO] [tmed] Resumen: 42 PDFs disponibles, 0 no disponibles.
+2026-07-16 15:19:22 [INFO] [prec] 1985: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1985.pdf, se omite descarga.
+2026-07-16 15:19:22 [INFO] [prec] 1986: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1986.pdf, se omite descarga.
+2026-07-16 15:19:22 [INFO] [prec] 1987: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1987.pdf, se omite descarga.
+2026-07-16 15:19:22 [INFO] [prec] 1988: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1988.pdf, se omite descarga.
+2026-07-16 15:19:22 [INFO] [prec] 1989: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1989.pdf, se omite descarga.
+2026-07-16 15:19:22 [INFO] [prec] 1990: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1990.pdf, se omite descarga.
+2026-07-16 15:19:22 [INFO] [prec] 1991: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1991.pdf, se omite descarga.
+2026-07-16 15:19:22 [INFO] [prec] 1992: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1992.pdf, se omite descarga.
+2026-07-16 15:19:22 [INFO] [prec] 1993: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1993.pdf, se omite descarga.
+2026-07-16 15:19:22 [INFO] [prec] 1994: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1994.pdf, se omite descarga.
+2026-07-16 15:19:22 [INFO] [prec] 1995: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1995.pdf, se omite descarga.
+2026-07-16 15:19:22 [INFO] [prec] 1996: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1996.pdf, se omite descarga.
+2026-07-16 15:19:22 [INFO] [prec] 1997: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1997.pdf, se omite descarga.
+2026-07-16 15:19:22 [INFO] [prec] 1998: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1998.pdf, se omite descarga.
+2026-07-16 15:19:22 [INFO] [prec] 1999: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1999.pdf, se omite descarga.
+2026-07-16 15:19:22 [INFO] [prec] 2000: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2000.pdf, se omite descarga.
+2026-07-16 15:19:22 [INFO] [prec] 2001: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2001.pdf, se omite descarga.
+2026-07-16 15:19:22 [INFO] [prec] 2002: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2002.pdf, se omite descarga.
+2026-07-16 15:19:22 [INFO] [prec] 2003: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2003.pdf, se omite descarga.
+2026-07-16 15:19:22 [INFO] [prec] 2004: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2004.pdf, se omite descarga.
+2026-07-16 15:19:22 [INFO] [prec] 2005: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2005.pdf, se omite descarga.
+2026-07-16 15:19:22 [INFO] [prec] 2006: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2006.pdf, se omite descarga.
+2026-07-16 15:19:22 [INFO] [prec] 2007: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2007.pdf, se omite descarga.
+2026-07-16 15:19:22 [INFO] [prec] 2008: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2008.pdf, se omite descarga.
+2026-07-16 15:19:22 [INFO] [prec] 2009: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2009.pdf, se omite descarga.
+2026-07-16 15:19:22 [INFO] [prec] 2010: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2010.pdf, se omite descarga.
+2026-07-16 15:19:22 [INFO] [prec] 2011: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2011.pdf, se omite descarga.
+2026-07-16 15:19:22 [INFO] [prec] 2012: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2012.pdf, se omite descarga.
+2026-07-16 15:19:22 [INFO] [prec] 2013: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2013.pdf, se omite descarga.
+2026-07-16 15:19:22 [INFO] [prec] 2014: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2014.pdf, se omite descarga.
+2026-07-16 15:19:22 [INFO] [prec] 2015: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2015.pdf, se omite descarga.
+2026-07-16 15:19:22 [INFO] [prec] 2016: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2016.pdf, se omite descarga.
+2026-07-16 15:19:22 [INFO] [prec] 2017: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2017.pdf, se omite descarga.
+2026-07-16 15:19:22 [INFO] [prec] 2018: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2018.pdf, se omite descarga.
+2026-07-16 15:19:22 [INFO] [prec] 2019: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2019.pdf, se omite descarga.
+2026-07-16 15:19:22 [INFO] [prec] 2020: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2020.pdf, se omite descarga.
+2026-07-16 15:19:22 [INFO] [prec] 2021: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2021.pdf, se omite descarga.
+2026-07-16 15:19:22 [INFO] [prec] 2022: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2022.pdf, se omite descarga.
+2026-07-16 15:19:22 [INFO] [prec] 2023: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2023.pdf, se omite descarga.
+2026-07-16 15:19:22 [INFO] [prec] 2024: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2024.pdf, se omite descarga.
+2026-07-16 15:19:22 [INFO] [prec] 2025: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2025.pdf, se omite descarga.
+2026-07-16 15:19:22 [INFO] [prec] 2026: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2026.pdf, se omite descarga.
+2026-07-16 15:19:22 [INFO] [prec] Resumen: 42 PDFs disponibles, 0 no disponibles.
+2026-07-16 15:20:06 [INFO] [tmed] 1985: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1985.pdf, se omite descarga.
+2026-07-16 15:20:06 [INFO] [tmed] 1986: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1986.pdf, se omite descarga.
+2026-07-16 15:20:06 [INFO] [tmed] 1987: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1987.pdf, se omite descarga.
+2026-07-16 15:20:06 [INFO] [tmed] 1988: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1988.pdf, se omite descarga.
+2026-07-16 15:20:06 [INFO] [tmed] 1989: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1989.pdf, se omite descarga.
+2026-07-16 15:20:06 [INFO] [tmed] 1990: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1990.pdf, se omite descarga.
+2026-07-16 15:20:06 [INFO] [tmed] 1991: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1991.pdf, se omite descarga.
+2026-07-16 15:20:06 [INFO] [tmed] 1992: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1992.pdf, se omite descarga.
+2026-07-16 15:20:06 [INFO] [tmed] 1993: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1993.pdf, se omite descarga.
+2026-07-16 15:20:06 [INFO] [tmed] 1994: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1994.pdf, se omite descarga.
+2026-07-16 15:20:06 [INFO] [tmed] 1995: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1995.pdf, se omite descarga.
+2026-07-16 15:20:06 [INFO] [tmed] 1996: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1996.pdf, se omite descarga.
+2026-07-16 15:20:06 [INFO] [tmed] 1997: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1997.pdf, se omite descarga.
+2026-07-16 15:20:06 [INFO] [tmed] 1998: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1998.pdf, se omite descarga.
+2026-07-16 15:20:06 [INFO] [tmed] 1999: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1999.pdf, se omite descarga.
+2026-07-16 15:20:06 [INFO] [tmed] 2000: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2000.pdf, se omite descarga.
+2026-07-16 15:20:06 [INFO] [tmed] 2001: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2001.pdf, se omite descarga.
+2026-07-16 15:20:06 [INFO] [tmed] 2002: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2002.pdf, se omite descarga.
+2026-07-16 15:20:06 [INFO] [tmed] 2003: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2003.pdf, se omite descarga.
+2026-07-16 15:20:06 [INFO] [tmed] 2004: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2004.pdf, se omite descarga.
+2026-07-16 15:20:06 [INFO] [tmed] 2005: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2005.pdf, se omite descarga.
+2026-07-16 15:20:06 [INFO] [tmed] 2006: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2006.pdf, se omite descarga.
+2026-07-16 15:20:06 [INFO] [tmed] 2007: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2007.pdf, se omite descarga.
+2026-07-16 15:20:06 [INFO] [tmed] 2008: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2008.pdf, se omite descarga.
+2026-07-16 15:20:06 [INFO] [tmed] 2009: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2009.pdf, se omite descarga.
+2026-07-16 15:20:06 [INFO] [tmed] 2010: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2010.pdf, se omite descarga.
+2026-07-16 15:20:06 [INFO] [tmed] 2011: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2011.pdf, se omite descarga.
+2026-07-16 15:20:06 [INFO] [tmed] 2012: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2012.pdf, se omite descarga.
+2026-07-16 15:20:06 [INFO] [tmed] 2013: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2013.pdf, se omite descarga.
+2026-07-16 15:20:06 [INFO] [tmed] 2014: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2014.pdf, se omite descarga.
+2026-07-16 15:20:06 [INFO] [tmed] 2015: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2015.pdf, se omite descarga.
+2026-07-16 15:20:06 [INFO] [tmed] 2016: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2016.pdf, se omite descarga.
+2026-07-16 15:20:06 [INFO] [tmed] 2017: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2017.pdf, se omite descarga.
+2026-07-16 15:20:06 [INFO] [tmed] 2018: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2018.pdf, se omite descarga.
+2026-07-16 15:20:06 [INFO] [tmed] 2019: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2019.pdf, se omite descarga.
+2026-07-16 15:20:06 [INFO] [tmed] 2020: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2020.pdf, se omite descarga.
+2026-07-16 15:20:06 [INFO] [tmed] 2021: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2021.pdf, se omite descarga.
+2026-07-16 15:20:06 [INFO] [tmed] 2022: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2022.pdf, se omite descarga.
+2026-07-16 15:20:06 [INFO] [tmed] 2023: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2023.pdf, se omite descarga.
+2026-07-16 15:20:06 [INFO] [tmed] 2024: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2024.pdf, se omite descarga.
+2026-07-16 15:20:06 [INFO] [tmed] 2025: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2025.pdf, se omite descarga.
+2026-07-16 15:20:06 [INFO] [tmed] 2026: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2026.pdf, se omite descarga.
+2026-07-16 15:20:06 [INFO] [tmed] Resumen: 42 PDFs disponibles, 0 no disponibles.
+2026-07-16 15:20:06 [INFO] [prec] 1985: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1985.pdf, se omite descarga.
+2026-07-16 15:20:06 [INFO] [prec] 1986: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1986.pdf, se omite descarga.
+2026-07-16 15:20:06 [INFO] [prec] 1987: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1987.pdf, se omite descarga.
+2026-07-16 15:20:06 [INFO] [prec] 1988: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1988.pdf, se omite descarga.
+2026-07-16 15:20:06 [INFO] [prec] 1989: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1989.pdf, se omite descarga.
+2026-07-16 15:20:06 [INFO] [prec] 1990: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1990.pdf, se omite descarga.
+2026-07-16 15:20:06 [INFO] [prec] 1991: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1991.pdf, se omite descarga.
+2026-07-16 15:20:06 [INFO] [prec] 1992: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1992.pdf, se omite descarga.
+2026-07-16 15:20:06 [INFO] [prec] 1993: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1993.pdf, se omite descarga.
+2026-07-16 15:20:06 [INFO] [prec] 1994: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1994.pdf, se omite descarga.
+2026-07-16 15:20:06 [INFO] [prec] 1995: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1995.pdf, se omite descarga.
+2026-07-16 15:20:06 [INFO] [prec] 1996: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1996.pdf, se omite descarga.
+2026-07-16 15:20:06 [INFO] [prec] 1997: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1997.pdf, se omite descarga.
+2026-07-16 15:20:06 [INFO] [prec] 1998: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1998.pdf, se omite descarga.
+2026-07-16 15:20:06 [INFO] [prec] 1999: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1999.pdf, se omite descarga.
+2026-07-16 15:20:06 [INFO] [prec] 2000: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2000.pdf, se omite descarga.
+2026-07-16 15:20:06 [INFO] [prec] 2001: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2001.pdf, se omite descarga.
+2026-07-16 15:20:06 [INFO] [prec] 2002: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2002.pdf, se omite descarga.
+2026-07-16 15:20:06 [INFO] [prec] 2003: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2003.pdf, se omite descarga.
+2026-07-16 15:20:06 [INFO] [prec] 2004: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2004.pdf, se omite descarga.
+2026-07-16 15:20:06 [INFO] [prec] 2005: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2005.pdf, se omite descarga.
+2026-07-16 15:20:06 [INFO] [prec] 2006: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2006.pdf, se omite descarga.
+2026-07-16 15:20:06 [INFO] [prec] 2007: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2007.pdf, se omite descarga.
+2026-07-16 15:20:06 [INFO] [prec] 2008: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2008.pdf, se omite descarga.
+2026-07-16 15:20:06 [INFO] [prec] 2009: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2009.pdf, se omite descarga.
+2026-07-16 15:20:06 [INFO] [prec] 2010: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2010.pdf, se omite descarga.
+2026-07-16 15:20:06 [INFO] [prec] 2011: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2011.pdf, se omite descarga.
+2026-07-16 15:20:06 [INFO] [prec] 2012: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2012.pdf, se omite descarga.
+2026-07-16 15:20:06 [INFO] [prec] 2013: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2013.pdf, se omite descarga.
+2026-07-16 15:20:06 [INFO] [prec] 2014: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2014.pdf, se omite descarga.
+2026-07-16 15:20:06 [INFO] [prec] 2015: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2015.pdf, se omite descarga.
+2026-07-16 15:20:06 [INFO] [prec] 2016: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2016.pdf, se omite descarga.
+2026-07-16 15:20:06 [INFO] [prec] 2017: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2017.pdf, se omite descarga.
+2026-07-16 15:20:06 [INFO] [prec] 2018: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2018.pdf, se omite descarga.
+2026-07-16 15:20:06 [INFO] [prec] 2019: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2019.pdf, se omite descarga.
+2026-07-16 15:20:06 [INFO] [prec] 2020: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2020.pdf, se omite descarga.
+2026-07-16 15:20:06 [INFO] [prec] 2021: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2021.pdf, se omite descarga.
+2026-07-16 15:20:06 [INFO] [prec] 2022: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2022.pdf, se omite descarga.
+2026-07-16 15:20:06 [INFO] [prec] 2023: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2023.pdf, se omite descarga.
+2026-07-16 15:20:06 [INFO] [prec] 2024: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2024.pdf, se omite descarga.
+2026-07-16 15:20:06 [INFO] [prec] 2025: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2025.pdf, se omite descarga.
+2026-07-16 15:20:06 [INFO] [prec] 2026: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2026.pdf, se omite descarga.
+2026-07-16 15:20:06 [INFO] [prec] Resumen: 42 PDFs disponibles, 0 no disponibles.
+2026-07-16 15:33:32 [INFO] [tmed] 1985: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1985.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [tmed] 1986: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1986.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [tmed] 1987: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1987.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [tmed] 1988: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1988.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [tmed] 1989: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1989.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [tmed] 1990: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1990.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [tmed] 1991: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1991.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [tmed] 1992: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1992.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [tmed] 1993: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1993.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [tmed] 1994: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1994.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [tmed] 1995: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1995.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [tmed] 1996: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1996.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [tmed] 1997: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1997.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [tmed] 1998: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1998.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [tmed] 1999: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1999.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [tmed] 2000: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2000.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [tmed] 2001: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2001.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [tmed] 2002: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2002.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [tmed] 2003: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2003.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [tmed] 2004: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2004.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [tmed] 2005: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2005.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [tmed] 2006: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2006.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [tmed] 2007: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2007.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [tmed] 2008: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2008.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [tmed] 2009: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2009.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [tmed] 2010: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2010.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [tmed] 2011: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2011.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [tmed] 2012: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2012.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [tmed] 2013: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2013.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [tmed] 2014: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2014.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [tmed] 2015: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2015.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [tmed] 2016: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2016.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [tmed] 2017: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2017.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [tmed] 2018: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2018.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [tmed] 2019: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2019.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [tmed] 2020: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2020.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [tmed] 2021: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2021.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [tmed] 2022: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2022.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [tmed] 2023: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2023.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [tmed] 2024: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2024.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [tmed] 2025: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2025.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [tmed] 2026: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2026.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [tmed] Resumen: 42 PDFs disponibles, 0 no disponibles.
+2026-07-16 15:33:32 [INFO] [prec] 1985: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1985.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [prec] 1986: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1986.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [prec] 1987: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1987.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [prec] 1988: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1988.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [prec] 1989: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1989.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [prec] 1990: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1990.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [prec] 1991: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1991.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [prec] 1992: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1992.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [prec] 1993: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1993.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [prec] 1994: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1994.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [prec] 1995: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1995.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [prec] 1996: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1996.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [prec] 1997: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1997.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [prec] 1998: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1998.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [prec] 1999: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1999.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [prec] 2000: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2000.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [prec] 2001: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2001.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [prec] 2002: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2002.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [prec] 2003: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2003.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [prec] 2004: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2004.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [prec] 2005: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2005.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [prec] 2006: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2006.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [prec] 2007: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2007.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [prec] 2008: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2008.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [prec] 2009: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2009.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [prec] 2010: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2010.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [prec] 2011: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2011.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [prec] 2012: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2012.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [prec] 2013: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2013.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [prec] 2014: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2014.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [prec] 2015: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2015.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [prec] 2016: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2016.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [prec] 2017: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2017.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [prec] 2018: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2018.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [prec] 2019: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2019.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [prec] 2020: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2020.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [prec] 2021: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2021.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [prec] 2022: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2022.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [prec] 2023: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2023.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [prec] 2024: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2024.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [prec] 2025: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2025.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [prec] 2026: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2026.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [prec] Resumen: 42 PDFs disponibles, 0 no disponibles.

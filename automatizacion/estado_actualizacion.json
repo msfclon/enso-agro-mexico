@@ -1,0 +1,38 @@
+{
+  "conagua-climate/tmed_tidy.csv": {
+    "filas": 16632,
+    "fecha_corrida": "2026-07-16"
+  },
+  "conagua-climate/prec_tidy.csv": {
+    "filas": 16632,
+    "fecha_corrida": "2026-07-16"
+  },
+  "monitor_sequia/sequia_panel_area.csv": {
+    "filas": 9024,
+    "fecha_corrida": "2026-07-16"
+  },
+  "igae_primario/igae_primario.csv": {
+    "filas": 400,
+    "fecha_corrida": "2026-07-16"
+  },
+  "enso-database/oni_tidy.csv": {
+    "filas": 917,
+    "fecha_corrida": "2026-07-16"
+  },
+  "enso-database/roni_tidy.csv": {
+    "filas": 917,
+    "fecha_corrida": "2026-07-16"
+  },
+  "enso-database/oni_events.csv": {
+    "filas": 45,
+    "fecha_corrida": "2026-07-16"
+  },
+  "enso-database/roni_events.csv": {
+    "filas": 47,
+    "fecha_corrida": "2026-07-16"
+  },
+  "avance_agricola/avance_panel.csv": {
+    "filas": 12928,
+    "fecha_corrida": "2026-07-16"
+  }
+}

@@ -1,0 +1,374 @@
+==============================================================================
+BASE: enso-database -- estado=OK
+==============================================================================
+$ C:\Users\msfcl\AppData\Local\Microsoft\WindowsApps\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\python.exe scripts/run_all.py  (cwd=C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\enso-database)
+returncode=0
+--- STDOUT ---
+============================================================
+ENSO DATABASE PIPELINE
+============================================================
+
+--- Step 1: Download ---
+[download] ONI <- https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/ensostuff/ONI_v5.php
+[download] saved 162,618 bytes -> C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\enso-database\data\oni_raw.html
+[download] RONI <- https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso/roni/
+[download] saved 97,162 bytes -> C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\enso-database\data\roni_raw.html
+
+--- Step 2: Parse & tidy ---
+[process] parsing ONI from C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\enso-database\data\oni_raw.html
+[process] ONI tidy -> C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\enso-database\output\oni_tidy.csv  (917 rows)
+[process] parsing RONI from C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\enso-database\data\roni_raw.html
+[process] RONI tidy -> C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\enso-database\output\roni_tidy.csv  (917 rows)
+
+--- Step 3: Event detection ---
+[events] detecting events in oni (oni) …
+[events] oni: 25 El Niño events, 20 La Niña events -> C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\enso-database\output\oni_events.csv
+[events] detecting events in roni (roni) …
+[events] roni: 24 El Niño events, 23 La Niña events -> C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\enso-database\output\roni_events.csv
+
+============================================================
+Done. Results are in output/
+============================================================
+
+--- STDERR ---
+
+
+==============================================================================
+BASE: conagua-climate -- estado=OK
+==============================================================================
+$ C:\Users\msfcl\AppData\Local\Microsoft\WindowsApps\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\python.exe run_all.py  (cwd=C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\scripts)
+returncode=0
+--- STDOUT ---
+2026-07-16 15:33:32 [INFO] Paso 1/3: descargando PDFs (temperatura y precipitación)...
+2026-07-16 15:33:32 [INFO] [tmed] 1985: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1985.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [tmed] 1986: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1986.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [tmed] 1987: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1987.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [tmed] 1988: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1988.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [tmed] 1989: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1989.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [tmed] 1990: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1990.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [tmed] 1991: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1991.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [tmed] 1992: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1992.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [tmed] 1993: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1993.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [tmed] 1994: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1994.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [tmed] 1995: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1995.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [tmed] 1996: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1996.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [tmed] 1997: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1997.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [tmed] 1998: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1998.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [tmed] 1999: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\1999.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [tmed] 2000: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2000.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [tmed] 2001: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2001.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [tmed] 2002: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2002.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [tmed] 2003: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2003.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [tmed] 2004: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2004.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [tmed] 2005: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2005.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [tmed] 2006: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2006.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [tmed] 2007: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2007.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [tmed] 2008: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2008.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [tmed] 2009: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2009.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [tmed] 2010: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2010.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [tmed] 2011: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2011.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [tmed] 2012: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2012.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [tmed] 2013: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2013.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [tmed] 2014: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2014.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [tmed] 2015: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2015.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [tmed] 2016: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2016.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [tmed] 2017: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2017.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [tmed] 2018: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2018.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [tmed] 2019: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2019.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [tmed] 2020: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2020.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [tmed] 2021: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2021.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [tmed] 2022: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2022.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [tmed] 2023: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2023.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [tmed] 2024: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2024.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [tmed] 2025: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2025.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [tmed] 2026: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\2026.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [tmed] Resumen: 42 PDFs disponibles, 0 no disponibles.
+2026-07-16 15:33:32 [INFO] [prec] 1985: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1985.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [prec] 1986: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1986.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [prec] 1987: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1987.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [prec] 1988: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1988.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [prec] 1989: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1989.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [prec] 1990: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1990.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [prec] 1991: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1991.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [prec] 1992: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1992.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [prec] 1993: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1993.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [prec] 1994: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1994.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [prec] 1995: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1995.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [prec] 1996: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1996.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [prec] 1997: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1997.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [prec] 1998: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1998.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [prec] 1999: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\1999.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [prec] 2000: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2000.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [prec] 2001: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2001.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [prec] 2002: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2002.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [prec] 2003: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2003.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [prec] 2004: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2004.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [prec] 2005: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2005.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [prec] 2006: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2006.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [prec] 2007: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2007.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [prec] 2008: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2008.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [prec] 2009: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2009.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [prec] 2010: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2010.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [prec] 2011: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2011.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [prec] 2012: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2012.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [prec] 2013: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2013.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [prec] 2014: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2014.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [prec] 2015: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2015.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [prec] 2016: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2016.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [prec] 2017: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2017.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [prec] 2018: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2018.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [prec] 2019: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2019.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [prec] 2020: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2020.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [prec] 2021: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2021.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [prec] 2022: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2022.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [prec] 2023: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2023.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [prec] 2024: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2024.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [prec] 2025: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2025.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [prec] 2026: ya existe en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec\2026.pdf, se omite descarga.
+2026-07-16 15:33:32 [INFO] [prec] Resumen: 42 PDFs disponibles, 0 no disponibles.
+2026-07-16 15:33:32 [INFO] Paso 2/3: procesando PDFs a formato tidy (temperatura y precipitación)...
+2026-07-16 15:33:32 [INFO] [tmed] Procesando 42 PDFs desde C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw
+2026-07-16 15:33:32 [INFO] 1985: 33 estados x 12 meses extraídos.
+2026-07-16 15:33:32 [INFO] 1986: 33 estados x 12 meses extraídos.
+2026-07-16 15:33:33 [INFO] 1987: 33 estados x 12 meses extraídos.
+2026-07-16 15:33:33 [INFO] 1988: 33 estados x 12 meses extraídos.
+2026-07-16 15:33:33 [INFO] 1989: 33 estados x 12 meses extraídos.
+2026-07-16 15:33:33 [INFO] 1990: 33 estados x 12 meses extraídos.
+2026-07-16 15:33:34 [INFO] 1991: 33 estados x 12 meses extraídos.
+2026-07-16 15:33:34 [INFO] 1992: 33 estados x 12 meses extraídos.
+2026-07-16 15:33:34 [INFO] 1993: 33 estados x 12 meses extraídos.
+2026-07-16 15:33:34 [INFO] 1994: 33 estados x 12 meses extraídos.
+2026-07-16 15:33:35 [INFO] 1995: 33 estados x 12 meses extraídos.
+2026-07-16 15:33:35 [INFO] 1996: 33 estados x 12 meses extraídos.
+2026-07-16 15:33:35 [INFO] 1997: 33 estados x 12 meses extraídos.
+2026-07-16 15:33:35 [INFO] 1998: 33 estados x 12 meses extraídos.
+2026-07-16 15:33:36 [INFO] 1999: 33 estados x 12 meses extraídos.
+2026-07-16 15:33:36 [INFO] 2000: 33 estados x 12 meses extraídos.
+2026-07-16 15:33:36 [INFO] 2001: 33 estados x 12 meses extraídos.
+2026-07-16 15:33:36 [INFO] 2002: 33 estados x 12 meses extraídos.
+2026-07-16 15:33:37 [INFO] 2003: 33 estados x 12 meses extraídos.
+2026-07-16 15:33:37 [INFO] 2004: 33 estados x 12 meses extraídos.
+2026-07-16 15:33:37 [INFO] 2005: 33 estados x 12 meses extraídos.
+2026-07-16 15:33:37 [INFO] 2006: 33 estados x 12 meses extraídos.
+2026-07-16 15:33:38 [INFO] 2007: 33 estados x 12 meses extraídos.
+2026-07-16 15:33:38 [INFO] 2008: 33 estados x 12 meses extraídos.
+2026-07-16 15:33:38 [INFO] 2009: 33 estados x 12 meses extraídos.
+2026-07-16 15:33:38 [INFO] 2010: 33 estados x 12 meses extraídos.
+2026-07-16 15:33:39 [INFO] 2011: 33 estados x 12 meses extraídos.
+2026-07-16 15:33:39 [INFO] 2012: 33 estados x 12 meses extraídos.
+2026-07-16 15:33:39 [INFO] 2013: 33 estados x 12 meses extraídos.
+2026-07-16 15:33:39 [INFO] 2014: 33 estados x 12 meses extraídos.
+2026-07-16 15:33:40 [INFO] 2015: 33 estados x 12 meses extraídos.
+2026-07-16 15:33:40 [INFO] 2016: 33 estados x 12 meses extraídos.
+2026-07-16 15:33:40 [INFO] 2017: 33 estados x 12 meses extraídos.
+2026-07-16 15:33:40 [INFO] 2018: 33 estados x 12 meses extraídos.
+2026-07-16 15:33:41 [INFO] 2019: 33 estados x 12 meses extraídos.
+2026-07-16 15:33:41 [INFO] 2020: 33 estados x 12 meses extraídos.
+2026-07-16 15:33:41 [INFO] 2021: 33 estados x 12 meses extraídos.
+2026-07-16 15:33:41 [INFO] 2022: 33 estados x 12 meses extraídos.
+2026-07-16 15:33:42 [INFO] 2023: 33 estados x 12 meses extraídos.
+2026-07-16 15:33:42 [INFO] 2024: 33 estados x 12 meses extraídos.
+2026-07-16 15:33:42 [INFO] 2025: 33 estados x 12 meses extraídos.
+2026-07-16 15:33:42 [INFO] 2026: 33 estados x 12 meses extraídos.
+2026-07-16 15:33:42 [INFO] [tmed] Guardado 16632 registros en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\output\tmed_tidy.csv
+2026-07-16 15:33:42 [INFO] [prec] Procesando 42 PDFs desde C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\data\raw\prec
+2026-07-16 15:33:43 [INFO] 1985: 33 estados x 12 meses extraídos.
+2026-07-16 15:33:43 [INFO] 1986: 33 estados x 12 meses extraídos.
+2026-07-16 15:33:43 [INFO] 1987: 33 estados x 12 meses extraídos.
+2026-07-16 15:33:43 [INFO] 1988: 33 estados x 12 meses extraídos.
+2026-07-16 15:33:44 [INFO] 1989: 33 estados x 12 meses extraídos.
+2026-07-16 15:33:44 [INFO] 1990: 33 estados x 12 meses extraídos.
+2026-07-16 15:33:44 [INFO] 1991: 33 estados x 12 meses extraídos.
+2026-07-16 15:33:44 [INFO] 1992: 33 estados x 12 meses extraídos.
+2026-07-16 15:33:45 [INFO] 1993: 33 estados x 12 meses extraídos.
+2026-07-16 15:33:45 [INFO] 1994: 33 estados x 12 meses extraídos.
+2026-07-16 15:33:45 [INFO] 1995: 33 estados x 12 meses extraídos.
+2026-07-16 15:33:45 [INFO] 1996: 33 estados x 12 meses extraídos.
+2026-07-16 15:33:46 [INFO] 1997: 33 estados x 12 meses extraídos.
+2026-07-16 15:33:46 [INFO] 1998: 33 estados x 12 meses extraídos.
+2026-07-16 15:33:46 [INFO] 1999: 33 estados x 12 meses extraídos.
+2026-07-16 15:33:46 [INFO] 2000: 33 estados x 12 meses extraídos.
+2026-07-16 15:33:47 [INFO] 2001: 33 estados x 12 meses extraídos.
+2026-07-16 15:33:47 [INFO] 2002: 33 estados x 12 meses extraídos.
+2026-07-16 15:33:47 [INFO] 2003: 33 estados x 12 meses extraídos.
+2026-07-16 15:33:47 [INFO] 2004: 33 estados x 12 meses extraídos.
+2026-07-16 15:33:48 [INFO] 2005: 33 estados x 12 meses extraídos.
+2026-07-16 15:33:48 [INFO] 2006: 33 estados x 12 meses extraídos.
+2026-07-16 15:33:48 [INFO] 2007: 33 estados x 12 meses extraídos.
+2026-07-16 15:33:48 [INFO] 2008: 33 estados x 12 meses extraídos.
+2026-07-16 15:33:49 [INFO] 2009: 33 estados x 12 meses extraídos.
+2026-07-16 15:33:49 [INFO] 2010: 33 estados x 12 meses extraídos.
+2026-07-16 15:33:49 [INFO] 2011: 33 estados x 12 meses extraídos.
+2026-07-16 15:33:49 [INFO] 2012: 33 estados x 12 meses extraídos.
+2026-07-16 15:33:50 [INFO] 2013: 33 estados x 12 meses extraídos.
+2026-07-16 15:33:50 [INFO] 2014: 33 estados x 12 meses extraídos.
+2026-07-16 15:33:50 [INFO] 2015: 33 estados x 12 meses extraídos.
+2026-07-16 15:33:50 [INFO] 2016: 33 estados x 12 meses extraídos.
+2026-07-16 15:33:51 [INFO] 2017: 33 estados x 12 meses extraídos.
+2026-07-16 15:33:51 [INFO] 2018: 33 estados x 12 meses extraídos.
+2026-07-16 15:33:51 [INFO] 2019: 33 estados x 12 meses extraídos.
+2026-07-16 15:33:52 [INFO] 2020: 33 estados x 12 meses extraídos.
+2026-07-16 15:33:52 [INFO] 2021: 33 estados x 12 meses extraídos.
+2026-07-16 15:33:52 [INFO] 2022: 33 estados x 12 meses extraídos.
+2026-07-16 15:33:52 [INFO] 2023: 33 estados x 12 meses extraídos.
+2026-07-16 15:33:53 [INFO] 2024: 33 estados x 12 meses extraídos.
+2026-07-16 15:33:53 [INFO] 2025: 33 estados x 12 meses extraídos.
+2026-07-16 15:33:53 [INFO] 2026: 33 estados x 12 meses extraídos.
+2026-07-16 15:33:53 [INFO] [prec] Guardado 16632 registros en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\output\prec_tidy.csv
+2026-07-16 15:33:53 [INFO] Paso 3/3: calculando promedio histórico (temperatura y precipitación)...
+2026-07-16 15:33:53 [INFO] [tmed] Guardado promedio histórico de 33 estados en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\output\tmed_historico.csv
+2026-07-16 15:33:53 [INFO] [prec] Guardado promedio histórico de 33 estados en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\conagua-climate\output\prec_historico.csv
+2026-07-16 15:33:53 [INFO] Pipeline completo.
+
+--- STDERR ---
+
+
+==============================================================================
+BASE: avance_agricola -- estado=OK
+==============================================================================
+$ C:\Users\msfcl\AppData\Local\Microsoft\WindowsApps\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\python.exe scraper.py --headless  (cwd=C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\avance_agricola)
+returncode=0
+--- STDOUT ---
+
+--- STDERR ---
+2026-07-16 15:33:54 [INFO] Iniciando scraper de Avance de Siembras y Cosechas (SIAP)
+2026-07-16 15:33:54 [INFO] headless=True year_filter=None limit=None
+2026-07-16 15:34:38 [INFO] Anios a procesar: ['2018', '2019', '2020', '2021', '2022', '2023', '2024', '2025', '2026']
+2026-07-16 15:34:56 [INFO] Anio 2018: meses disponibles = ['Enero', 'Febrero', 'Marzo', 'Abril', 'Mayo', 'Junio', 'Julio', 'Agosto', 'Septiembre', 'Octubre', 'Noviembre', 'Diciembre']
+2026-07-16 15:35:24 [INFO] Anio 2019: meses disponibles = ['Enero', 'Febrero', 'Marzo', 'Abril', 'Mayo', 'Junio', 'Julio', 'Agosto', 'Septiembre', 'Octubre', 'Noviembre', 'Diciembre']
+2026-07-16 15:35:50 [INFO] Anio 2020: meses disponibles = ['Enero', 'Febrero', 'Marzo', 'Abril', 'Mayo', 'Junio', 'Julio', 'Agosto', 'Septiembre', 'Octubre', 'Noviembre', 'Diciembre']
+2026-07-16 15:36:19 [INFO] Anio 2021: meses disponibles = ['Enero', 'Febrero', 'Marzo', 'Abril', 'Mayo', 'Junio', 'Julio', 'Agosto', 'Septiembre', 'Octubre', 'Noviembre', 'Diciembre']
+2026-07-16 15:36:47 [INFO] Anio 2022: meses disponibles = ['Enero', 'Febrero', 'Marzo', 'Abril', 'Mayo', 'Junio', 'Julio', 'Agosto', 'Septiembre', 'Octubre', 'Noviembre', 'Diciembre']
+2026-07-16 15:37:16 [INFO] Anio 2023: meses disponibles = ['Enero', 'Febrero', 'Marzo', 'Abril', 'Mayo', 'Junio', 'Julio', 'Agosto', 'Septiembre', 'Octubre', 'Noviembre', 'Diciembre']
+2026-07-16 15:37:44 [INFO] Anio 2024: meses disponibles = ['Enero', 'Febrero', 'Marzo', 'Abril', 'Mayo', 'Junio', 'Julio', 'Agosto', 'Septiembre', 'Octubre', 'Noviembre', 'Diciembre']
+2026-07-16 15:38:15 [INFO] Anio 2025: meses disponibles = ['Enero', 'Febrero', 'Marzo', 'Abril', 'Mayo', 'Junio', 'Julio', 'Agosto', 'Septiembre', 'Octubre', 'Noviembre', 'Diciembre']
+2026-07-16 15:38:21 [INFO] Anio 2026: meses disponibles = ['Enero', 'Febrero', 'Marzo', 'Abril', 'Mayo']
+2026-07-16 15:38:22 [INFO] Fin. descargas nuevas=0 saltadas=404 fallidas=0
+2026-07-16 15:38:22 [INFO] Crudo en: C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\avance_agricola\data\raw
+2026-07-16 15:38:22 [INFO] Fallos en: C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\avance_agricola\data\raw\failed_combos.csv
+
+
+$ C:\Users\msfcl\AppData\Local\Microsoft\WindowsApps\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\python.exe parser.py  (cwd=C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\avance_agricola)
+returncode=0
+--- STDOUT ---
+Archivos .xls encontrados en C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\avance_agricola\data\raw: 404
+
+Filas en el panel sin materializar (solo entidades con datos): 11346
+Filas en el panel materializado (rejilla completa 32 entidades x combo): 12928
+Filas agregadas por la materializacion: 1582 (deberian ser todas NaN)
+Filas con las 3 columnas de superficie en NaN: 1582 (OK, coincide con las agregadas)
+Cobertura fecha_corte: 2018-01-01 a 2026-05-01
+Combos fecha_corte x ciclo x modalidad distintos: 404
+Archivos con n_bloques > 1: 108 de 404
+Warnings de validacion (Total no cuadra / estructura rara): 0
+
+Panel escrito en: C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\avance_agricola\data\processed\avance_panel.csv
+Cobertura de entidades por combo escrita en: C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\avance_agricola\data\processed\cobertura_entidades.csv
+Warnings escritos en: C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\avance_agricola\data\processed\parse_warnings.csv
+
+--- STDERR ---
+
+
+==============================================================================
+BASE: monitor_sequia -- estado=OK
+==============================================================================
+$ C:\Users\msfcl\AppData\Local\Microsoft\WindowsApps\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\python.exe scripts/download_conagua.py  (cwd=C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\monitor_sequia)
+returncode=0
+--- STDOUT ---
+OK - status=200 bytes=2114283 url_usada=https://smn.conagua.gob.mx/tools/RESOURCES/Monitor%20de%20Sequia%20en%20Mexico/MunicipiosSequia.xlsx
+
+--- STDERR ---
+
+
+$ C:\Users\msfcl\AppData\Local\Microsoft\WindowsApps\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\python.exe scripts/parser_area.py  (cwd=C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\monitor_sequia)
+returncode=0
+--- STDOUT ---
+Municipios CONAGUA sin geometria (excluidos del join): 3
+=== VALIDACION ===
+Filas con DSCI fuera de 0-500: 0
+
+Distribucion de area_cubierta_pct (deberia ser ~100 en todos lados):
+count    8.960000e+03
+mean     1.000000e+02
+std      1.685294e-14
+min      1.000000e+02
+25%      1.000000e+02
+50%      1.000000e+02
+75%      1.000000e+02
+max      1.000000e+02
+
+Filas con area_cubierta_pct < 99.9%: 0
+
+=== Ejemplo: Chihuahua y Coahuila en 2011 (sequia severa norte de Mexico) ===
+             entidad      fecha  ext_D0mas  int_D2mas       dsci
+Coahuila de Zaragoza 2011-01-01  71.262457  20.717018 138.389219
+Coahuila de Zaragoza 2011-02-01  57.915886  14.635461  99.534280
+Coahuila de Zaragoza 2011-03-01 100.000000  96.265028 362.301844
+Coahuila de Zaragoza 2011-04-01 100.000000 100.000000 447.315112
+Coahuila de Zaragoza 2011-05-01 100.000000 100.000000 446.470948
+Coahuila de Zaragoza 2011-06-01 100.000000 100.000000 481.232720
+Coahuila de Zaragoza 2011-07-01 100.000000 100.000000 360.273675
+Coahuila de Zaragoza 2011-08-01 100.000000 100.000000 378.156977
+Coahuila de Zaragoza 2011-09-01 100.000000 100.000000 408.861595
+Coahuila de Zaragoza 2011-10-01 100.000000 100.000000 474.523094
+Coahuila de Zaragoza 2011-11-01 100.000000 100.000000 467.664208
+Coahuila de Zaragoza 2011-12-01 100.000000  99.685910 460.820343
+           Chihuahua 2011-01-01  96.276490  29.391955 174.437821
+           Chihuahua 2011-02-01  91.911689  50.963380 204.741962
+           Chihuahua 2011-03-01 100.000000 100.000000 371.441796
+           Chihuahua 2011-04-01 100.000000 100.000000 402.030738
+           Chihuahua 2011-05-01 100.000000 100.000000 404.781209
+           Chihuahua 2011-06-01 100.000000 100.000000 492.381834
+           Chihuahua 2011-07-01 100.000000 100.000000 476.340957
+           Chihuahua 2011-08-01 100.000000  97.248570 414.479342
+           Chihuahua 2011-09-01 100.000000  98.319582 394.767934
+           Chihuahua 2011-10-01 100.000000  99.848755 432.950676
+           Chihuahua 2011-11-01 100.000000  99.848755 422.666803
+           Chihuahua 2011-12-01 100.000000  99.848755 378.175624
+
+Rango de fechas final: 2003-01-01 - 2026-06-01
+Numero de filas: 9024
+Numero de estados: 32
+
+Guardado: data/processed/sequia_panel_area.csv (9024 filas)
+Guardado (pre-colapso, para validacion puntual): data/processed/sequia_panel_area_sin_colapsar.csv (13760 filas)
+
+--- STDERR ---
+
+
+==============================================================================
+BASE: igae_primario -- estado=OK
+==============================================================================
+$ C:\Users\msfcl\AppData\Local\Microsoft\WindowsApps\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\python.exe descarga_igae.py  (cwd=C:\Users\msfcl\OneDrive\Escritorio\Proyecto ENSO\igae_primario)
+returncode=0
+--- STDOUT ---
+Guardado: data/processed/igae_primario.csv
+Observaciones: 400
+Rango de fechas: 1993-01-01 a 2026-04-01
+
+Ultimos 5 valores:
+          fecha  igae_primario_desest
+395  2025-12-01            112.216677
+396  2026-01-01            107.960276
+397  2026-02-01            104.993669
+398  2026-03-01            109.440809
+399  2026-04-01            108.958944
+
+Variacion mensual promedio por mes calendario (%, deberia ser chica y sin patron marcado):
+mes
+1     1.23
+2    -0.48
+3     0.19
+4    -0.16
+5     0.44
+6    -0.19
+7     1.50
+8    -0.00
+9     0.26
+10    0.28
+11    0.11
+12    0.49
+Name: variacion_mensual, dtype: float64
+
+--- STDERR ---
+

@@ -1,0 +1,7 @@
+variable,ciclo,n,ADF_stat,ADF_p,KPSS_stat,KPSS_p,veredicto,pct_zeros,n_negativos,forma_elegida,motivo
+sup_sembrada_ha,OI,100,-7.6445,0.0,0.3271,0.1,COINCIDEN: estacionaria,0.0,0,log1p_luego_STL_diferencia (orden corregido),log-diferencia pedida; log() directo era inviable (38% de meses crudos son cero exacto) incluso antes del problema de STL -> se usa log1p ANTES de STL y luego se toma 1a diferencia (log1p-diferencia)
+sup_cosechada_ha,OI,100,-1.3367,0.6122,0.3833,0.0843,CONFLICTO,0.0,0,log_diferencia,CONFLICTO ADF/KPSS -> desempate por ADF (no estacionaria) -> log-diferencia
+sup_siniestrada_ha,OI,100,-5.7014,0.0,0.3933,0.08,COINCIDEN: estacionaria,0.0,3,"log1p_luego_STL (nivel; orden corregido, sin clip)","regla fijada para siniestrada, corregida: log1p ANTES de STL (evita recortar excursiones negativas post-STL; ver seccion 3b)"
+sup_sembrada_ha,PV,100,-50.0593,0.0,0.3761,0.0874,COINCIDEN: estacionaria,0.0,0,nivel_desestacionalizado,estacionaria en nivel desestacionalizado (ADF y KPSS coinciden)
+sup_cosechada_ha,PV,100,-64.8317,0.0,0.4508,0.0553,COINCIDEN: estacionaria,0.0,0,nivel_desestacionalizado,estacionaria en nivel desestacionalizado (ADF y KPSS coinciden)
+sup_siniestrada_ha,PV,100,-9.2797,0.0,0.0882,0.1,COINCIDEN: estacionaria,0.0,0,"log1p_luego_STL (nivel; orden corregido, sin clip)","regla fijada para siniestrada, corregida: log1p ANTES de STL (evita recortar excursiones negativas post-STL; ver seccion 3b)"

@@ -1,0 +1,34 @@
+clave,entidad,D0,D1,D2,D3,D4,municipios_con_sequia_D1_D4,pct_municipios_con_sequia
+1,Aguascalientes,0,0,0,0,0,0,0.0
+2,Baja California,6,0,0,0,0,0,0.0
+3,Baja California Sur,0,0,0,0,0,0,0.0
+4,Campeche,2,0,0,0,0,0,0.0
+5,Coahuila de Zaragoza,4,3,4,8,1,16,42.1
+6,Colima,0,0,0,0,0,0,0.0
+7,Chiapas,2,0,0,0,0,0,0.0
+8,Chihuahua,2,3,2,1,1,7,10.4
+9,Ciudad de México,0,0,0,0,0,0,0.0
+10,Durango,1,0,0,0,0,0,0.0
+11,Guanajuato,0,0,0,0,0,0,0.0
+12,Guerrero,0,0,0,0,0,0,0.0
+13,Hidalgo,8,0,0,0,0,0,0.0
+14,Jalisco,7,0,0,0,0,0,0.0
+15,Estado de México,0,0,0,0,0,0,0.0
+16,Michoacán de Ocampo,6,6,0,0,0,6,5.3
+17,Morelos,0,0,0,0,0,0,0.0
+18,Nayarit,6,0,0,0,0,0,0.0
+19,Nuevo León,15,8,2,1,0,11,21.6
+20,Oaxaca,11,5,0,0,0,5,0.9
+21,Puebla,0,0,0,0,0,0,0.0
+22,Querétaro,2,0,0,0,0,0,0.0
+23,Quintana Roo,1,0,0,0,0,0,0.0
+24,San Luis Potosí,17,0,0,0,0,0,0.0
+25,Sinaloa,7,4,0,0,0,4,20.0
+26,Sonora,10,4,4,0,0,8,11.1
+27,Tabasco,2,0,0,0,0,0,0.0
+28,Tamaulipas,7,3,4,3,0,10,23.3
+29,Tlaxcala,0,0,0,0,0,0,0.0
+30,Veracruz de Ignacio de la Llave,6,1,0,0,0,1,0.5
+31,Yucatán,1,4,0,0,0,4,3.8
+32,Zacatecas,2,0,0,0,0,0,0.0
+Totales,Nacional,125,41,16,13,2,72,2.9

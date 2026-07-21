@@ -1,0 +1,5 @@
+especificacion,variante,n_horizontes_sig_5pct_de_25,ancho_ic95_promedio,r2_promedio_25_regresiones,signo_efecto_dominante,h_extremo,beta_extremo
+RONI niveles,Variante 1 (log-nivel acumulado),3,0.0744,0.405,positivo,13,0.05124
+DRONI (1a dif.),Variante 1 (log-nivel acumulado),10,0.06917,0.4051,negativo,23,-0.0545
+RONI niveles,Variante 2 (1a diferencia/flujo),9,7.09903,0.0858,negativo,14,-6.72649
+DRONI (1a dif.),Variante 2 (1a diferencia/flujo),9,6.8391,0.0914,negativo,14,-6.30676

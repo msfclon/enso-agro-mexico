@@ -1,0 +1,7 @@
+variable,ciclo,paso1_metodo,paso2_transform,paso2_n_meses_neg_a_nan,paso3_stl,paso3_n_meses_interpolados_solo_stl,paso4_forma_final,paso5_lp
+sup_sembrada_ha,OI,"Metodo B (suma _inc 32 entidades, ignora NaN)",log1p(flujo); NaN si flujo<0 (sin clip),3,"STL(period=12, robust=True) sobre y*",3,nivel_desestacionalizado,"h=0..12, RONI niveles, p=3/2/6, HAC maxlags=h+1, constante"
+sup_sembrada_ha,PV,"Metodo B (suma _inc 32 entidades, ignora NaN)",log1p(flujo); NaN si flujo<0 (sin clip),2,"STL(period=12, robust=True) sobre y*",2,nivel_desestacionalizado,"h=0..12, RONI niveles, p=3/2/6, HAC maxlags=h+1, constante"
+sup_cosechada_ha,OI,"Metodo B (suma _inc 32 entidades, ignora NaN)",log1p(flujo); NaN si flujo<0 (sin clip),0,"STL(period=12, robust=True) sobre y*",0,nivel_desestacionalizado,"h=0..12, RONI niveles, p=3/2/6, HAC maxlags=h+1, constante"
+sup_cosechada_ha,PV,"Metodo B (suma _inc 32 entidades, ignora NaN)",log1p(flujo); NaN si flujo<0 (sin clip),0,"STL(period=12, robust=True) sobre y*",0,nivel_desestacionalizado,"h=0..12, RONI niveles, p=3/2/6, HAC maxlags=h+1, constante"
+sup_siniestrada_ha,OI,"Metodo B (suma _inc 32 entidades, ignora NaN)",log1p(flujo); NaN si flujo<0 (sin clip),0,"STL(period=12, robust=True) sobre y*",0,nivel_desestacionalizado,"h=0..12, RONI niveles, p=3/2/6, HAC maxlags=h+1, constante"
+sup_siniestrada_ha,PV,"Metodo B (suma _inc 32 entidades, ignora NaN)",log1p(flujo); NaN si flujo<0 (sin clip),0,"STL(period=12, robust=True) sobre y*",0,nivel_desestacionalizado,"h=0..12, RONI niveles, p=3/2/6, HAC maxlags=h+1, constante"

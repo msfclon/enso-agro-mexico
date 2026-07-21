@@ -1,0 +1,35 @@
+2026-07-02 07:39:59 [INFO] [tmed] Clasificación guardada en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\output\tmed_clasificado.csv (16632 filas)
+2026-07-02 07:39:59 [INFO] [tmed] Promedios por estado x estación x fase ENSO guardados en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\output\promedios_tmed_enso.csv
+2026-07-02 07:39:59 [INFO] [tmed] Anomalías Niño/Niña guardadas en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\output\anomalias_tmed_enso.csv
+2026-07-02 07:39:59 [INFO] [prec] Clasificación guardada en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\output\prec_clasificado.csv (16632 filas)
+2026-07-02 07:39:59 [INFO] [prec] Promedios por estado x estación x fase ENSO guardados en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\output\promedios_prec_enso.csv
+2026-07-02 07:39:59 [INFO] [prec] Anomalías Niño/Niña guardadas en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\output\anomalias_prec_enso.csv
+2026-07-02 07:39:59 [INFO] Resumen de meses por fase ENSO (RONI), 1985-2026:
+2026-07-02 07:39:59 [INFO]   El Niño: 126 meses
+2026-07-02 07:39:59 [INFO]   La Niña: 177 meses
+2026-07-02 07:39:59 [INFO]   Neutral: 201 meses
+2026-07-02 07:39:59 [INFO]   Total: 504 meses
+2026-07-02 19:43:37 [INFO] Estimador de precipitación: mediana (median). Temperatura: media (fija).
+2026-07-02 19:43:37 [INFO] [tmed] Clasificación guardada en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\output\tmed_clasificado.csv (16632 filas)
+2026-07-02 19:43:37 [INFO] [tmed] Promedios por estado x estación x fase ENSO (estimador=mean) guardados en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\output\promedios_tmed_enso.csv
+2026-07-02 19:43:37 [INFO] [tmed] Anomalías Niño/Niña guardadas en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\output\anomalias_tmed_enso.csv
+2026-07-02 19:43:37 [INFO] [prec] Clasificación guardada en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\output\prec_clasificado.csv (16632 filas)
+2026-07-02 19:43:37 [INFO] [prec] Promedios por estado x estación x fase ENSO (estimador=median) guardados en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\output\promedios_prec_enso.csv
+2026-07-02 19:43:37 [INFO] [prec] Anomalías Niño/Niña guardadas en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\output\anomalias_prec_enso.csv
+2026-07-02 19:43:37 [INFO] Resumen de meses por fase ENSO (RONI), 1985-2026:
+2026-07-02 19:43:37 [INFO]   El Niño: 126 meses
+2026-07-02 19:43:37 [INFO]   La Niña: 177 meses
+2026-07-02 19:43:37 [INFO]   Neutral: 201 meses
+2026-07-02 19:43:37 [INFO]   Total: 504 meses
+2026-07-02 19:44:03 [INFO] Estimador de precipitación: mediana (median). Temperatura: media (fija).
+2026-07-02 19:44:03 [INFO] [tmed] Clasificación guardada en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\output\tmed_clasificado.csv (16632 filas)
+2026-07-02 19:44:03 [INFO] [tmed] Promedios por estado x estación x fase ENSO (estimador=mean) guardados en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\output\promedios_tmed_enso.csv
+2026-07-02 19:44:03 [INFO] [tmed] Anomalías Niño/Niña guardadas en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\output\anomalias_tmed_enso.csv
+2026-07-02 19:44:03 [INFO] [prec] Clasificación guardada en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\output\prec_clasificado.csv (16632 filas)
+2026-07-02 19:44:03 [INFO] [prec] Promedios por estado x estación x fase ENSO (estimador=median) guardados en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\output\promedios_prec_enso.csv
+2026-07-02 19:44:03 [INFO] [prec] Anomalías Niño/Niña guardadas en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\output\anomalias_prec_enso.csv
+2026-07-02 19:44:03 [INFO] Resumen de meses por fase ENSO (RONI), 1985-2026:
+2026-07-02 19:44:03 [INFO]   El Niño: 126 meses
+2026-07-02 19:44:03 [INFO]   La Niña: 177 meses
+2026-07-02 19:44:03 [INFO]   Neutral: 201 meses
+2026-07-02 19:44:03 [INFO]   Total: 504 meses

@@ -1,0 +1,7 @@
+medida,variante,h_pico,beta_pico,signo_dominante,consistente_con_fisica,h_sig_p3,h_sobreviven_robustez_p
+dsci,niveles,14,-61.11108,negativo,True,[],[]
+dsci,diferencia,18,26.41225,positivo,False,[16],[]
+ext_D0mas,niveles,8,-20.25482,negativo,True,[8],[]
+ext_D0mas,diferencia,8,-10.54922,negativo,True,[8],[8]
+int_D2mas,niveles,14,-15.6499,negativo,True,[],[]
+int_D2mas,diferencia,13,-4.18536,negativo,True,[],[]

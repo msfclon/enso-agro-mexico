@@ -1,0 +1,19 @@
+2026-07-02 07:18:15 [INFO] Probando opción 1: GeoJSON de GitHub (angelnmara/geojson)...
+2026-07-02 07:18:16 [INFO] [opción 1: GitHub] GeoJSON guardado en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\shapefiles\mexico_estados.geojson
+2026-07-02 07:18:17 [INFO] Opción 1: GeoJSON de GitHub (angelnmara/geojson) funcionó, se usa esta fuente.
+2026-07-02 07:18:17 [INFO] Número de polígonos: 32
+2026-07-02 07:18:17 [INFO] Nombres de estados: ['Aguascalientes', 'Baja California', 'Baja California Sur', 'Campeche', 'Chiapas', 'Chihuahua', 'Ciudad de México', 'Coahuila', 'Colima', 'Durango', 'Guanajuato', 'Guerrero', 'Hidalgo', 'Jalisco', 'Michoacán', 'Morelos', 'México', 'Nayarit', 'Nuevo León', 'Oaxaca', 'Puebla', 'Querétaro', 'Quintana Roo', 'San Luis Potosí', 'Sinaloa', 'Sonora', 'Tabasco', 'Tamaulipas', 'Tlaxcala', 'Veracruz', 'Yucatán', 'Zacatecas']
+2026-07-02 07:18:17 [INFO] Estados en el shapefile: 32
+2026-07-02 07:18:17 [INFO] Estados en tmed_tidy.csv: 33
+2026-07-02 07:18:17 [INFO] En el shapefile pero NO en tmed_tidy.csv (1): ['México']
+2026-07-02 07:18:17 [INFO] En tmed_tidy.csv pero NO en el shapefile (2): ['Estado de México', 'Nacional']
+2026-07-02 07:22:54 [INFO] Probando opción 1: GeoJSON de GitHub (angelnmara/geojson)...
+2026-07-02 07:22:55 [INFO] [opción 1: GitHub] GeoJSON guardado en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\shapefiles\mexico_estados.geojson
+2026-07-02 07:22:55 [INFO] Opción 1: GeoJSON de GitHub (angelnmara/geojson) funcionó, se usa esta fuente.
+2026-07-02 07:22:55 [INFO] GeoJSON con nombres normalizados (columna 'estado') guardado en C:\Users\msfcl\OneDrive\Escritorio\conagua-climate\data\shapefiles\mexico_estados.geojson
+2026-07-02 07:22:55 [INFO] Número de polígonos: 32
+2026-07-02 07:22:55 [INFO] Nombres de estados: ['Aguascalientes', 'Baja California', 'Baja California Sur', 'Campeche', 'Chiapas', 'Chihuahua', 'Ciudad de México', 'Coahuila', 'Colima', 'Durango', 'Estado de México', 'Guanajuato', 'Guerrero', 'Hidalgo', 'Jalisco', 'Michoacán', 'Morelos', 'Nayarit', 'Nuevo León', 'Oaxaca', 'Puebla', 'Querétaro', 'Quintana Roo', 'San Luis Potosí', 'Sinaloa', 'Sonora', 'Tabasco', 'Tamaulipas', 'Tlaxcala', 'Veracruz', 'Yucatán', 'Zacatecas']
+2026-07-02 07:22:55 [INFO] Estados en el shapefile: 32
+2026-07-02 07:22:55 [INFO] Estados en tmed_tidy.csv: 33
+2026-07-02 07:22:55 [INFO] En el shapefile pero NO en tmed_tidy.csv (0): []
+2026-07-02 07:22:55 [INFO] En tmed_tidy.csv pero NO en el shapefile (1): ['Nacional']

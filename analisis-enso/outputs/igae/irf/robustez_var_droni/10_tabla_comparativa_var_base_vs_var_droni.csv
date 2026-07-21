@@ -1,0 +1,3 @@
+objeto,orden_AIC,modulo_max_eigenvalor,n_horizontes_banda_excluye_0_de_25,ancho_ic95_promedio,signo_h3,beta_h3,h3_significativo,signo_dominante,h_extremo
+VAR base (RONI niveles),11,0.9224,1,0.008186,negativo,-0.005483,True,negativo,3
+VAR DRONI,11,0.9258,1,0.007133,negativo,-0.005613,True,negativo,3

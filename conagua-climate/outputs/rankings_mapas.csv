@@ -1,0 +1,41 @@
+﻿estacion,variable,fase,estado,delta,rank
+Verano,Precipitación,El Niño,Coahuila,13.7,1
+Verano,Precipitación,El Niño,Chihuahua,11.3,2
+Verano,Precipitación,El Niño,Ciudad de México,7.3,3
+Verano,Precipitación,El Niño,Baja California Sur,5.8,4
+Verano,Precipitación,El Niño,Zacatecas,4.4,5
+Verano,Precipitación,El Niño,Oaxaca,-46.5,1
+Verano,Precipitación,El Niño,Guerrero,-44.1,2
+Verano,Precipitación,El Niño,Quintana Roo,-37.2,3
+Verano,Precipitación,El Niño,Morelos,-37.0,4
+Verano,Precipitación,El Niño,San Luis Potosí,-36.4,5
+Verano,Precipitación,La Niña,Colima,60.8,1
+Verano,Precipitación,La Niña,Nayarit,53.1,2
+Verano,Precipitación,La Niña,Jalisco,40.2,3
+Verano,Precipitación,La Niña,Morelos,38.9,4
+Verano,Precipitación,La Niña,Estado de México,30.9,5
+Verano,Precipitación,La Niña,Chihuahua,-8.2,1
+Verano,Precipitación,La Niña,Querétaro,-4.5,2
+Verano,Precipitación,La Niña,Hidalgo,-0.8,3
+Verano,Precipitación,La Niña,San Luis Potosí,-0.6,4
+Verano,Precipitación,La Niña,Baja California,0.2,5
+Primavera,Temperatura,El Niño,Morelos,-0.3,1
+Primavera,Temperatura,El Niño,Chiapas,-0.4,2
+Primavera,Temperatura,El Niño,Tabasco,-0.5,3
+Primavera,Temperatura,El Niño,Tlaxcala,-0.5,4
+Primavera,Temperatura,El Niño,Guerrero,-0.5,5
+Primavera,Temperatura,El Niño,Coahuila,-2.4,1
+Primavera,Temperatura,El Niño,Chihuahua,-1.9,2
+Primavera,Temperatura,El Niño,San Luis Potosí,-1.8,3
+Primavera,Temperatura,El Niño,Durango,-1.6,4
+Primavera,Temperatura,El Niño,Tamaulipas,-1.5,5
+Otoño,Precipitación,El Niño,Sinaloa,24.6,1
+Otoño,Precipitación,El Niño,Michoacán,12.0,2
+Otoño,Precipitación,El Niño,Aguascalientes,10.0,3
+Otoño,Precipitación,El Niño,Nayarit,8.8,4
+Otoño,Precipitación,El Niño,Jalisco,7.7,5
+Otoño,Precipitación,El Niño,Chiapas,-47.7,1
+Otoño,Precipitación,El Niño,Campeche,-33.5,2
+Otoño,Precipitación,El Niño,Tabasco,-30.6,3
+Otoño,Precipitación,El Niño,Yucatán,-23.8,4
+Otoño,Precipitación,El Niño,Querétaro,-23.1,5

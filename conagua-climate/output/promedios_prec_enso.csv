@@ -1,0 +1,397 @@
+﻿estado,estacion,fase_enso,precipitacion_promedio,n
+Aguascalientes,Invierno,El Niño,4.0,35
+Aguascalientes,Invierno,La Niña,0.5,53
+Aguascalientes,Invierno,Neutral,11.0,37
+Aguascalientes,Otoño,El Niño,48.5,36
+Aguascalientes,Otoño,La Niña,13.05,46
+Aguascalientes,Otoño,Neutral,38.5,41
+Aguascalientes,Primavera,El Niño,4.449999999999999,26
+Aguascalientes,Primavera,La Niña,1.9,40
+Aguascalientes,Primavera,Neutral,3.6500000000000004,60
+Aguascalientes,Verano,El Niño,90.7,29
+Aguascalientes,Verano,La Niña,111.35,38
+Aguascalientes,Verano,Neutral,87.75,56
+Baja California,Invierno,El Niño,28.9,35
+Baja California,Invierno,La Niña,15.3,53
+Baja California,Invierno,Neutral,17.6,37
+Baja California,Otoño,El Niño,10.100000000000001,36
+Baja California,Otoño,La Niña,3.65,46
+Baja California,Otoño,Neutral,7.6,41
+Baja California,Primavera,El Niño,13.45,26
+Baja California,Primavera,La Niña,4.25,40
+Baja California,Primavera,Neutral,3.3499999999999996,60
+Baja California,Verano,El Niño,0.2,29
+Baja California,Verano,La Niña,1.55,38
+Baja California,Verano,Neutral,1.35,56
+Baja California Sur,Invierno,El Niño,6.1,35
+Baja California Sur,Invierno,La Niña,1.4,53
+Baja California Sur,Invierno,Neutral,3.7,37
+Baja California Sur,Otoño,El Niño,17.2,36
+Baja California Sur,Otoño,La Niña,5.75,46
+Baja California Sur,Otoño,Neutral,18.5,41
+Baja California Sur,Primavera,El Niño,0.95,26
+Baja California Sur,Primavera,La Niña,0.1,40
+Baja California Sur,Primavera,Neutral,0.1,60
+Baja California Sur,Verano,El Niño,14.3,29
+Baja California Sur,Verano,La Niña,10.100000000000001,38
+Baja California Sur,Verano,Neutral,8.5,56
+Campeche,Invierno,El Niño,30.8,35
+Campeche,Invierno,La Niña,29.1,53
+Campeche,Invierno,Neutral,32.1,37
+Campeche,Otoño,El Niño,130.3,36
+Campeche,Otoño,La Niña,145.3,46
+Campeche,Otoño,Neutral,163.8,41
+Campeche,Primavera,El Niño,32.75,26
+Campeche,Primavera,La Niña,23.3,40
+Campeche,Primavera,Neutral,29.7,60
+Campeche,Verano,El Niño,183.9,29
+Campeche,Verano,La Niña,194.95,38
+Campeche,Verano,Neutral,194.2,56
+Chiapas,Invierno,El Niño,44.5,35
+Chiapas,Invierno,La Niña,47.0,53
+Chiapas,Invierno,Neutral,51.1,37
+Chiapas,Otoño,El Niño,205.7,36
+Chiapas,Otoño,La Niña,223.60000000000002,46
+Chiapas,Otoño,Neutral,253.4,41
+Chiapas,Primavera,El Niño,47.45,26
+Chiapas,Primavera,La Niña,58.8,40
+Chiapas,Primavera,Neutral,57.400000000000006,60
+Chiapas,Verano,El Niño,229.1,29
+Chiapas,Verano,La Niña,290.2,38
+Chiapas,Verano,Neutral,264.3,56
+Chihuahua,Invierno,El Niño,15.2,35
+Chihuahua,Invierno,La Niña,8.1,53
+Chihuahua,Invierno,Neutral,9.9,37
+Chihuahua,Otoño,El Niño,35.6,36
+Chihuahua,Otoño,La Niña,14.2,46
+Chihuahua,Otoño,Neutral,33.9,41
+Chihuahua,Primavera,El Niño,7.15,26
+Chihuahua,Primavera,La Niña,3.8499999999999996,40
+Chihuahua,Primavera,Neutral,4.35,60
+Chihuahua,Verano,El Niño,97.2,29
+Chihuahua,Verano,La Niña,77.65,38
+Chihuahua,Verano,Neutral,85.9,56
+Ciudad de México,Invierno,El Niño,5.2,35
+Ciudad de México,Invierno,La Niña,1.5,53
+Ciudad de México,Invierno,Neutral,2.6,37
+Ciudad de México,Otoño,El Niño,58.0,36
+Ciudad de México,Otoño,La Niña,50.3,46
+Ciudad de México,Otoño,Neutral,60.9,41
+Ciudad de México,Primavera,El Niño,18.2,26
+Ciudad de México,Primavera,La Niña,17.5,40
+Ciudad de México,Primavera,Neutral,22.35,60
+Ciudad de México,Verano,El Niño,139.4,29
+Ciudad de México,Verano,La Niña,137.2,38
+Ciudad de México,Verano,Neutral,132.1,56
+Coahuila,Invierno,El Niño,11.2,35
+Coahuila,Invierno,La Niña,3.4,53
+Coahuila,Invierno,Neutral,8.7,37
+Coahuila,Otoño,El Niño,35.85,36
+Coahuila,Otoño,La Niña,16.5,46
+Coahuila,Otoño,Neutral,41.6,41
+Coahuila,Primavera,El Niño,17.15,26
+Coahuila,Primavera,La Niña,16.0,40
+Coahuila,Primavera,Neutral,20.4,60
+Coahuila,Verano,El Niño,47.7,29
+Coahuila,Verano,La Niña,45.849999999999994,38
+Coahuila,Verano,Neutral,34.0,56
+Colima,Invierno,El Niño,5.7,35
+Colima,Invierno,La Niña,0.2,53
+Colima,Invierno,Neutral,3.8,37
+Colima,Otoño,El Niño,140.15,36
+Colima,Otoño,La Niña,67.3,46
+Colima,Otoño,Neutral,137.5,41
+Colima,Primavera,El Niño,0.1,26
+Colima,Primavera,La Niña,0.05,40
+Colima,Primavera,Neutral,0.35,60
+Colima,Verano,El Niño,172.6,29
+Colima,Verano,La Niña,237.89999999999998,38
+Colima,Verano,Neutral,177.05,56
+Durango,Invierno,El Niño,10.5,35
+Durango,Invierno,La Niña,2.1,53
+Durango,Invierno,Neutral,6.7,37
+Durango,Otoño,El Niño,43.05,36
+Durango,Otoño,La Niña,9.9,46
+Durango,Otoño,Neutral,43.9,41
+Durango,Primavera,El Niño,3.4000000000000004,26
+Durango,Primavera,La Niña,2.1500000000000004,40
+Durango,Primavera,Neutral,3.0,60
+Durango,Verano,El Niño,80.7,29
+Durango,Verano,La Niña,89.94999999999999,38
+Durango,Verano,Neutral,89.05000000000001,56
+Estado de México,Invierno,El Niño,5.8,35
+Estado de México,Invierno,La Niña,2.1,53
+Estado de México,Invierno,Neutral,4.1,37
+Estado de México,Otoño,El Niño,73.5,36
+Estado de México,Otoño,La Niña,52.75,46
+Estado de México,Otoño,Neutral,71.6,41
+Estado de México,Primavera,El Niño,17.9,26
+Estado de México,Primavera,La Niña,15.350000000000001,40
+Estado de México,Primavera,Neutral,19.9,60
+Estado de México,Verano,El Niño,140.4,29
+Estado de México,Verano,La Niña,172.05,38
+Estado de México,Verano,Neutral,141.10000000000002,56
+Guanajuato,Invierno,El Niño,7.9,35
+Guanajuato,Invierno,La Niña,1.5,53
+Guanajuato,Invierno,Neutral,4.6,37
+Guanajuato,Otoño,El Niño,46.0,36
+Guanajuato,Otoño,La Niña,20.2,46
+Guanajuato,Otoño,Neutral,47.3,41
+Guanajuato,Primavera,El Niño,15.7,26
+Guanajuato,Primavera,La Niña,4.199999999999999,40
+Guanajuato,Primavera,Neutral,9.0,60
+Guanajuato,Verano,El Niño,131.3,29
+Guanajuato,Verano,La Niña,133.5,38
+Guanajuato,Verano,Neutral,132.15,56
+Guerrero,Invierno,El Niño,1.9,35
+Guerrero,Invierno,La Niña,0.4,53
+Guerrero,Invierno,Neutral,1.2,37
+Guerrero,Otoño,El Niño,131.5,36
+Guerrero,Otoño,La Niña,69.35,46
+Guerrero,Otoño,Neutral,132.6,41
+Guerrero,Primavera,El Niño,5.35,26
+Guerrero,Primavera,La Niña,5.2,40
+Guerrero,Primavera,Neutral,7.35,60
+Guerrero,Verano,El Niño,163.0,29
+Guerrero,Verano,La Niña,218.35000000000002,38
+Guerrero,Verano,Neutral,207.10000000000002,56
+Hidalgo,Invierno,El Niño,13.8,35
+Hidalgo,Invierno,La Niña,9.5,53
+Hidalgo,Invierno,Neutral,11.3,37
+Hidalgo,Otoño,El Niño,71.35,36
+Hidalgo,Otoño,La Niña,52.6,46
+Hidalgo,Otoño,Neutral,72.6,41
+Hidalgo,Primavera,El Niño,29.200000000000003,26
+Hidalgo,Primavera,La Niña,23.799999999999997,40
+Hidalgo,Primavera,Neutral,23.9,60
+Hidalgo,Verano,El Niño,78.3,29
+Hidalgo,Verano,La Niña,100.65,38
+Hidalgo,Verano,Neutral,101.45,56
+Jalisco,Invierno,El Niño,8.4,35
+Jalisco,Invierno,La Niña,0.9,53
+Jalisco,Invierno,Neutral,6.3,37
+Jalisco,Otoño,El Niño,73.7,36
+Jalisco,Otoño,La Niña,39.35,46
+Jalisco,Otoño,Neutral,66.0,41
+Jalisco,Primavera,El Niño,2.9,26
+Jalisco,Primavera,La Niña,2.0,40
+Jalisco,Primavera,Neutral,3.3499999999999996,60
+Jalisco,Verano,El Niño,158.8,29
+Jalisco,Verano,La Niña,198.25,38
+Jalisco,Verano,Neutral,158.0,56
+Michoacán,Invierno,El Niño,4.6,35
+Michoacán,Invierno,La Niña,1.1,53
+Michoacán,Invierno,Neutral,4.6,37
+Michoacán,Otoño,El Niño,79.75,36
+Michoacán,Otoño,La Niña,40.0,46
+Michoacán,Otoño,Neutral,67.8,41
+Michoacán,Primavera,El Niño,4.1,26
+Michoacán,Primavera,La Niña,4.050000000000001,40
+Michoacán,Primavera,Neutral,7.300000000000001,60
+Michoacán,Verano,El Niño,146.1,29
+Michoacán,Verano,La Niña,172.2,38
+Michoacán,Verano,Neutral,158.45,56
+Morelos,Invierno,El Niño,1.6,35
+Morelos,Invierno,La Niña,0.7,53
+Morelos,Invierno,Neutral,1.1,37
+Morelos,Otoño,El Niño,99.55,36
+Morelos,Otoño,La Niña,64.35,46
+Morelos,Otoño,Neutral,101.2,41
+Morelos,Primavera,El Niño,6.95,26
+Morelos,Primavera,La Niña,8.3,40
+Morelos,Primavera,Neutral,14.1,60
+Morelos,Verano,El Niño,173.5,29
+Morelos,Verano,La Niña,249.45,38
+Morelos,Verano,Neutral,210.5,56
+Nacional,Invierno,El Niño,22.6,35
+Nacional,Invierno,La Niña,16.4,53
+Nacional,Invierno,Neutral,21.6,37
+Nacional,Otoño,El Niño,82.35,36
+Nacional,Otoño,La Niña,65.9,46
+Nacional,Otoño,Neutral,78.2,41
+Nacional,Primavera,El Niño,20.4,26
+Nacional,Primavera,La Niña,16.5,40
+Nacional,Primavera,Neutral,18.6,60
+Nacional,Verano,El Niño,110.3,29
+Nacional,Verano,La Niña,135.65,38
+Nacional,Verano,Neutral,122.6,56
+Nayarit,Invierno,El Niño,8.5,35
+Nayarit,Invierno,La Niña,0.3,53
+Nayarit,Invierno,Neutral,10.9,37
+Nayarit,Otoño,El Niño,100.19999999999999,36
+Nayarit,Otoño,La Niña,44.95,46
+Nayarit,Otoño,Neutral,91.4,41
+Nayarit,Primavera,El Niño,0.4,26
+Nayarit,Primavera,La Niña,0.2,40
+Nayarit,Primavera,Neutral,0.45,60
+Nayarit,Verano,El Niño,232.5,29
+Nayarit,Verano,La Niña,305.55,38
+Nayarit,Verano,Neutral,252.45,56
+Nuevo León,Invierno,El Niño,20.0,35
+Nuevo León,Invierno,La Niña,9.2,53
+Nuevo León,Invierno,Neutral,12.6,37
+Nuevo León,Otoño,El Niño,61.95,36
+Nuevo León,Otoño,La Niña,37.25,46
+Nuevo León,Otoño,Neutral,67.5,41
+Nuevo León,Primavera,El Niño,39.3,26
+Nuevo León,Primavera,La Niña,23.7,40
+Nuevo León,Primavera,Neutral,36.9,60
+Nuevo León,Verano,El Niño,50.1,29
+Nuevo León,Verano,La Niña,80.65,38
+Nuevo León,Verano,Neutral,51.65,56
+Oaxaca,Invierno,El Niño,15.3,35
+Oaxaca,Invierno,La Niña,13.6,53
+Oaxaca,Invierno,Neutral,14.5,37
+Oaxaca,Otoño,El Niño,149.35000000000002,36
+Oaxaca,Otoño,La Niña,103.2,46
+Oaxaca,Otoño,Neutral,171.8,41
+Oaxaca,Primavera,El Niño,26.799999999999997,26
+Oaxaca,Primavera,La Niña,25.5,40
+Oaxaca,Primavera,Neutral,28.35,60
+Oaxaca,Verano,El Niño,192.9,29
+Oaxaca,Verano,La Niña,249.89999999999998,38
+Oaxaca,Verano,Neutral,239.35000000000002,56
+Puebla,Invierno,El Niño,21.3,35
+Puebla,Invierno,La Niña,24.3,53
+Puebla,Invierno,Neutral,25.9,37
+Puebla,Otoño,El Niño,131.85,36
+Puebla,Otoño,La Niña,113.0,46
+Puebla,Otoño,Neutral,144.4,41
+Puebla,Primavera,El Niño,39.85,26
+Puebla,Primavera,La Niña,37.75,40
+Puebla,Primavera,Neutral,41.2,60
+Puebla,Verano,El Niño,176.6,29
+Puebla,Verano,La Niña,225.4,38
+Puebla,Verano,Neutral,204.4,56
+Querétaro,Invierno,El Niño,4.8,35
+Querétaro,Invierno,La Niña,2.4,53
+Querétaro,Invierno,Neutral,6.9,37
+Querétaro,Otoño,El Niño,32.3,36
+Querétaro,Otoño,La Niña,27.15,46
+Querétaro,Otoño,Neutral,55.4,41
+Querétaro,Primavera,El Niño,21.7,26
+Querétaro,Primavera,La Niña,7.7,40
+Querétaro,Primavera,Neutral,17.2,60
+Querétaro,Verano,El Niño,96.9,29
+Querétaro,Verano,La Niña,96.6,38
+Querétaro,Verano,Neutral,101.05,56
+Quintana Roo,Invierno,El Niño,64.4,35
+Quintana Roo,Invierno,La Niña,53.8,53
+Quintana Roo,Invierno,Neutral,46.5,37
+Quintana Roo,Otoño,El Niño,155.65,36
+Quintana Roo,Otoño,La Niña,142.0,46
+Quintana Roo,Otoño,Neutral,158.5,41
+Quintana Roo,Primavera,El Niño,36.2,26
+Quintana Roo,Primavera,La Niña,39.75,40
+Quintana Roo,Primavera,Neutral,54.099999999999994,60
+Quintana Roo,Verano,El Niño,110.4,29
+Quintana Roo,Verano,La Niña,172.6,38
+Quintana Roo,Verano,Neutral,147.60000000000002,56
+San Luis Potosí,Invierno,El Niño,14.2,35
+San Luis Potosí,Invierno,La Niña,9.4,53
+San Luis Potosí,Invierno,Neutral,17.2,37
+San Luis Potosí,Otoño,El Niño,78.35,36
+San Luis Potosí,Otoño,La Niña,42.15,46
+San Luis Potosí,Otoño,Neutral,81.0,41
+San Luis Potosí,Primavera,El Niño,32.1,26
+San Luis Potosí,Primavera,La Niña,21.65,40
+San Luis Potosí,Primavera,Neutral,28.1,60
+San Luis Potosí,Verano,El Niño,79.1,29
+San Luis Potosí,Verano,La Niña,114.9,38
+San Luis Potosí,Verano,Neutral,115.5,56
+Sinaloa,Invierno,El Niño,15.9,35
+Sinaloa,Invierno,La Niña,1.7,53
+Sinaloa,Invierno,Neutral,10.6,37
+Sinaloa,Otoño,El Niño,77.65,36
+Sinaloa,Otoño,La Niña,27.35,46
+Sinaloa,Otoño,Neutral,53.1,41
+Sinaloa,Primavera,El Niño,2.3499999999999996,26
+Sinaloa,Primavera,La Niña,0.6499999999999999,40
+Sinaloa,Primavera,Neutral,1.0,60
+Sinaloa,Verano,El Niño,133.8,29
+Sinaloa,Verano,La Niña,160.05,38
+Sinaloa,Verano,Neutral,150.65,56
+Sonora,Invierno,El Niño,26.2,35
+Sonora,Invierno,La Niña,4.9,53
+Sonora,Invierno,Neutral,11.7,37
+Sonora,Otoño,El Niño,31.6,36
+Sonora,Otoño,La Niña,14.3,46
+Sonora,Otoño,Neutral,25.4,41
+Sonora,Primavera,El Niño,7.2,26
+Sonora,Primavera,La Niña,0.95,40
+Sonora,Primavera,Neutral,2.0,60
+Sonora,Verano,El Niño,67.1,29
+Sonora,Verano,La Niña,94.35,38
+Sonora,Verano,Neutral,87.94999999999999,56
+Tabasco,Invierno,El Niño,111.5,35
+Tabasco,Invierno,La Niña,120.7,53
+Tabasco,Invierno,Neutral,159.5,37
+Tabasco,Otoño,El Niño,262.65,36
+Tabasco,Otoño,La Niña,307.4,46
+Tabasco,Otoño,Neutral,293.2,41
+Tabasco,Primavera,El Niño,67.15,26
+Tabasco,Primavera,La Niña,62.7,40
+Tabasco,Primavera,Neutral,64.65,60
+Tabasco,Verano,El Niño,186.9,29
+Tabasco,Verano,La Niña,246.1,38
+Tabasco,Verano,Neutral,220.2,56
+Tamaulipas,Invierno,El Niño,21.5,35
+Tamaulipas,Invierno,La Niña,13.3,53
+Tamaulipas,Invierno,Neutral,12.8,37
+Tamaulipas,Otoño,El Niño,73.69999999999999,36
+Tamaulipas,Otoño,La Niña,58.55,46
+Tamaulipas,Otoño,Neutral,70.8,41
+Tamaulipas,Primavera,El Niño,32.05,26
+Tamaulipas,Primavera,La Niña,34.25,40
+Tamaulipas,Primavera,Neutral,36.05,60
+Tamaulipas,Verano,El Niño,67.9,29
+Tamaulipas,Verano,La Niña,110.3,38
+Tamaulipas,Verano,Neutral,84.35,56
+Tlaxcala,Invierno,El Niño,5.2,35
+Tlaxcala,Invierno,La Niña,2.3,53
+Tlaxcala,Invierno,Neutral,4.3,37
+Tlaxcala,Otoño,El Niño,64.5,36
+Tlaxcala,Otoño,La Niña,44.7,46
+Tlaxcala,Otoño,Neutral,59.5,41
+Tlaxcala,Primavera,El Niño,31.3,26
+Tlaxcala,Primavera,La Niña,28.35,40
+Tlaxcala,Primavera,Neutral,34.400000000000006,60
+Tlaxcala,Verano,El Niño,106.4,29
+Tlaxcala,Verano,La Niña,130.64999999999998,38
+Tlaxcala,Verano,Neutral,125.4,56
+Veracruz,Invierno,El Niño,47.5,35
+Veracruz,Invierno,La Niña,43.5,53
+Veracruz,Invierno,Neutral,36.8,37
+Veracruz,Otoño,El Niño,192.7,36
+Veracruz,Otoño,La Niña,182.75,46
+Veracruz,Otoño,Neutral,201.2,41
+Veracruz,Primavera,El Niño,48.099999999999994,26
+Veracruz,Primavera,La Niña,39.849999999999994,40
+Veracruz,Primavera,Neutral,36.3,60
+Veracruz,Verano,El Niño,194.4,29
+Veracruz,Verano,La Niña,224.10000000000002,38
+Veracruz,Verano,Neutral,213.3,56
+Yucatán,Invierno,El Niño,27.9,35
+Yucatán,Invierno,La Niña,30.0,53
+Yucatán,Invierno,Neutral,31.5,37
+Yucatán,Otoño,El Niño,102.4,36
+Yucatán,Otoño,La Niña,102.19999999999999,46
+Yucatán,Otoño,Neutral,126.2,41
+Yucatán,Primavera,El Niño,32.2,26
+Yucatán,Primavera,La Niña,39.75,40
+Yucatán,Primavera,Neutral,40.1,60
+Yucatán,Verano,El Niño,132.5,29
+Yucatán,Verano,La Niña,161.10000000000002,38
+Yucatán,Verano,Neutral,135.2,56
+Zacatecas,Invierno,El Niño,6.9,35
+Zacatecas,Invierno,La Niña,1.3,53
+Zacatecas,Invierno,Neutral,11.8,37
+Zacatecas,Otoño,El Niño,38.5,36
+Zacatecas,Otoño,La Niña,10.35,46
+Zacatecas,Otoño,Neutral,42.4,41
+Zacatecas,Primavera,El Niño,6.35,26
+Zacatecas,Primavera,La Niña,2.45,40
+Zacatecas,Primavera,Neutral,3.75,60
+Zacatecas,Verano,El Niño,99.8,29
+Zacatecas,Verano,La Niña,105.55,38
+Zacatecas,Verano,Neutral,95.4,56

@@ -1,0 +1,25 @@
+﻿variable,estacion,fase,estimador,valor_central,unidad,delta
+Precipitación,Invierno,El Niño,mediana,22.6,mm,1.0
+Precipitación,Invierno,La Niña,mediana,16.4,mm,-5.2
+Precipitación,Invierno,Neutral,mediana,21.6,mm,0.0
+Precipitación,Primavera,El Niño,mediana,20.4,mm,1.8
+Precipitación,Primavera,La Niña,mediana,16.5,mm,-2.1
+Precipitación,Primavera,Neutral,mediana,18.6,mm,0.0
+Precipitación,Verano,El Niño,mediana,110.3,mm,-12.3
+Precipitación,Verano,La Niña,mediana,135.7,mm,13.1
+Precipitación,Verano,Neutral,mediana,122.6,mm,0.0
+Precipitación,Otoño,El Niño,mediana,82.3,mm,4.1
+Precipitación,Otoño,La Niña,mediana,65.9,mm,-12.3
+Precipitación,Otoño,Neutral,mediana,78.2,mm,0.0
+Temperatura,Invierno,El Niño,media,17.1,°C,-0.1
+Temperatura,Invierno,La Niña,media,17.3,°C,0.0
+Temperatura,Invierno,Neutral,media,17.2,°C,0.0
+Temperatura,Primavera,El Niño,media,21.4,°C,-1.1
+Temperatura,Primavera,La Niña,media,22.1,°C,-0.5
+Temperatura,Primavera,Neutral,media,22.5,°C,0.0
+Temperatura,Verano,El Niño,media,24.1,°C,-0.7
+Temperatura,Verano,La Niña,media,25.3,°C,0.5
+Temperatura,Verano,Neutral,media,24.8,°C,0.0
+Temperatura,Otoño,El Niño,media,21.5,°C,-0.1
+Temperatura,Otoño,La Niña,media,21.8,°C,0.2
+Temperatura,Otoño,Neutral,media,21.6,°C,0.0

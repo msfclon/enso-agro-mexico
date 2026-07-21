@@ -1,0 +1,19 @@
+==============================================================================
+REPORTE DE ACTUALIZACION -- PROYECTO ENSO -- 2026-07-16
+==============================================================================
+
+BASE               | ESTADO   | ULTIMA FECHA   | FILAS (antes -> despues)
+-------------------------------------------------------------------------
+enso-database      | OK       | 2026-05-01     | oni_tidy.csv: 917->917; roni_tidy.csv: 917->917; oni_events.csv: 45->45; roni_events.csv: 47->47
+conagua-climate    | OK       | 2026-05        | tmed_tidy.csv: 16632->16632; prec_tidy.csv: 16632->16632
+avance_agricola    | OK       | 2026-05-01     | avance_panel.csv: 12928->12928
+monitor_sequia     | OK       | 2026-06-01     | sequia_panel_area.csv: 9024->9024
+igae_primario      | OK       | 2026-04-01     | igae_primario.csv: 400->400
+
+WARNINGS DE VALIDACION Y AVISOS ESTRUCTURALES:
+  [conagua-climate] AVISO ESTRUCTURAL: YEAR_START/YEAR_END estan hardcodeados en scripts/common.py -- revisar manualmente si el rango ya no cubre el anio en curso (2026).
+  [avance_agricola] AVISO ESTRUCTURAL: avance_panel_v2.csv..v4.csv, avance_panel_OI.csv y avance_panel_PV.csv (los que consume analisis-enso) NO tienen script propio -- este orquestador NO los regenera. Ver README seccion 5.
+  [monitor_sequia] AVISO ESTRUCTURAL: sequia_panel_area_v2.csv (con cve_ent/entidad_nombre canonicos, el que consume analisis-enso) NO tiene script -- es un cruce ad-hoc no versionado. Ver README de monitor_sequia, seccion 9. Este paso sigue siendo manual.
+
+Detalle completo (incluye traceback de fallas): log_detalle_2026-07-16.txt
+==============================================================================
