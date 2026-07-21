@@ -127,4 +127,4 @@ Gráficas de IRF y tablas de diagnóstico en `analisis-enso/outputs/`.
 
 ## Autor
 
-Mario — Actuaría y Ciencia de Datos, UDLAP. Proyecto profesional desarrollado para Actinver.
+Mario Sánchez Florres. Proyecto profesional desarrollado para Actinver.
